@@ -62,3 +62,42 @@ ChatGPT assisted with planning, technical requirements, and review guidance.
 Codex assisted with local implementation, environment configuration, and
 automated verification. These results describe automated checks and do
 not establish independent student verification or understanding.
+
+## Task 1 - Dataset preparation
+
+Balsam's development branch now has a fixed corpus of 30 distinct documents.
+Development contains 16 clean and four naturally degraded pages. Testing
+contains eight clean and two naturally degraded pages. Keep testing isolated
+from algorithm design, parameter selection and comparative trials during development.
+
+See [dataset notes](dataset/README.md) for provenance, conversion, seed 42,
+review limits and integrity checks. The [contact sheet](outputs/dataset_review/development_contact_sheet.png)
+shows only development pages. The [activity log](experiment_log.csv) records
+preparation and validation. Future synthetic variants must inherit the parent
+document ID and split and never count as additional independent sources.
+
+Codex assisted with source research, rights and visual screening, conversion,
+split assignment, metadata, documentation and automated checks. ChatGPT's
+planning and review guidance is described above. This record does not certify
+student review, legal clearance or independent verification of visual labels.
+
+### Task 1 refinement before approval
+
+The first review found 14 development title pages and several weak references.
+The revised selection retains 17 documents, including all six naturally
+degraded pages. Ten development and three testing slots now hold distinct
+240 DPI PDF excerpts. The split retains the seed 42 draw and all original
+slot assignments. New documents were selected deliberately to improve
+coverage of dense print, Arabic, tables, blank forms and technical diagrams.
+No testing page informed algorithm design or performance tuning.
+
+The [change record](outputs/dataset_review/refinement_log.csv) preserves
+previous identities, reasons and final sources. The [development audit](outputs/dataset_review/dataset_quality_audit.csv)
+separates measurements and visual judgments. The Arabic manuscript in
+dev_clean_001 remains conditional. No missing paper or characters were
+reconstructed. The metadata-only Git attribute preserves the CSV bytes for
+the SHA-256 manifest. See the dataset README for reproduction and licensing.
+
+Codex assisted with the follow-up review, rights checks, PDF rendering,
+metadata revision, audit, validation and review packaging. The human review
+of the first selection informed this revision. Final approval remains pending.

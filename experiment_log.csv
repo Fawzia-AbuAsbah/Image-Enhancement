@@ -1,0 +1,8 @@
+timestamp,task,activity,result
+2026-12-12T19:13:05+02:00,Task 1,Source selection and preparation,30 Commons documents converted to native-size grayscale PNG. Seed 42 split: 20 development and 10 testing. Development sheet generated.
+2026-12-12T19:14:59+02:00,Task 1,pytest tests/test_dataset.py -v,"6 collected, 6 passed, 0 failed, 0 skipped. Manifest and split verified."
+2026-12-12T19:15:17+02:00,Task 1,Review of duplicate screening results,"435 pairs, minimum DCT hash distance 98 of 255, no candidates at or below 36."
+2026-12-12T20:58:15+02:00,Task 1 refinement,One-time curation revision,Rechecked 30 prior originals and notices. Retained 17. Replaced 10 development and 3 testing clean slots with 240 DPI PDF pages. Fixed seed 42 slot assignment preserved. Arabic confirmed in Coptic prayer book.
+2026-12-12T20:58:15+02:00,Task 1 refinement,Source and duplicate review,"30 distinct original hashes and 30 PNG hashes. 435 pairs, minimum DCT distance 76/255, no flags at 36. Regenerated manifest."
+2026-12-12T20:58:58+02:00,Task 1 refinement,Development review,"20 development pages audited. 15 suitable clean references, one conditional manuscript and four real degraded pages without paired references. Contact sheet refreshed."
+2026-12-12T21:00:22+02:00,Task 1 refinement,Final dataset verification,"8 collected, 8 passed, 0 failed, 0 skipped. Verified 30 source hashes against temporary downloads. Metadata raw and filtered git hash-object agree. Seed 42 and manifest checks passed."
