@@ -6,3 +6,16 @@ A04,Image Analysis,Noisy Document,Histogram Analysis,Range 255,Passed
 A05,Image Analysis,Uneven Illumination,Intensity Statistics,Std 61.18,Passed
 A06,Pixel Adjacency,3x3 Matrix,4 and 8 Adjacency,Correct Coordinates,Passed
 A07,Unit Testing,Image Analysis Module,Pytest,16 of 16 Passed,Passed
+I01,Gamma Correction,Dark Document,Gamma 0.5,Mean increased from 98.48 to 156.34,Completed
+I02,Gamma Correction,Dark Document,Gamma 0.8,Mean increased to 118.97,Completed
+I03,Gamma Correction,Dark Document,Gamma 1.0,Image unchanged,Completed
+I04,Gamma Correction,Dark Document,Gamma 1.5,Mean decreased to 62.53,Limitation
+I05,Gamma Correction,Dark Document,Gamma 2.0,Mean decreased to 39.35,Limitation
+I06,Contrast Stretching,Dark Document,Min-Max Stretching,Range expanded from 102 to 255,Completed
+I07,Contrast Stretching,Low Contrast Document,Min-Max Stretching,Range expanded from 89 to 255,Completed
+I08,Contrast Stretching,Uneven Illumination,Min-Max Stretching,Image unchanged,Limitation
+I09,Gamma Correction,Low Contrast Document,Five Gamma Values,All outputs generated,Completed
+I10,Gamma Correction,Uneven Illumination,Five Gamma Values,All outputs generated,Completed
+I11,Output Verification,Intensity Transformations,File Count,36 files generated,Passed
+I12,Unit Testing,Intensity Module,Pytest,25 of 25 passed in 2.00 seconds,Passed
+I13,Regression Testing,All Current Modules,Pytest,41 of 41 passed in 3.74 seconds,Passed
