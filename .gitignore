@@ -21,3 +21,6 @@ Thumbs.db
 
 # Reproducible full-resolution Task 2 variants only
 /outputs/degradations/development/
+
+# Full-size sample filters can be rebuilt from the Task 2 batch
+/outputs/spatial_filter_review/full_resolution/

@@ -234,3 +234,170 @@ its author and are not endorsed by the World Bank.
 Codex assisted with model implementation, preset configuration, batch
 generation, tests, verification, review sheets, documentation and packaging.
 Independent student review of Task 2 remains pending.
+
+Task 2 was subsequently approved and published in commit
+`51e306152edacf492ac9432d93aed47450b44755`.
+
+## Task 3 - Spatial filters and convolution
+
+This stage checks implementation correctness on synthetic arrays and selected
+development inputs. It does not select a restoration setting or run Experiment 2.
+All image APIs in `spatial_filters.py` require nonempty two-dimensional NumPy
+uint8 grayscale input. They accept strided arrays, preserve the shape, and
+allocate independent results. Width 1 is an exact copy for the four filters.
+
+### What the neighborhood computes
+
+- `mean_filter(image, kernel_size=3)` uses OpenCV blur. For a positive odd
+  width k, sum the k² samples and divide by k². Equal weights sum to one,
+  preserving a constant field. Before quantization this linear low-pass
+  operation averages away rapid local changes, including fine text edges.
+- `median_filter(image, kernel_size=3)` uses OpenCV medianBlur. Order the
+  k² samples conceptually and select the middle one. The selected location
+  depends on the data, so the operation is nonlinear. For example, two
+  disjoint patterns of four white pixels on black in a 3 by 3 window each
+  have median zero. Their sum has median 255. An isolated extreme pixel can
+  disappear, as can a narrow stroke. OpenCV fixes the border at REPLICATE.
+- `gaussian_filter(image, kernel_size=3, sigma=0.0)` uses GaussianBlur.
+  For positive sigma in pixels, weights are proportional to
+  exp(-(x²+y²)/(2 sigma²)), normalized to sum to one. Sigma sets spread
+  and k limits spatial support. This is linear before output quantization.
+  Zero selects OpenCV's automatic kernel for k. The review always uses
+  zero. Increasing k can therefore also change the weights' spread.
+  `gaussian_weights(kernel_size=3, sigma=0.0)` returns the outer product of
+  the normalized one-dimensional OpenCV weights. For k=3 and automatic
+  selection the row vector is [1,2,1]/4. The uint8 implementation may use
+  fixed-point arithmetic. These settings are separate from Task 2 blur.
+- `mean_filter_from_scratch(image, kernel_size=3)` constructs ones((k,k))/k²
+  in float64 and passes it through the general convolution below. Only then
+  does `response_to_uint8(response)` clip to 0 through 255 and round to
+  nearest with ties to even. For integer input and odd k, the exact mean
+  cannot be a half-integer because its denominator is odd.
+
+### Signed mathematical convolution
+
+`convolve2d_from_scratch(image, kernel, *, padding="reflect101")` computes
+g(y,x) = sum over centered offsets i,j of h(i,j) f(y-i,x-j). It returns
+float64, allowing signed and fractional responses. It neither rescales
+nor clips the kernel or response. Both kernel axes must have positive odd
+lengths. Coefficients must be finite and real. The center is the anchor.
+
+A forward sliding window uses f(y+i,x+j). Multiplying that window by h
+directly gives correlation. Reverse both axes of h to obtain convolution.
+For a manually checkable example with zero padding, use
+
+```text
+input       kernel        reversed       output
+1 2 3       0  1  2       -1  0  0       4  13 16
+4 5 6       0  0  0        0  0  0       7  21 23
+7 8 9       0  0 -1        2  1  0       0  -4 -5
+```
+
+At the center the reversed weights give -1 + 2×7 + 8 = 21. Correlation
+gives 2 + 2×3 - 9 = -1. At the bottom right only -5 survives. The separate
+kernel [[-0.5]] gives -127.5 on a pixel of 255. A symmetric mean kernel
+alone cannot demonstrate which operation was implemented.
+
+### Boundary extension
+
+For the row [10,20,40] and a horizontal all-ones kernel of width three:
+
+| Mode | Extended row | Output sums |
+| --- | --- | --- |
+| reflect101 | 20 10 20 40 20 | 50 70 80 |
+| replicate | 10 10 20 40 40 | 40 70 100 |
+| zero | 0 10 20 40 0 | 30 70 60 |
+
+NumPy reflect matches OpenCV BORDER_REFLECT_101. Mirror without repeating
+the edge, repeatedly if needed. For length n > 1 reduce the coordinate
+modulo 2(n-1) to t and use min(t, 2(n-1)-t). For n = 1 use index 0.
+Replicate clamps each index to the closest endpoint. Zero supplies black
+for any out-of-range sample. Apply the rules to both axes. Mean and
+Gaussian use REFLECT_101. The median wrapper cannot change OpenCV's
+internal replication. The demonstration is in [padding.png](outputs/spatial_filter_review/padding.png).
+
+### Implementation and resource estimates
+
+Pad the input by half the kernel width and height using NumPy. Allocate
+an H by W double response. Process up to 64 rows at once, including the
+needed overlap in the padded input. Convert this band to float64 before
+multiplication to prevent uint8 wraparound. For each reversed coefficient,
+multiply the corresponding shifted image slice into a reusable scratch
+buffer and add to the band of the response. No individual pixel loop,
+built-in convolution or materialized four-dimensional window array is used.
+
+For an R by C kernel, time is O(H W R C) plus padding. The main storage
+is the padded byte array (H+R-1)(W+C-1), an 8HW-byte response, the double
+band with its halo, the 64-row scratch buffer and the kernel. A 2550 by
+3300 page needs about 64.2 MiB for the response alone. Quantization can
+hold input, response, clipped double array and byte result together, about
+144.5 MiB of array data. These are estimates, excluding allocator, Python,
+OpenCV, temporary copies and other review images. A dense double window
+tensor for this page at 7 by 7 would alone require about 3.07 GiB.
+
+### Reproducing the checks
+
+From the repository root in the existing environment run
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest tests/ -v
+.\.venv\Scripts\python.exe generate_degradations.py --verify
+.\.venv\Scripts\python.exe review_spatial_filters.py
+```
+
+The last command reads existing moderate Gaussian noise (mean 0, sigma 15)
+and salt and pepper (amount 0.05, salt ratio 0.5) for dev_clean_002,
+dev_clean_008 and dev_clean_012. It checks SHA-256, lineage and shape before
+filtering. Each method sees the same full noisy image. The sheets use the
+same native 488 by 240 region from each output plus a page locator.
+Only the locator is reduced. The six full-size academic examples use k=5
+to limit storage, without any quality ranking. Only their reproducible
+subdirectory is ignored. The [difference panel](outputs/spatial_filter_review/mean_difference.png)
+uses absolute differences directly, black at 0 and white at 255. The black
+panel is the measured zero difference. The sheets illustrate that a wider
+window can also soften or erase fine type and dots.
+
+The review ZIP uses the same paths with only three source records and six
+Task 2 rows. In an extracted copy use the review script and run
+`python -m pytest tests/test_spatial_filters.py -v` with NumPy 2.5.5,
+OpenCV Python 5.1.0.95, Pillow 13.0.0 and pytest 9.2.0 on Python 3.13.14.
+Full previous-stage checks require the repository. Running the review again
+refreshes the sheets and timing CSV. Preserve the original for comparison.
+Retain the accompanying source credits for the grayscale and filtered
+derivatives. The World Bank page is adapted from its original work.
+Views expressed in the adaptation are the author's alone and are not
+endorsed by the World Bank.
+
+### Observed implementation validation
+
+[Float checks](outputs/spatial_filter_review/float_convolution.csv) compare
+against cv2.filter2D with CV_64F, reversed kernel and identical border.
+The manual case and a seed-42 rectangular 3 by 5 kernel on a 131 by 97
+image covered all three padding modes. Maximum absolute error was 0 in
+all six cases. Absolute tolerance 1e-10 and relative tolerance zero allow
+for differing double summation orders. Even 35 terms bounded by 255 each
+give a first-order roundoff scale of about 35 × 255 × 35 × 2^-53 per sum.
+
+[Full-page checks](outputs/spatial_filter_review/mean_comparison.csv) cover
+six inputs at three widths. All 18 had zero mismatches, zero mean absolute
+difference and zero maximum difference. perf_counter measured one call
+per implementation per case, OpenCV first, including validation, allocation
+and output conversion but excluding file access, comparison and display.
+Median call times across the six inputs in milliseconds were
+
+| k | OpenCV | NumPy |
+| --- | ---: | ---: |
+| 3 | 12.251 | 191.874 |
+| 5 | 22.515 | 405.244 |
+| 7 | 8.662 | 834.431 |
+
+These single-run feasibility checks depend on machine load and library
+dispatch. They are not a benchmark or formal restoration experiment.
+All 60 tests passed (8 dataset, 24 degradation, 28 spatial), none failed
+or skipped. Task 2 verification checked 240 files and 15 deterministic
+replays. All 31 frozen manifest entries matched. Held-out pages were
+excluded from spatial filtering and visual review.
+
+Codex assisted with implementation, mathematical examples, tests, review
+images, local verification, documentation and packaging. These checks do
+not establish independent student implementation or understanding.

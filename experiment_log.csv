@@ -12,3 +12,7 @@ timestamp,task,activity,result
 2026-12-12T23:50:28.760960+02:00,Task 2,Full batch verification,Verified 240 PNGs and records. All 15 dev_clean_001 variants reproduced identical pixels and PNG bytes.
 2026-12-12T23:51:35.724323+02:00,Task 2,Review artifacts,"Three development comparison sheets, six illumination ramps in one figure, 15 summary rows."
 2026-12-12T23:52:30.592936+02:00,Task 2,Independent integrity and review replay,240 distinct grayscale PNGs passed Pillow verification. All 31 frozen manifest entries unchanged. All 15 moderate review pairs replayed with matching pixels and bytes.
+2026-12-13T18:42:22.872725+02:00,Task 3,Spatial implementation validation,"Six signed float comparisons with OpenCV max error 0. All 18 full-page means exact. Single-call feasibility timings saved in mean_comparison.csv, separate from Experiment 2."
+2026-12-13T18:42:40.342618+02:00,Task 3,pytest tests/ -v,"60 collected, 60 passed, 0 failed, 0 skipped. Includes 28 spatial tests."
+2026-12-13T18:43:04.383719+02:00,Task 3,Task 2 verification,240 existing variants verified with 15 pixel and byte replays. No regeneration on disk.
+2026-12-13T18:44:45+02:00,Task 3,Visual and frozen data review,"Six matched comparison sheets, padding and fixed-scale difference inspected. All 31 frozen manifest entries matched."
