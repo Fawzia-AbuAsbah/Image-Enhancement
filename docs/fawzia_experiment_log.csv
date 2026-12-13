@@ -1,66 +1,42 @@
-ID,Task,Input,Method,Result,Status
-A01,Image Analysis,Clean Document,Intensity Statistics,Range 255,Passed
-A02,Image Analysis,Dark Document,Intensity Statistics,Range 102,Passed
-A03,Image Analysis,Low Contrast Document,Intensity Statistics,Range 89,Passed
-A04,Image Analysis,Noisy Document,Histogram Analysis,Range 255,Passed
-A05,Image Analysis,Uneven Illumination,Intensity Statistics,Std 61.18,Passed
-A06,Pixel Adjacency,3x3 Matrix,4 and 8 Adjacency,Correct Coordinates,Passed
-A07,Unit Testing,Image Analysis Module,Pytest,16 of 16 Passed,Passed
-I01,Gamma Correction,Dark Document,Gamma 0.5,Mean increased from 98.48 to 156.34,Completed
-I02,Gamma Correction,Dark Document,Gamma 0.8,Mean increased to 118.97,Completed
-I03,Gamma Correction,Dark Document,Gamma 1.0,Image unchanged,Completed
-I04,Gamma Correction,Dark Document,Gamma 1.5,Mean decreased to 62.53,Limitation
-I05,Gamma Correction,Dark Document,Gamma 2.0,Mean decreased to 39.35,Limitation
-I06,Contrast Stretching,Dark Document,Min-Max Stretching,Range expanded from 102 to 255,Completed
-I07,Contrast Stretching,Low Contrast Document,Min-Max Stretching,Range expanded from 89 to 255,Completed
-I08,Contrast Stretching,Uneven Illumination,Min-Max Stretching,Image unchanged,Limitation
-I09,Gamma Correction,Low Contrast Document,Five Gamma Values,All outputs generated,Completed
-I10,Gamma Correction,Uneven Illumination,Five Gamma Values,All outputs generated,Completed
-I11,Output Verification,Intensity Transformations,File Count,36 files generated,Passed
-I12,Unit Testing,Intensity Module,Pytest,25 of 25 passed in 2.00 seconds,Passed
-I13,Regression Testing,All Current Modules,Pytest,41 of 41 passed in 3.74 seconds,Passed
-H01,Histogram Equalization,Clean Document,NumPy vs OpenCV,100 percent pixel matching,Passed
-H02,Histogram Equalization,Dark Document,NumPy vs OpenCV,100 percent pixel matching,Passed
-H03,Histogram Equalization,Low Contrast Document,NumPy vs OpenCV,100 percent pixel matching,Passed
-H04,Histogram Equalization,Noisy Document,NumPy vs OpenCV,100 percent pixel matching,Passed
-H05,Histogram Equalization,Uneven Illumination,NumPy vs OpenCV,100 percent pixel matching,Passed
-H06,Histogram Equalization,All Sample Images,Absolute Difference,Zero difference across 3150000 pixels,Passed
-H07,Visual Evaluation,Low Contrast Document,Histogram Equalization,Improved text and background separation,Completed
-H08,Visual Evaluation,Uneven Illumination,Histogram Equalization,Shadow region became darker,Limitation
-H09,Visual Evaluation,Noisy Document,Histogram Equalization,Noise amplification reduced readability,Limitation
-H10,Distribution Analysis,Low Contrast Document,PDF CDF and Mapping,Background intensity mapped to 255,Completed
-H11,Output Verification,Histogram Equalization,File Count,36 files generated,Passed
-H12,Unit Testing,Histogram Module,Pytest,37 of 37 passed,Passed
-H13,Regression Testing,All Current Modules,Pytest,78 of 78 passed in 6.00 seconds,Passed
-F01,Frequency Domain,Clean Document,FFT Reconstruction,Zero error at reported precision,Passed
-F02,Frequency Domain,Noisy Document,FFT Reconstruction,Zero error at reported precision,Passed
-F03,Frequency Domain,Uneven Illumination,FFT Reconstruction,Zero error at reported precision,Passed
-F04,Frequency Filtering,Three Development Samples,Ideal Low Pass,Three cutoff values evaluated,Completed
-F05,Frequency Filtering,Three Development Samples,Ideal High Pass,Three cutoff values evaluated,Completed
-F06,Frequency Filtering,Three Development Samples,Gaussian Low Pass,Three cutoff values evaluated,Completed
-F07,Frequency Filtering,Three Development Samples,Gaussian High Pass,Three cutoff values evaluated,Completed
-F08,Visual Evaluation,Noisy Document,Ideal LPF D40,Noise reduced with blurring and ringing,Limitation
-F09,Visual Evaluation,Noisy Document,Gaussian LPF D40,Noise reduced with text blurring,Limitation
-F10,Visual Evaluation,Clean Document,Gaussian HPF D40,High frequency details extracted,Completed
-F11,Ringing Analysis,Synthetic Square,Ideal LPF D12,Raw range 50.3276 to 215.1866,Completed
-F12,Ringing Analysis,Synthetic Square,Gaussian LPF D12,Raw range 64 to 192 at reported precision,Completed
-F13,Ringing Analysis,Synthetic Square,Ideal LPF Overshoot,23.1866 intensity levels,Completed
-F14,Ringing Analysis,Synthetic Square,Ideal LPF Undershoot,13.6724 intensity levels,Completed
-F15,Runtime Measurement,Noisy Document,Ideal LPF D40,155.52 ms,Completed
-F16,Runtime Measurement,Noisy Document,Gaussian LPF D40,191.36 ms,Completed
-F17,Output Verification,Frequency Domain,File Count,80 files generated,Passed
-F18,Unit Testing,Frequency Module,Pytest,58 of 58 passed,Passed
-F19,Regression Testing,All Current Modules,Pytest,136 of 136 passed in 6.53 seconds,Passed
-E101,Experiment 1,Four Development Samples,Controlled Comparison,32 configurations evaluated,Completed
-E102,Experiment 1,Dark Document,Contrast Stretching,PSNR 60.1624 and SSIM 0.999991,Completed
-E103,Experiment 1,Low Contrast Document,Contrast Stretching,PSNR 59.9352 and SSIM 0.999991,Completed
-E104,Experiment 1,Uneven Illumination,Gamma 0.5,PSNR 11.8197 and SSIM 0.933128,Completed
-E105,Experiment 1,Noisy Document,Gamma 0.5,PSNR 24.9292 and SSIM 0.562005,Completed
-E106,Failure Analysis,Noisy Document,Histogram Equalization,PSNR decreased to 5.8235,Limitation
-E107,Failure Analysis,Uneven Illumination,Contrast Stretching,Image unchanged,Limitation
-E108,Failure Analysis,Uneven Illumination,Histogram Equalization,PSNR decreased to 5.17,Limitation
-E109,Runtime Analysis,Four Development Samples,Histogram Equalization,Fastest measured method across all four images,Completed
-E110,Runtime Analysis,Four Development Samples,Median Runtime,Five measured executions per method,Completed
-E111,Output Verification,Experiment 1,File Count,42 files generated,Passed
-E112,Unit and Integration Testing,Experiment 1,Pytest,14 of 14 passed,Passed
-E113,Regression Testing,All Current Modules,Pytest,150 of 150 passed in 11.52 seconds,Passed
+Experiment_ID,Technique,Input,Configuration,Observation,Status
+A01,Image Analysis,Five Development Images,Grayscale Statistics,Image properties and intensity distributions extracted,Completed
+A02,Pixel Relationships,Clean Document,4 and 8 Adjacency,Pixel adjacency demonstrated on actual document region,Verified
+I01,Gamma Correction,Dark Document,Gamma 0.5,Mean intensity increased from 98.48 to 156.34,Completed
+I02,Gamma Correction,Dark Document,Gamma 2.0,Further darkening reduced image quality,Limitation
+I03,Contrast Stretching,Low Contrast Document,Min-Max,Intensity range expanded from 89 to 255,Completed
+I04,Contrast Stretching,Uneven Illumination,Min-Max,Image remained unchanged,Limitation
+H01,Histogram Equalization,Five Development Images,NumPy vs OpenCV,100 percent matching across 3150000 pixels,Verified
+H02,Histogram Equalization,Low Contrast Document,Global Equalization,Improved foreground and background separation,Completed
+H03,Histogram Equalization,Noisy Document,Global Equalization,Existing noise became significantly more visible,Limitation
+H04,Histogram Equalization,Uneven Illumination,Global Equalization,Dark regions became more pronounced,Limitation
+F01,Fourier Transform,Three Development Images,FFT and Inverse FFT,Zero reconstruction error at reported precision,Verified
+F02,Frequency Filtering,Three Development Images,Ideal and Gaussian LPF and HPF,36 filtering configurations evaluated,Completed
+F03,Frequency Filtering,Noisy Document,Ideal LPF D40,Noise reduction accompanied by blurring and ringing,Limitation
+F04,Frequency Filtering,Clean Document,Gaussian HPF D40,High frequency character details extracted,Completed
+F05,Ringing Analysis,Synthetic Square,Ideal LPF D12,Raw intensity range 50.3276 to 215.1866,Completed
+F06,Ringing Analysis,Synthetic Square,Gaussian LPF D12,Raw intensity range 64 to 192,Completed
+F07,Ringing Analysis,Synthetic Square,Ideal LPF D12,Overshoot 23.1866 and undershoot 13.6724,Completed
+E101,Intensity Enhancement,Four Degraded Images,Controlled Comparison,32 configurations evaluated,Completed
+E102,Intensity Enhancement,Dark Document,Contrast Stretching,PSNR 60.1624 and SSIM 0.999991,Completed
+E103,Intensity Enhancement,Low Contrast Document,Contrast Stretching,PSNR 59.9352 and SSIM 0.999991,Completed
+E104,Intensity Enhancement,Uneven Illumination,Gamma 0.5,PSNR 11.8197 and SSIM 0.933128,Completed
+E105,Intensity Enhancement,Noisy Document,Gamma 0.5,PSNR 24.9292 and SSIM 0.562005,Completed
+E106,Intensity Enhancement,Noisy Document,Histogram Equalization,PSNR decreased from 22.9317 to 5.8235,Limitation
+E107,Runtime Comparison,Four Degraded Images,Histogram Equalization,Fastest measured intensity enhancement method,Completed
+E301,Filtering Comparison,Clean and Noisy Documents,Spatial vs Frequency,32 configurations evaluated,Completed
+E302,PSNR Comparison,Noisy Document,Median K3,Highest PSNR 23.6789 dB,Completed
+E303,SSIM Comparison,Noisy Document,Gaussian LPF D80,Highest SSIM 0.854714,Completed
+E304,Edge Preservation,Noisy Document,Gaussian Spatial K3,Highest processed edge correlation 0.9518,Completed
+E305,Noise Reduction,Noisy Document,Gaussian LPF D40,Background standard deviation reduced by 90.79 percent,Completed
+E306,Runtime Comparison,Noisy Document,Gaussian Spatial K3,Fastest measured runtime 0.1370 ms,Completed
+E307,Runtime Comparison,Noisy Document,Spatial Domain,Median configuration runtime 0.8856 ms,Completed
+E308,Runtime Comparison,Noisy Document,Frequency Domain,Median configuration runtime 149.3381 ms,Completed
+E309,Filtering Comparison,Clean Document,No Processing,Baseline outperformed all smoothing configurations,Limitation
+V01,Automated Testing,Image Analysis,Pytest,16 of 16 passed,Passed
+V02,Automated Testing,Intensity Transformations,Pytest,25 of 25 passed,Passed
+V03,Automated Testing,Histogram Equalization,Pytest,37 of 37 passed,Passed
+V04,Automated Testing,Frequency Filtering,Pytest,58 of 58 passed,Passed
+V05,Automated Testing,Intensity Experiment,Pytest,14 of 14 passed,Passed
+V06,Automated Testing,Filtering Experiment,Pytest,39 of 39 passed,Passed
+V07,Regression Testing,All Individual Modules,Pytest,189 of 189 passed in 14.67 seconds,Passed
+V08,Output Verification,All Individual Modules,File Count,256 generated output files,Verified

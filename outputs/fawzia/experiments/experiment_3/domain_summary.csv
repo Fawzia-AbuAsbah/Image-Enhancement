@@ -1,0 +1,5 @@
+image,domain,best_psnr_method,best_psnr,best_ssim_method,best_ssim,median_runtime_ms
+clean_document.png,Frequency,gaussian_lowpass_d160,25.258386354576903,gaussian_lowpass_d160,0.9727910908666271,139.95575002627447
+clean_document.png,Spatial,gaussian_spatial_k3,25.662285973434503,median_k3,0.9794198636638293,1.1866999557241797
+noisy_document.png,Frequency,gaussian_lowpass_d160,22.72518253882922,gaussian_lowpass_d80,0.8547138634091226,149.33805004693568
+noisy_document.png,Spatial,median_k3,23.678871193921367,gaussian_spatial_k7,0.8459483467438657,0.8855999913066626

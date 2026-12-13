@@ -1,0 +1,3 @@
+image,best_psnr_method,best_psnr,best_ssim_method,best_ssim,best_edge_method,best_edge_correlation,lowest_noise_method,lowest_noise_std,fastest_method,fastest_runtime_ms
+noisy_document.png,median_k3,23.678871193921367,gaussian_lowpass_d80,0.8547138634091226,baseline,0.9733200753396163,gaussian_lowpass_d40,1.3712224395969455,gaussian_spatial_k3,0.13699999544769526
+clean_document.png,baseline,inf,baseline,1.0,baseline,1.0,mean_k3,0.0,gaussian_spatial_k3,0.2970999339595437
