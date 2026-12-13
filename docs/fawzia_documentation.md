@@ -387,3 +387,226 @@ Final quantitative evaluation and parameter selection will be conducted using th
 ### 11. AI Assistance Disclosure
 
 ChatGPT assisted with algorithm implementation, code explanations, test design, and documentation. All reported numerical results, comparison metrics, and test outcomes were obtained from actual local execution.
+
+---
+
+## Task 4: Frequency Domain Filtering
+
+### 1. Objective
+
+The objective of this task is to implement frequency-domain image processing techniques, investigate the effects of different cutoff frequencies, and analyze the trade-off between noise reduction, detail preservation, and ringing artifacts in document images.
+
+### 2. Fourier Transform Implementation
+
+The two-dimensional Fast Fourier Transform (FFT) was implemented using NumPy.
+
+The processing steps are:
+
+1. Convert the grayscale image to floating-point representation.
+2. Apply the two-dimensional FFT.
+3. Apply FFT Shift to center the zero-frequency component.
+4. Calculate the frequency filter mask.
+5. Multiply the centered spectrum by the filter mask.
+6. Apply Inverse FFT Shift.
+7. Apply the Inverse FFT.
+8. Reconstruct the spatial-domain image.
+
+The logarithmic magnitude spectrum is calculated as:
+
+S(u,v) = log(1 + |F(u,v)|)
+
+FFT reconstruction was verified on all three development images. The maximum reconstruction error was zero at the reported precision of 12 decimal places.
+
+### 3. Implemented Frequency Filters
+
+Four frequency-domain filters were implemented using NumPy.
+
+**Ideal Low-Pass Filter (ILPF)**
+
+Passes frequencies within the cutoff radius and removes frequencies outside it.
+
+**Ideal High-Pass Filter (IHPF)**
+
+Removes frequencies within the cutoff radius and passes frequencies outside it.
+
+**Gaussian Low-Pass Filter (GLPF)**
+
+Gradually attenuates high-frequency components using a Gaussian function.
+
+**Gaussian High-Pass Filter (GHPF)**
+
+Gradually attenuates low-frequency components and removes the DC component.
+
+The Gaussian high-pass mask is constructed as the complement of the Gaussian low-pass mask.
+
+### 4. Experimental Configuration
+
+Three temporary development images were used:
+
+- Clean Document.
+- Noisy Document.
+- Uneven Illumination.
+
+Three cutoff frequencies were evaluated:
+
+- D0 = 15
+- D0 = 40
+- D0 = 80
+
+A total of 36 filtering configurations were executed.
+
+Cutoff frequencies are expressed in DFT grid units. Their effective spatial smoothing strength depends on the image dimensions.
+
+### 5. Cutoff Frequency Analysis
+
+The following raw intensity ranges were obtained for the clean document.
+
+| Filter | Cutoff | Raw Minimum | Raw Maximum |
+|---|---:|---:|---:|
+| Ideal LPF | 15 | 148.89 | 283.27 |
+| Ideal LPF | 40 | 35.43 | 306.62 |
+| Ideal LPF | 80 | -57.82 | 402.88 |
+| Gaussian LPF | 15 | 135.46 | 255.00 |
+| Gaussian LPF | 40 | 56.92 | 255.00 |
+| Gaussian LPF | 80 | 4.85 | 255.00 |
+
+Lower cutoff values produced stronger smoothing and removed more high-frequency information.
+
+Increasing the cutoff allowed more high-frequency components to pass through the low-pass filters, preserving more image details.
+
+The ideal low-pass filter produced intensity values outside the valid 8-bit range before clipping, demonstrating overshoot and undershoot artifacts.
+
+### 6. Visual Analysis
+
+#### Ideal Low-Pass Filtering
+
+The ideal low-pass filter reduced visible noise but caused significant blurring and ringing around document characters.
+
+The abrupt frequency-domain transition introduced oscillations around sharp intensity changes.
+
+At D0 = 40, the filtered noisy document showed reduced noise but weaker text readability.
+
+#### Gaussian Low-Pass Filtering
+
+The Gaussian low-pass filter produced smoother transitions and less visible ringing than the ideal low-pass filter.
+
+However, it also blurred document characters, demonstrating the trade-off between noise reduction and detail preservation.
+
+#### High-Pass Filtering
+
+The high-pass filters extracted high-frequency information associated with document edges and fine details.
+
+The raw high-pass response contains both positive and negative intensity values.
+
+A signed visualization was implemented where:
+
+- Zero response is represented by intensity 128.
+- Negative responses appear darker.
+- Positive responses appear brighter.
+
+High-pass visualizations are intended for frequency and edge analysis and are not treated as fully restored document images.
+
+### 7. Ringing Effect Demonstration
+
+A synthetic 256 × 256 image containing a sharp-edged square was generated.
+
+The background intensity was 64, and the square intensity was 192.
+
+Both ideal and Gaussian low-pass filters were evaluated using D0 = 12.
+
+| Method | Raw Minimum | Raw Maximum |
+|---|---:|---:|
+| Original | 64.0000 | 192.0000 |
+| Ideal LPF | 50.3276 | 215.1866 |
+| Gaussian LPF | 64.0000 | 192.0000 |
+
+The ideal low-pass filter produced the following deviations:
+
+- Overshoot: 23.1866 intensity levels.
+- Undershoot: 13.6724 intensity levels.
+
+The Gaussian low-pass filter showed no significant overshoot or undershoot at the reported precision in this experiment.
+
+The center-row intensity profiles clearly demonstrate the oscillations produced by the ideal filter and the smoother transitions produced by the Gaussian filter.
+
+### 8. Runtime Measurements
+
+The following processing times were recorded for the noisy document.
+
+| Cutoff | Ideal LPF (ms) | Gaussian LPF (ms) |
+|---|---:|---:|
+| 15 | 148.03 | 164.58 |
+| 40 | 155.52 | 191.36 |
+| 80 | 150.57 | 323.31 |
+
+These preliminary measurements represent individual executions.
+
+Repeated runtime measurements will be used in the controlled experiments to obtain more reliable performance comparisons.
+
+### 9. Failure Cases and Limitations
+
+- Strong low-pass filtering removes useful document details along with noise.
+- Ideal filtering introduces ringing around sharp edges.
+- Clipping may hide the magnitude of raw filtering artifacts.
+- High-pass filtering alone does not reconstruct a complete readable document.
+- High-pass filtering may retain or emphasize high-frequency noise.
+- Global frequency filtering does not necessarily correct uneven illumination.
+- FFT-based filtering without explicit padding assumes periodic image boundaries and may introduce boundary artifacts.
+- Visual noise reduction does not necessarily indicate better restoration quality.
+
+Quantitative comparisons using PSNR and SSIM will be performed during the controlled experiments.
+
+### 10. Unit Testing
+
+The frequency-domain module was evaluated using Pytest.
+
+| Test Category | Passed | Total |
+|---|---:|---:|
+| FFT and Reconstruction | 6 | 6 |
+| Magnitude Spectrum | 3 | 3 |
+| Distance Matrix | 3 | 3 |
+| Frequency Masks | 21 | 21 |
+| Frequency Filtering | 13 | 13 |
+| Output Conversion | 3 | 3 |
+| Input Validation | 3 | 3 |
+| Ringing Effect | 2 | 2 |
+| Output Files | 4 | 4 |
+| Total | 58 | 58 |
+
+Combined regression testing results:
+
+| Module | Passed | Total |
+|---|---:|---:|
+| Image Analysis | 16 | 16 |
+| Intensity Transformations | 25 | 25 |
+| Histogram Equalization | 37 | 37 |
+| Frequency Domain Filtering | 58 | 58 |
+| Total | 136 | 136 |
+
+All 136 tests passed in 6.53 seconds, with no failures.
+
+The tests verified Fourier reconstruction, DC preservation and removal, complementary filter masks, cutoff behavior, output properties, ringing effects, and output file generation.
+
+### 11. Generated Outputs
+
+A total of 80 output files were generated:
+
+- 36 processed images.
+- 36 filtering comparison figures.
+- 3 original spectrum figures.
+- 4 ringing demonstration files.
+- 1 frequency filtering summary CSV.
+
+All files are stored in:
+
+`outputs/fawzia/frequency/`
+
+### 12. Current Status
+
+Frequency-domain filtering implementation, preliminary experiments, visual analysis, and regression testing are complete.
+
+Final performance comparisons and parameter selection remain part of the controlled experiments on the shared development dataset.
+
+### 13. AI Assistance Disclosure
+
+ChatGPT assisted with implementation, mathematical explanations, test design, visual result interpretation, and documentation. All reported numerical measurements and test results were obtained from actual local program execution.

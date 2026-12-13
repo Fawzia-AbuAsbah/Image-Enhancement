@@ -32,3 +32,22 @@ H10,Distribution Analysis,Low Contrast Document,PDF CDF and Mapping,Background i
 H11,Output Verification,Histogram Equalization,File Count,36 files generated,Passed
 H12,Unit Testing,Histogram Module,Pytest,37 of 37 passed,Passed
 H13,Regression Testing,All Current Modules,Pytest,78 of 78 passed in 6.00 seconds,Passed
+F01,Frequency Domain,Clean Document,FFT Reconstruction,Zero error at reported precision,Passed
+F02,Frequency Domain,Noisy Document,FFT Reconstruction,Zero error at reported precision,Passed
+F03,Frequency Domain,Uneven Illumination,FFT Reconstruction,Zero error at reported precision,Passed
+F04,Frequency Filtering,Three Development Samples,Ideal Low Pass,Three cutoff values evaluated,Completed
+F05,Frequency Filtering,Three Development Samples,Ideal High Pass,Three cutoff values evaluated,Completed
+F06,Frequency Filtering,Three Development Samples,Gaussian Low Pass,Three cutoff values evaluated,Completed
+F07,Frequency Filtering,Three Development Samples,Gaussian High Pass,Three cutoff values evaluated,Completed
+F08,Visual Evaluation,Noisy Document,Ideal LPF D40,Noise reduced with blurring and ringing,Limitation
+F09,Visual Evaluation,Noisy Document,Gaussian LPF D40,Noise reduced with text blurring,Limitation
+F10,Visual Evaluation,Clean Document,Gaussian HPF D40,High frequency details extracted,Completed
+F11,Ringing Analysis,Synthetic Square,Ideal LPF D12,Raw range 50.3276 to 215.1866,Completed
+F12,Ringing Analysis,Synthetic Square,Gaussian LPF D12,Raw range 64 to 192 at reported precision,Completed
+F13,Ringing Analysis,Synthetic Square,Ideal LPF Overshoot,23.1866 intensity levels,Completed
+F14,Ringing Analysis,Synthetic Square,Ideal LPF Undershoot,13.6724 intensity levels,Completed
+F15,Runtime Measurement,Noisy Document,Ideal LPF D40,155.52 ms,Completed
+F16,Runtime Measurement,Noisy Document,Gaussian LPF D40,191.36 ms,Completed
+F17,Output Verification,Frequency Domain,File Count,80 files generated,Passed
+F18,Unit Testing,Frequency Module,Pytest,58 of 58 passed,Passed
+F19,Regression Testing,All Current Modules,Pytest,136 of 136 passed in 6.53 seconds,Passed
