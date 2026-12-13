@@ -18,3 +18,7 @@ timestamp,task,activity,result
 2026-12-13T18:44:45+02:00,Task 3,Visual and frozen data review,"Six matched comparison sheets, padding and fixed-scale difference inspected. All 31 frozen manifest entries matched."
 2026-12-13T20:09:43+02:00,Task 4,Evaluation implementation and integration validation,16 mathematical checks passed. Three moderate development cases with fixed 3x3 median and five timed calls each.
 2026-12-13T20:13:36.650913+02:00,Task 4,Regression and integrity review,76 tests passed. pip check passed. Verified 31 manifest records and 240 variants including 15 replays. Added visual rubric without ratings.
+2026-12-13T20:29:53+02:00,Task 5,Development smoke,"dev_clean_012 moderate Gaussian, ten records in 45.38 s, isolated temporary directory."
+2026-12-13T20:30:21.594657+02:00,Task 5,CE2 start,Sequential run with frozen configuration af2463163e7e25869628832fd3abb6b371f49c436a57105b5cfc3e259940a63c
+2026-12-13T21:52:58.770637+02:00,Task 5,CE2 complete,"96 baselines, 864 restorations, 4320 measured samples and 5184 total filter calls."
+2026-12-13T21:56:12.525940+02:00,Task 5,Analysis and verification,"54 cells, 26 derived tables, 14 figures, six replayed scores, 96 tests passed. All 240 variants verified."

@@ -506,3 +506,89 @@ or formal Experiment 2 was performed.
 
 Codex assisted with implementation, numerical checks, tests, review artifacts,
 documentation and packaging. Independent student review remains pending.
+
+## Task 5 ? Controlled Experiment 2 (Balsam)
+
+See [scientific findings](outputs/experiment_2/experiment_findings.md) for
+numerical tables, plots, development recommendations and exceptions. This
+study measures the effects of filter, size, noise type and severity. Only the
+16 clean development references and 96 aligned Task 2 variants were eligible.
+The primary set keeps the conditional manuscript dev_clean_001. Testing and
+real-degraded pages were excluded. File digests, metadata lineage, shape and
+dtype are checked. No new noise is drawn.
+
+### Reproduction from the repository root
+
+Use the pinned Python 3.13.14 environment. The following commands run a
+temporary smoke test, a fresh experiment, analysis and verification respectively.
+
+```powershell
+.\.venv\Scripts\python.exe -m experiments.experiment_2 --smoke
+.\.venv\Scripts\python.exe -m experiments.experiment_2
+.\.venv\Scripts\python.exe -m experiments.analyze_experiment_2
+.\.venv\Scripts\python.exe -m experiments.analyze_experiment_2 --check --replay
+.\.venv\Scripts\python.exe -m pytest tests/ -v
+```
+
+For existing results use the fourth command. The runner refuses to overwrite
+a complete run. For a fresh run use a separate copy without outputs/experiment_2
+and with the full local Task 2 inputs. Rerunning an interrupted job resumes at
+the last atomic ten-row checkpoint with the same design and environment.
+Keep inputs and code fixed. Each completed block stores one baseline and nine
+independent candidates. The manifest records segments and exceptions.
+Only a complete run is eligible for analysis. Running analysis without --check
+rebuilds tables and plots. The written interpretation describes this particular run.
+
+### Protocol and data dictionary
+
+The version 1 JSON design is digest-checked. Python Random(42) orders sources,
+then inputs within sources and candidates within inputs. This random stream
+is independent of the archived degradation seeds. execution_order starts at 1.
+One immutable noisy array feeds each of three OpenCV methods at 3, 5 and 7 px.
+Gaussian sigma 0 requests automatic selection. The separately validated NumPy
+Mean demonstrates convolution and would duplicate the Mean treatment.
+
+Task 4 full-resolution settings apply, including fixed peak 255, uniform
+7x7 sample SSIM, K1 .01, K2 .03, Sobel 3 threshold 50, tolerant F1 at 1
+and exact F1 at 0. The reference mask is reused. Blank scores denote missing
+values and inf denotes exact PSNR. Baselines omit runtime and changes.
+All deltas equal restored minus noisy. Lower MSE and higher other scores
+indicate improvement. The output hash covers the ASCII prefix
+`uint8:{height}x{width}:C:` with decimal dimensions followed by raw row-major
+bytes. Source and input hashes cover encoded files.
+
+Under outputs/experiment_2, raw_results.csv records 96 baselines and 864 outputs.
+runtime_samples.csv contains 4,320 filter-only durations, indexed from 1 per
+case. One unmeasured warmup plus five measured calls gave 5,184 invocations.
+The official segment ran for 4957.12 s. The ten-row smoke test used 54 extra
+calls. The initial figure rendering used seven and the representative replay
+used three. Each subsequent replay adds three. Packaging renders three more.
+Unit tests are separate. Historical runtime includes no loading, scoring or
+plotting. See environment.json and run_manifest.json for system and timing.
+
+Summary files group by the factors in their names. For each metric, first
+average finite values within document (median for times), then report count
+of valid documents, mean, median, population SD and extrema across documents.
+PSNR is averaged in dB without pooling squared errors. Missing and infinite
+counts and direction counts refer to individual records. Within 1e-12 of zero
+counts as unchanged. The 54 primary cells each contain 16 distinct pages.
+The without_001 tables repeat this process with 15. In parameter_rankings.csv,
+rank 1 maximizes mean SSIM with ties by higher mean PSNR, higher exact F1,
+lower median latency, then alphabetical method and smaller size. Other rankings
+place the specified objective first and omit its duplicate. Speed is minimized.
+Unavailable aggregates sort last. No composite score is used.
+
+Median 3 led impulse SSIM (.98142 pooled). Gaussian noise favored Median 3,
+Gaussian 5 and Gaussian 7 at increasing severities. Pooled Gaussian 7 led SSIM
+(.86758) while Median 3 led PSNR. See edge_sensitivity.csv and
+conditional_reference_sensitivity.csv for metric and reference dependence.
+The failure table selects worst changes, disagreement, large tolerance gap
+and maximum gains using the JSON rules. The preset 3 to 7 trade-off had no
+qualifying pair. A separate adjacent-size check is labeled exploratory.
+Repeated severity draws, boundary differences, large backgrounds, variable
+system load and 16 documents limit interpretation. No OCR or held-out claims.
+
+All 96 tests passed (76 previous and 20 new, zero failures or skips). All
+240 existing variants verified with 15 deterministic replays. Codex assisted
+with experimental code, execution, checks, analysis, plots, documentation
+and review packaging. Independent student verification remains pending.
