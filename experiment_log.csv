@@ -6,3 +6,9 @@ timestamp,task,activity,result
 2026-12-12T20:58:15+02:00,Task 1 refinement,Source and duplicate review,"30 distinct original hashes and 30 PNG hashes. 435 pairs, minimum DCT distance 76/255, no flags at 36. Regenerated manifest."
 2026-12-12T20:58:58+02:00,Task 1 refinement,Development review,"20 development pages audited. 15 suitable clean references, one conditional manuscript and four real degraded pages without paired references. Contact sheet refreshed."
 2026-12-12T21:00:22+02:00,Task 1 refinement,Final dataset verification,"8 collected, 8 passed, 0 failed, 0 skipped. Verified 30 source hashes against temporary downloads. Metadata raw and filtered git hash-object agree. Seed 42 and manifest checks passed."
+2026-12-12T23:48:43.996835+02:00,Task 2,Batch preflight,16 clean development references. Raw estimate 1650258735 bytes. Available at generation 83443367936 bytes.
+2026-12-12T23:49:41.425462+02:00,Task 2,Development generation,"240 PNGs, 379354758 bytes. Master seed 42. No testing or real-degraded variants."
+2026-12-12T23:50:05.706944+02:00,Task 2,pytest tests/ -v,"32 collected, 32 passed, 0 failed, 0 skipped."
+2026-12-12T23:50:28.760960+02:00,Task 2,Full batch verification,Verified 240 PNGs and records. All 15 dev_clean_001 variants reproduced identical pixels and PNG bytes.
+2026-12-12T23:51:35.724323+02:00,Task 2,Review artifacts,"Three development comparison sheets, six illumination ramps in one figure, 15 summary rows."
+2026-12-12T23:52:30.592936+02:00,Task 2,Independent integrity and review replay,240 distinct grayscale PNGs passed Pillow verification. All 31 frozen manifest entries unchanged. All 15 moderate review pairs replayed with matching pixels and bytes.

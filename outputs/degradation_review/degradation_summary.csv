@@ -1,0 +1,16 @@
+method,severity,parameters,variants,png_bytes
+gaussian_noise,mild,"{""mean"":0.0,""sigma"":5}",16,66247942
+gaussian_noise,moderate,"{""mean"":0.0,""sigma"":15}",16,70813226
+gaussian_noise,severe,"{""mean"":0.0,""sigma"":30}",16,75362135
+salt_and_pepper,mild,"{""amount"":0.01,""salt_ratio"":0.5}",16,12908164
+salt_and_pepper,moderate,"{""amount"":0.05,""salt_ratio"":0.5}",16,19248462
+salt_and_pepper,severe,"{""amount"":0.1,""salt_ratio"":0.5}",16,23835068
+uneven_illumination,mild,"{""direction"":""horizontal"",""strength"":0.2}",16,11844963
+uneven_illumination,moderate,"{""direction"":""horizontal"",""strength"":0.4}",16,11842913
+uneven_illumination,severe,"{""direction"":""horizontal"",""strength"":0.6}",16,11835663
+gaussian_blur,mild,"{""kernel_size"":7,""sigma"":0.8}",16,14678806
+gaussian_blur,moderate,"{""kernel_size"":11,""sigma"":1.5}",16,16050254
+gaussian_blur,severe,"{""kernel_size"":19,""sigma"":3.0}",16,16249950
+low_contrast,mild,"{""factor"":0.75}",16,10086269
+low_contrast,moderate,"{""factor"":0.5}",16,9596057
+low_contrast,severe,"{""factor"":0.25}",16,8754886
