@@ -1,0 +1,5 @@
+image,best_psnr_method,best_psnr,best_ssim_method,best_ssim,fastest_processing_method,fastest_runtime_ms
+dark_document.png,contrast_stretching,60.16241818078592,contrast_stretching,0.9999911816730472,histogram_equalization,6.105400039814413
+low_contrast_document.png,contrast_stretching,59.93515536242952,contrast_stretching,0.999990795206344,histogram_equalization,5.1660999888554215
+uneven_illumination.png,gamma_0.5,11.819673072637082,gamma_0.5,0.9331280126477327,histogram_equalization,4.935799981467426
+noisy_document.png,gamma_0.5,24.929151854851256,gamma_0.5,0.5620048355272698,histogram_equalization,4.462199984118342

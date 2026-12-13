@@ -610,3 +610,241 @@ Final performance comparisons and parameter selection remain part of the control
 ### 13. AI Assistance Disclosure
 
 ChatGPT assisted with implementation, mathematical explanations, test design, visual result interpretation, and documentation. All reported numerical measurements and test results were obtained from actual local program execution.
+---
+
+## Task 5: Controlled Experiment 1 — Intensity Enhancement Comparison
+
+### 1. Objective
+
+The objective of this experiment is to compare classical intensity enhancement techniques under different document degradation conditions and evaluate their effectiveness using quantitative metrics, visual comparisons, and processing runtime.
+
+The experiment also investigates cases where enhancement improves or worsens document quality.
+
+### 2. Experimental Setup
+
+Four degraded images derived from the same synthetic clean reference document were used:
+
+- Dark Document.
+- Low-Contrast Document.
+- Uneven Illumination.
+- Gaussian Noise.
+
+All images have a resolution of 700 × 900 pixels and an 8-bit grayscale representation.
+
+The following configurations were evaluated:
+
+- Degraded baseline without processing.
+- Gamma correction with γ = 0.5.
+- Gamma correction with γ = 0.8.
+- Gamma correction with γ = 1.0.
+- Gamma correction with γ = 1.5.
+- Gamma correction with γ = 2.0.
+- Contrast stretching.
+- Histogram equalization implemented using NumPy.
+
+A total of 32 configurations were evaluated across the four degraded images.
+
+The previously implemented enhancement functions were reused without duplicating their algorithms.
+
+### 3. Evaluation Metrics
+
+The processed images were compared against the original clean reference using:
+
+**Mean Squared Error (MSE)**
+
+Measures the average squared difference between reference and processed pixel values.
+
+**Peak Signal-to-Noise Ratio (PSNR)**
+
+PSNR = 10 × log10(255² / MSE)
+
+Higher PSNR indicates lower squared reconstruction error.
+
+**Structural Similarity Index (SSIM)**
+
+Measures similarity in luminance, contrast, and structural information between the reference and processed images.
+
+**Processing Runtime**
+
+Each enhancement method was executed once for warm-up and five additional times for measurement. The median execution time was recorded in milliseconds.
+
+Image loading, metric calculation, visualization, and output saving were excluded from runtime measurements.
+
+### 4. Baseline Comparison
+
+Each processed image was evaluated relative to the corresponding degraded baseline.
+
+The improvements were calculated as:
+
+ΔPSNR = PSNR_processed − PSNR_baseline
+
+ΔSSIM = SSIM_processed − SSIM_baseline
+
+Positive differences indicate improvement according to the corresponding metric, while negative differences indicate degradation.
+
+The baseline was included in the best-method selection to avoid selecting an enhancement method when processing produces worse results.
+
+### 5. Experimental Results
+
+The best-performing configurations were:
+
+| Degradation | Best Method | PSNR (dB) | SSIM |
+|---|---|---:|---:|
+| Dark Document | Contrast Stretching | 60.1624 | 0.999991 |
+| Low Contrast | Contrast Stretching | 59.9352 | 0.999991 |
+| Uneven Illumination | Gamma 0.5 | 11.8197 | 0.933128 |
+| Gaussian Noise | Gamma 0.5 | 24.9292 | 0.562005 |
+
+The same method achieved the highest PSNR and SSIM for each of the four tested images.
+
+### 6. Dark Document Analysis
+
+Contrast stretching achieved the best restoration result.
+
+PSNR increased from approximately 4.61 dB to 60.1624 dB, while SSIM increased from approximately 0.6612 to 0.999991.
+
+This high restoration accuracy is explained by the linear intensity reduction used to generate the synthetic dark document.
+
+Contrast stretching approximately reverses this degradation. Small remaining differences are caused by intensity quantization and rounding.
+
+Gamma correction with values greater than 1 further darkened the document and reduced restoration quality.
+
+### 7. Low-Contrast Document Analysis
+
+| Method | PSNR (dB) | SSIM |
+|---|---:|---:|
+| Baseline | 10.0491 | 0.8875 |
+| Gamma 0.5 | 14.3032 | 0.9122 |
+| Gamma 0.8 | 11.5467 | 0.9038 |
+| Gamma 1.0 | 10.0491 | 0.8875 |
+| Gamma 1.5 | 7.3955 | 0.8221 |
+| Gamma 2.0 | 5.6363 | 0.7339 |
+| Contrast Stretching | 59.9352 | 0.999991 |
+| Histogram Equalization | 18.8578 | 0.9581 |
+
+Contrast stretching achieved nearly perfect restoration for the tested synthetic low-contrast image.
+
+Histogram equalization improved foreground and background separation but compressed intermediate grayscale values around document characters.
+
+Gamma correction with γ = 0.5 improved the numerical metrics but also brightened the text, limiting its visual effectiveness.
+
+### 8. Uneven Illumination Analysis
+
+Gamma correction with γ = 0.5 achieved the highest PSNR and SSIM among the evaluated methods.
+
+| Metric | Baseline | Gamma 0.5 |
+|---|---:|---:|
+| PSNR (dB) | 7.49 | 11.8197 |
+| SSIM | 0.8163 | 0.933128 |
+
+Contrast stretching produced no improvement because the original image already covered the full intensity range.
+
+Histogram equalization reduced PSNR to approximately 5.17 dB and SSIM to 0.6747.
+
+Although gamma correction improved the overall brightness, it did not completely correct the spatial illumination variations.
+
+### 9. Noisy Document Analysis
+
+| Method | PSNR (dB) | SSIM |
+|---|---:|---:|
+| Baseline | 22.9317 | 0.3218 |
+| Gamma 0.5 | 24.9292 | 0.5620 |
+| Gamma 0.8 | 24.3199 | 0.3885 |
+| Gamma 1.0 | 22.9317 | 0.3218 |
+| Gamma 1.5 | 19.7939 | 0.2323 |
+| Gamma 2.0 | 17.5794 | 0.1906 |
+| Contrast Stretching | 22.9317 | 0.3218 |
+| Histogram Equalization | 5.8235 | 0.0673 |
+
+Histogram equalization significantly amplified the visibility of existing noise.
+
+PSNR decreased by approximately 17.1082 dB compared with the degraded baseline.
+
+Gamma correction with γ = 0.5 achieved the best numerical results among the evaluated intensity transformations. However, gamma correction is not a dedicated noise removal technique.
+
+Dedicated spatial and frequency-domain smoothing methods will be investigated in Experiment 3.
+
+### 10. Runtime Analysis
+
+Histogram equalization achieved the lowest measured processing runtime for all four development images.
+
+| Image | Fastest Method | Median Runtime (ms) |
+|---|---|---:|
+| Dark Document | Histogram Equalization | 6.1054 |
+| Low Contrast | Histogram Equalization | 5.1661 |
+| Uneven Illumination | Histogram Equalization | 4.9358 |
+| Gaussian Noise | Histogram Equalization | 4.4622 |
+
+The average of the four median runtimes was approximately 5.17 ms.
+
+Despite being the fastest method in this experiment, histogram equalization did not achieve the highest restoration quality for any of the four tested degradation conditions.
+
+### 11. Failure Cases and Limitations
+
+- Gamma values greater than 1 can worsen dark documents.
+- Contrast stretching cannot improve an image that already covers the full intensity range using the implemented min-max transformation.
+- Global histogram equalization can amplify existing noise.
+- Global enhancement techniques cannot independently correct spatial illumination variations.
+- Faster processing does not necessarily indicate better restoration quality.
+- Higher PSNR and SSIM do not necessarily guarantee better text readability.
+- The unusually high restoration scores for contrast stretching are related to the synthetic linear degradation models.
+- All four degraded images were derived from a single clean document, limiting the generalizability of the results.
+
+The findings represent preliminary development results rather than final conclusions about real-world document images.
+
+### 12. Unit and Integration Testing
+
+The experiment module was evaluated using 14 automated tests.
+
+| Test Category | Passed | Total |
+|---|---:|---:|
+| Evaluation Metrics | 4 | 4 |
+| Runtime Benchmarking | 3 | 3 |
+| Method Configurations | 2 | 2 |
+| Results Summary | 2 | 2 |
+| Formatting and Error Handling | 2 | 2 |
+| Full Experiment Integration | 1 | 1 |
+| Total | 14 | 14 |
+
+The integration test verified the complete experiment workflow, including enhancement, metric calculation, baseline comparison, result selection, and output file generation.
+
+Combined regression testing results:
+
+| Module | Passed | Total |
+|---|---:|---:|
+| Image Analysis | 16 | 16 |
+| Intensity Transformations | 25 | 25 |
+| Histogram Equalization | 37 | 37 |
+| Frequency Domain Filtering | 58 | 58 |
+| Controlled Experiment 1 | 14 | 14 |
+| Total | 150 | 150 |
+
+All 150 tests passed in 11.52 seconds, with no failures.
+
+### 13. Generated Outputs
+
+A total of 42 files were generated:
+
+- 28 processed images.
+- 4 individual metrics CSV files.
+- 4 visual comparison figures.
+- 4 metric comparison charts.
+- 2 overall summary CSV files.
+
+The results are stored in:
+
+`outputs/fawzia/experiments/experiment_1/`
+
+### 14. Conclusion
+
+The experimental results demonstrate that no single intensity enhancement technique is optimal for all document degradation conditions.
+
+Contrast stretching was highly effective for the synthetic dark and low-contrast documents, while gamma correction with γ = 0.5 achieved better results for the unevenly illuminated and noisy samples among the tested intensity transformations.
+
+Histogram equalization achieved the fastest recorded processing times but demonstrated significant limitations when applied to noisy documents.
+
+Final method selection will require further evaluation using the shared development dataset and additional degradation conditions.
+
+### 15. AI Assistance Disclosure
+
+ChatGPT assisted with experimental implementation, test design, interpretation of results, and documentation. All reported numerical measurements and testing outcomes were obtained from actual local program execution.

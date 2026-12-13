@@ -51,3 +51,16 @@ F16,Runtime Measurement,Noisy Document,Gaussian LPF D40,191.36 ms,Completed
 F17,Output Verification,Frequency Domain,File Count,80 files generated,Passed
 F18,Unit Testing,Frequency Module,Pytest,58 of 58 passed,Passed
 F19,Regression Testing,All Current Modules,Pytest,136 of 136 passed in 6.53 seconds,Passed
+E101,Experiment 1,Four Development Samples,Controlled Comparison,32 configurations evaluated,Completed
+E102,Experiment 1,Dark Document,Contrast Stretching,PSNR 60.1624 and SSIM 0.999991,Completed
+E103,Experiment 1,Low Contrast Document,Contrast Stretching,PSNR 59.9352 and SSIM 0.999991,Completed
+E104,Experiment 1,Uneven Illumination,Gamma 0.5,PSNR 11.8197 and SSIM 0.933128,Completed
+E105,Experiment 1,Noisy Document,Gamma 0.5,PSNR 24.9292 and SSIM 0.562005,Completed
+E106,Failure Analysis,Noisy Document,Histogram Equalization,PSNR decreased to 5.8235,Limitation
+E107,Failure Analysis,Uneven Illumination,Contrast Stretching,Image unchanged,Limitation
+E108,Failure Analysis,Uneven Illumination,Histogram Equalization,PSNR decreased to 5.17,Limitation
+E109,Runtime Analysis,Four Development Samples,Histogram Equalization,Fastest measured method across all four images,Completed
+E110,Runtime Analysis,Four Development Samples,Median Runtime,Five measured executions per method,Completed
+E111,Output Verification,Experiment 1,File Count,42 files generated,Passed
+E112,Unit and Integration Testing,Experiment 1,Pytest,14 of 14 passed,Passed
+E113,Regression Testing,All Current Modules,Pytest,150 of 150 passed in 11.52 seconds,Passed
