@@ -1,0 +1,8 @@
+{
+    "identical": true,
+    "max_absolute_difference": 0,
+    "mean_absolute_difference": 0.0,
+    "different_pixels": 0,
+    "total_pixels": 630000,
+    "matching_percentage": 100.0
+}

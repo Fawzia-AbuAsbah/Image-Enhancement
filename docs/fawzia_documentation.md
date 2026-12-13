@@ -222,3 +222,168 @@ The final evaluation and parameter selection will be performed using the shared 
 ### 10. AI Assistance Disclosure
 
 ChatGPT assisted with implementation, algorithm explanations, test design, and documentation. All reported experimental values and test results were obtained from actual local execution.
+
+---
+
+## Task 3: Histogram Equalization From Scratch
+
+### 1. Objective
+
+The objective of this task is to implement histogram equalization from scratch using NumPy, verify its correctness against OpenCV, and investigate its effectiveness under different document degradation conditions.
+
+### 2. Algorithm Implementation
+
+The histogram equalization algorithm was implemented using the following steps:
+
+1. Calculate the image histogram.
+2. Calculate the Probability Distribution Function (PDF).
+3. Calculate the Cumulative Distribution Function (CDF).
+4. Construct the intensity mapping using CDF normalization.
+5. Apply the mapping to all image pixels using a lookup table.
+6. Return the equalized grayscale image.
+
+The implementation uses the following intensity mapping equation:
+
+s = round(255 × (CDF(r) − CDF_min) / (1 − CDF_min))
+
+The normalized CDF formulation was selected to make the implementation comparable with OpenCV's histogram equalization method.
+
+Constant images are handled separately to prevent division by zero.
+
+### 3. Implementation Properties
+
+- Implemented from scratch using NumPy.
+- No predefined histogram equalization function is used in the custom implementation.
+- Supports grayscale uint8 images.
+- Preserves image dimensions.
+- Maintains the intensity range of 0–255.
+- Does not modify the original image.
+- Handles constant images and invalid inputs.
+- Uses vectorized intensity mapping.
+
+### 4. OpenCV Verification
+
+The custom implementation was compared against `cv2.equalizeHist()` using five temporary development images.
+
+| Image | Original Range | Equalized Range | Matching Percentage | Maximum Difference |
+|---|---|---|---:|---:|
+| Clean Document | 0–255 | 0–255 | 100% | 0 |
+| Dark Document | 0–102 | 0–255 | 100% | 0 |
+| Low Contrast | 85–174 | 0–255 | 100% | 0 |
+| Noisy Document | 0–255 | 0–255 | 100% | 0 |
+| Uneven Illumination | 0–255 | 0–255 | 100% | 0 |
+
+A total of 3,150,000 pixels were compared across the five images.
+
+- Different pixels: 0
+- Maximum absolute difference: 0
+- Mean absolute difference: 0
+- Matching percentage: 100%
+
+These results demonstrate complete agreement between the custom NumPy implementation and OpenCV for the tested development samples.
+
+This agreement verifies implementation consistency but does not establish enhancement quality.
+
+### 5. PDF, CDF, and Intensity Mapping
+
+The PDF of the low-contrast document shows a dominant peak at intensity 174, corresponding to the document background.
+
+The CDF increases sharply at this intensity because most image pixels belong to the background.
+
+The resulting intensity mapping transforms the background to 255 while mapping most text and intermediate edge intensities to relatively low values.
+
+Histogram equalization does not necessarily produce a perfectly uniform histogram because digital images have discrete intensity levels and repeated pixel values.
+
+### 6. Visual Results and Interpretation
+
+#### Low-Contrast Document
+
+Histogram equalization expanded the intensity range from 85–174 to 0–255.
+
+The resulting document has a white background and darker text, improving visual separation between the foreground and background.
+
+However, the compression of intermediate intensity levels may reduce fine grayscale transitions around character edges.
+
+#### Uneven Illumination
+
+Histogram equalization redistributed the intensity values but did not eliminate spatial variations in illumination.
+
+The darker region became more pronounced, reducing text readability in the affected area.
+
+This demonstrates the limitation of global histogram equalization when applied to documents with spatially varying illumination.
+
+#### Noisy Document
+
+Histogram equalization significantly increased the visibility of existing Gaussian noise.
+
+The background became highly textured, and text readability decreased.
+
+This demonstrates noise amplification caused by applying global contrast enhancement to noisy images.
+
+The observation motivates investigating whether denoising before enhancement produces better restoration results.
+
+### 7. Failure Cases and Limitations
+
+- Global histogram equalization cannot independently correct different illumination regions.
+- Existing noise may become more visible after equalization.
+- Fine grayscale transitions around document edges may be compressed.
+- A wider or more distributed histogram does not guarantee improved visual quality.
+- Matching OpenCV does not guarantee that the enhanced image is closer to the clean reference.
+
+These limitations will be investigated further during the controlled experiments.
+
+### 8. Unit Testing
+
+The histogram equalization module was evaluated using Pytest.
+
+| Test Category | Passed | Total |
+|---|---:|---:|
+| Histogram | 3 | 3 |
+| PDF | 3 | 3 |
+| CDF | 3 | 3 |
+| Intensity Mapping | 4 | 4 |
+| Histogram Equalization | 10 | 10 |
+| OpenCV Comparison | 6 | 6 |
+| Input Validation | 4 | 4 |
+| Output Files | 4 | 4 |
+| Total | 37 | 37 |
+
+The combined regression testing results were:
+
+| Module | Passed | Total |
+|---|---:|---:|
+| Image Analysis | 16 | 16 |
+| Intensity Transformations | 25 | 25 |
+| Histogram Equalization | 37 | 37 |
+| Total | 78 | 78 |
+
+All 78 tests passed in 6.00 seconds, with no failures.
+
+The random-image comparison tests permit a maximum one-level difference to account for potential numerical precision and rounding differences between implementations.
+
+### 9. Generated Outputs
+
+The module generated 36 output files, including:
+
+- NumPy equalized images.
+- OpenCV equalized images.
+- Absolute difference images.
+- Histogram, PDF, CDF, and intensity mapping data.
+- Before-and-after comparison figures.
+- Distribution plots.
+- Comparison metrics.
+- Overall comparison summary.
+
+All output files are stored in:
+
+`outputs/fawzia/histogram/`
+
+### 10. Current Status
+
+Histogram equalization implementation, preliminary validation, visual analysis, and regression testing are complete.
+
+Final quantitative evaluation and parameter selection will be conducted using the shared development dataset.
+
+### 11. AI Assistance Disclosure
+
+ChatGPT assisted with algorithm implementation, code explanations, test design, and documentation. All reported numerical results, comparison metrics, and test outcomes were obtained from actual local execution.

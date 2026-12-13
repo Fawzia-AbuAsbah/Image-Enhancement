@@ -19,3 +19,16 @@ I10,Gamma Correction,Uneven Illumination,Five Gamma Values,All outputs generated
 I11,Output Verification,Intensity Transformations,File Count,36 files generated,Passed
 I12,Unit Testing,Intensity Module,Pytest,25 of 25 passed in 2.00 seconds,Passed
 I13,Regression Testing,All Current Modules,Pytest,41 of 41 passed in 3.74 seconds,Passed
+H01,Histogram Equalization,Clean Document,NumPy vs OpenCV,100 percent pixel matching,Passed
+H02,Histogram Equalization,Dark Document,NumPy vs OpenCV,100 percent pixel matching,Passed
+H03,Histogram Equalization,Low Contrast Document,NumPy vs OpenCV,100 percent pixel matching,Passed
+H04,Histogram Equalization,Noisy Document,NumPy vs OpenCV,100 percent pixel matching,Passed
+H05,Histogram Equalization,Uneven Illumination,NumPy vs OpenCV,100 percent pixel matching,Passed
+H06,Histogram Equalization,All Sample Images,Absolute Difference,Zero difference across 3150000 pixels,Passed
+H07,Visual Evaluation,Low Contrast Document,Histogram Equalization,Improved text and background separation,Completed
+H08,Visual Evaluation,Uneven Illumination,Histogram Equalization,Shadow region became darker,Limitation
+H09,Visual Evaluation,Noisy Document,Histogram Equalization,Noise amplification reduced readability,Limitation
+H10,Distribution Analysis,Low Contrast Document,PDF CDF and Mapping,Background intensity mapped to 255,Completed
+H11,Output Verification,Histogram Equalization,File Count,36 files generated,Passed
+H12,Unit Testing,Histogram Module,Pytest,37 of 37 passed,Passed
+H13,Regression Testing,All Current Modules,Pytest,78 of 78 passed in 6.00 seconds,Passed

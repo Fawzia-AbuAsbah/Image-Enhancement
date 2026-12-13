@@ -1,0 +1,6 @@
+image,identical,max_absolute_difference,mean_absolute_difference,different_pixels,total_pixels,matching_percentage
+clean_document.png,True,0,0.0,0,630000,100.0
+dark_document.png,True,0,0.0,0,630000,100.0
+low_contrast_document.png,True,0,0.0,0,630000,100.0
+noisy_document.png,True,0,0.0,0,630000,100.0
+uneven_illumination.png,True,0,0.0,0,630000,100.0
