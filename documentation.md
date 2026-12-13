@@ -592,3 +592,176 @@ All 96 tests passed (76 previous and 20 new, zero failures or skips). All
 240 existing variants verified with 15 deterministic replays. Codex assisted
 with experimental code, execution, checks, analysis, plots, documentation
 and review packaging. Independent student verification remains pending.
+
+## Task 6 ? DocuRestore | Local interactive application
+
+An-Najah National University, Digital Image Processing. Balsam's workspace
+supports the current spatial methods. Joint integration with Fawzia is pending.
+
+### Quick start
+
+From the repository root, use the existing pinned Python environment.
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501
+```
+
+Open http://127.0.0.1:8501 in a browser. Keep the server on loopback. The
+Streamlit configuration disables usage statistics. No third-party document
+service, automatic batch generation or persistent user export folder is used.
+
+1. **Overview** presents local metadata counts and a matched Arabic detail.
+   A review subset will show smaller inventory counts. Historical study
+   counts still refer to the full approved experiment.
+2. **Restoration Studio** starts with a development demo and one editable
+   Median stage. This is a demonstration default. Upload a scan or select a
+   paired example. Add up to four stages, choose size 3, 5 or 7, move or remove
+   stages and press Run pipeline. Gaussian sigma zero requests OpenCV auto.
+   Explicit positive sigma is supported. Reset leaves an empty editor with
+   execution disabled. Select an intermediate or final result and use the
+   two positioning sliders to inspect the same detail on both sides.
+3. **Degradation Lab** uses Task 2 METHODS and PRESETS. Choose mild, moderate,
+   severe or custom. Seeds are local to the interactive operation. Download
+   the simulated page or transfer it to Studio. Explicitly confirm the original
+   as clean only when justified. Lab results never update Task 2.
+4. **Experiment Dashboard** checks the historical schema and counts. Filter
+   noise, severity, method, kernel and measure. The rank table keeps all nine
+   alternatives for the chosen noise and severity. Inspect conditional
+   sensitivity, figures and selected failures. Download approved tables or
+   the current selection. No automatic classifier or recommendation is used.
+5. **Methodology** covers the Task 3 hand calculation, reference requirements,
+   edge matching, timing, development findings and pending capabilities.
+
+### Data handling and architecture
+
+app.py coordinates navigation and local styling. ui/components.py handles
+session controls, preview geometry and uploads. ui/workspaces.py implements
+Studio and Lab. ui/pages.py provides the overview, dashboard and study notes.
+app_services/image_io.py restricts actual raster content to PNG, JPEG, TIFF
+and BMP. Limits are 25 MiB, 10 million pixels and 16,384 pixels on either
+axis. These accommodate the development pages while bounding full-resolution
+working arrays. Pillow bomb warnings are errors. Only the first frame is
+used. Apply EXIF orientation and composite alpha on white before Pillow L
+conversion (luminance weights .299, .587 and .114). Palette, bilevel and
+CMYK inputs use Pillow conversion. High-depth PNG/TIFF and unsupported
+modes require explicit conversion before upload. Preview scaling and crops
+do not change the uint8 working image.
+
+app_services/pipeline.py registers four available implementations. Execution
+is sequential with unique stage IDs and read-only snapshots. A failed stage
+retains prior results as partial and prevents final export. Filter latency
+uses perf_counter_ns once per stage. The sum excludes validation, snapshots,
+rendering, I/O and quality calculations. It differs from Task 5 repeated
+measurements. app_services/history.py reads local CSVs and the run manifest.
+Only public historical tables use shared caching.
+
+Session state retains the current upload for each role, stage settings, the
+latest Lab transfer and the latest run and export. Source, reference or stage
+changes invalidate incompatible results. Switching pages may clear native
+uploader controls while retaining the session document. Clear workspace
+releases application state. Browser reload starts a new session. Keep local
+downloads private. Full-page SSIM and preparation of several PNGs can take
+time and significant memory. Single-session local use is recommended.
+
+app_services/report.py evaluates input and final against the same confirmed
+reference using Task 4 settings. Shape mismatch suppresses scoring. Matched
+dimensions alone cannot establish alignment. Missing scores are null and
+infinite PSNR is the string "inf". Below seven pixels in either dimension
+SSIM alone is unavailable. Quality change is final minus input. Inspect edge
+status when a map is empty. Prepare downloads produces full-size lossless
+input, stage and final PNGs, pipeline_config.json, metrics.json,
+processing_log.csv and README.txt inside processing.zip. Stage and final
+PNGs and data files are individually available. Reference inclusion requires
+a separate checkbox. Pixel digests cover the tuple shape string and C-order
+bytes. File names are fixed independently of upload names.
+
+### Verification and integration
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest tests/test_app_services.py tests/test_pipeline.py tests/test_app.py -q
+```
+
+All 39 new tests and 96 previous tests passed (135 total, zero failed or
+skipped). AppTest uses small fixtures. Real Chrome workflows, timings,
+limitations and screenshots appear in the [verification report](outputs/ui_review/verification.md).
+See the [joint integration contract](ui/integration.md) for future registry
+changes, diagnostics and floating-point policy. Experiments 4 and 5 remain
+pending. Codex assisted with design, local implementation, browser checks,
+tests, documentation and packaging. Independent student review is pending.
+
+### Task 6 final reliability review
+
+The original 28 project files matched the first Task 6 review ZIP before
+this pass. No changes to evaluation.py, filter implementations, dependencies
+or historical experiment records were needed.
+
+**Score semantics.** Two positive infinite PSNR scores mean unchanged exact
+agreement. The delta is unavailable because infinity minus infinity has no
+finite value. A finite score becoming infinite improves and the reverse
+worsens. Missing scores remain unavailable. The display never subtracts two
+infinities. Exported scores continue to use the JSON string "inf" or null.
+
+**Images and lineage.** The local Pillow build returned tuples for grayscale
+and RGB TIFF BitsPerSample. Both scalar and sequence representations are
+accepted. Tests cover first-page selection, alpha palettes, 16-bit rejection
+and the existing project image sizes. Pillow accepted some missing PNG end
+bytes during ordinary decoding. PNG import now checks chunk integrity and
+requires the complete IEND marker at the end of the file. The 25 MiB, 10 MP
+and 16,384 px limits remain in effect. Each demo load resolves a fixed
+development path, checks a unique source or variant record, verifies the
+encoded file digest, mode and dimensions and checks source lineage for the
+moderate salt-and-pepper pair. A session reuses its verified in-memory
+snapshot. Clear workspace to reload files if local data changes. Missing or
+inconsistent records do not authorize fallback to a different page. The
+three-row review subsets follow the same rules.
+
+**State and memory.** The original run token already separated document,
+reference and ordered settings. Changing ZIP reference consent previously
+hid the old download while retaining its bytes. The old bundle is now
+discarded on consent changes and before preparation. Only individually
+downloadable members and the complete ZIP remain in session state. The last
+stage PNG and final download share the same immutable bytes. Hashing streams
+contiguous pixels to SHA-256 without constructing concatenated page bytes.
+The pipeline releases the temporary filter response after freezing its
+snapshot. The public bundle format is unchanged.
+
+A fresh Python process on Windows used GetProcessMemoryInfo from psapi via
+ctypes. The input was the existing 2551 by 3295 moderate impulse demo 002.
+Each of two cycles applied Median, Gaussian auto, Mean and NumPy Mean at
+size 3, with no clean reference. Each cycle built a ZIP, pruned ZIP-only
+members as in Studio, released results and downloads and invoked gc.collect.
+Weak references confirmed that all four output arrays were gone each time.
+Values below are process working set in MiB, using 2^20 bytes per MiB.
+
+| Checkpoint | First cycle | Second cycle |
+|---|---:|---:|
+| After filters | 117.07 | 117.16 |
+| After export | 129.01 | 129.03 |
+| After release | 76.44 | 77.14 |
+| Process peak to date | 245.34 | 245.43 |
+
+After loading, working set was 74.59 MiB. A separate pre-change process
+peaked at 253.26 MiB. Distinct retained encoded buffers after preparation
+went from about 14.29 MB to 13.06 MB. These observations describe two
+service runs only. They exclude reference SSIM, the Streamlit server, browser,
+multiple users and any guarantee of future memory usage. Allocators may keep
+freed memory resident. No cumulative leak was demonstrated in this check.
+
+**Chrome and regression tests.** Reviewed the five pages again in Chrome,
+including a 920 px dashboard with no horizontal overflow. Studio showed
+the intermediate, missing reference, mismatch, finite metrics and
+[exact identity](outputs/ui_review/psnr_identity.png) states. Replacing
+and removing a reference, toggling alignment, switching uploads and demos,
+transferring two different Lab outputs, changing size, moving, deleting
+and resetting stages and clearing the workspace were exercised. The first
+transfer used a reference and the second did not. A new Gaussian 3 then
+Median 5 download matched both intermediate arrays and the final image.
+No stale association was observed. Original browser evidence is retained.
+
+Run the three Task 6 test files listed above together with
+tests/test_final_qa.py. All 68 Task 6 tests passed, including 29 additional
+regressions. The complete suite passed 164 of 164 with no failures or skips.
+pip check, 240 degradation hashes with 15 replays, 960 CE2 rows, 4320 samples,
+26 tables and six representative evaluations passed. No official experiment
+was rerun. Codex assisted with this local QA, changes and evidence. The new
+package remains subject to independent review.
