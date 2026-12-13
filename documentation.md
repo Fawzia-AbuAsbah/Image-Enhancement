@@ -401,3 +401,108 @@ excluded from spatial filtering and visual review.
 Codex assisted with implementation, mathematical examples, tests, review
 images, local verification, documentation and packaging. These checks do
 not establish independent student implementation or understanding.
+
+## Task 4 ? Restoration evaluation and latency (Balsam)
+
+### What the scores measure
+
+Use evaluation.py with nonempty 2D uint8 arrays of equal shape. Confirm the
+same source, geometry and pixel alignment first. Equal dimensions alone cannot
+establish correspondence. The functions leave both inputs intact, including
+strided views. They do no registration, resizing or intensity normalization.
+
+* MSE = sum((x - y)^2) / N over N pixels. Convert both operands to float64
+  before subtraction to prevent unsigned wraparound and overflow on squaring.
+  Lower is better for pixel fidelity.
+* PSNR = 10 log10(255^2 / MSE) dB. The fixed uint8 peak keeps pages comparable
+  even when observed intensities span only a narrow interval. evaluate_image
+  computes MSE once. Exact identity gives positive infinity without an epsilon.
+* SSIM compares local luminance (means), contrast (standard deviations) and
+  structure (correlation). Its local value is
+  ((2 mx my + C1) / (mx^2 + my^2 + C1)) times
+  ((2 cov(x,y) + C2) / (vx + vy + C2)), where v denotes local variance.
+  Use scikit-image 0.26.0 structural_similarity with channel_axis=None,
+  data_range=255, gaussian_weights=False and a uniform 7x7 window.
+  Sample covariance and variances use denominator 48 for 49 samples.
+  K1=0.01 and K2=0.03 give C1=(255 K1)^2=6.5025 and C2=(255 K2)^2=58.5225.
+  The uniform filter reflects at boundaries. The scalar averages only valid
+  centers after excluding three pixels per side, so a full map can have a
+  different mean. Negative values remain valid. A dimension below seven
+  raises ValueError by default. Explicit odd windows >=3 must fit and are
+  for diagnostic use. Keep seven fixed for future comparisons.
+
+### Reference policy and records
+
+Strict functions require a reference. For real-degraded pages without one,
+evaluate_image(None, processed) returns reference_status=unavailable and
+None for MSE, PSNR and SSIM. Skip edge scoring too. Never use the noisy input
+as truth. Use outputs/evaluation_review/visual_assessment_rubric.md for later
+human review. No ratings were collected.
+
+Python math.inf becomes inf in CSV and the string "inf" through json_ready
+for strict JSON. Missing scores use empty CSV fields and JSON null. Invalid
+inputs raise errors. Summarize finite values at full precision, reporting
+finite, infinite and unavailable counts separately. Round only for display.
+
+### Supplementary edge overlap
+
+Apply 3x3 Sobel derivatives in float64 with OpenCV BORDER_REFLECT_101.
+Threshold raw Euclidean magnitude >=50 on both pages. With tolerance 0,
+compare identical coordinates. At 1, dilate each mask with a 3x3 square
+(zero outside) to allow one pixel in either axis. Precision P divides matched
+processed pixels by processed edges. Recall R divides matched reference
+pixels by reference edges. The counts can differ because multiple pixels may
+match a neighbor. F1 = 2PR/(P+R), or zero if both scores are zero.
+For both_empty all scores are unavailable. For reference_empty or
+processed_empty alone all three scores are zero by convention.
+
+Noise creates false contours and blur can remove faint strokes. The cutoff
+affects both. Thick or adjacent strokes can inflate tolerant overlap. Use
+these scores alongside fidelity, SSIM and visual inspection. They cannot
+establish semantic readability or OCR accuracy.
+
+### Validation and reuse
+
+Run python -m pytest tests/test_evaluation.py -v and python review_evaluation.py
+in the project environment. The latter replaces the three validation CSVs
+and two preview sheets in outputs/evaluation_review. It verifies clean and
+noisy hashes before use. Only previews use crops. Scores cover entire pages.
+
+All 16 mathematical comparisons passed (6 MSE, 6 PSNR, 4 SSIM). Absolute
+differences from scikit-image were zero, counting equal positive infinities
+as matches. MSE is exact on these small integer cases. An absolute tolerance
+of 1e-12 allows floating-point roundoff for logarithms and SSIM, including
+identity. The direct SSIM call checks wrapper settings only. The manual 2x2
+squared errors 100, 25, 100, 25 give 62.5 and 30.172003435238352 dB.
+That array cannot support standard SSIM. Opposite extremes give MSE 65025
+and 0 dB. The inverted seed-42 example gave SSIM -0.9766903744.
+
+Task 4 integration validation only. Each row compares a moderate noisy
+input and a preselected 3x3 median output against the same clean page.
+
+| Development ID | Noise | MSE before / after | PSNR dB | SSIM | Edge F1 | Median ms |
+|---|---|---|---|---|---|---|
+| dev_clean_002 | Gaussian | 118.478 / 310.917 | 27.394 / 23.204 | .597231 / .848642 | .648480 / .965981 | 9.1113 |
+| dev_clean_008 | Salt and pepper | 1611.933 / 74.804 | 16.057 / 29.392 | .397826 / .992246 | .537532 / .999958 | 8.5803 |
+| dev_clean_012 | Gaussian | 136.033 / 136.634 | 26.794 / 26.775 | .550741 / .841706 | .580216 / .922121 | 8.2016 |
+
+PSNR decreased on both Gaussian cases despite higher SSIM. A rounded F1
+of 1.0000 on the second preview is below one in representative_metrics.csv.
+These three examples cannot establish significance or select parameters.
+
+measure_runtime excludes one warmup and times five calls using perf_counter_ns
+differences divided by 1,000,000. Only the filter runs inside each interval.
+The last output is retained. Errors propagate. No overhead is subtracted.
+runtime_validation.csv records each latency in ms, median (less sensitive to
+outliers), mean, extremes, population standard deviation and system details.
+Windows 11 reported eight logical CPUs and eight OpenCV threads. Scheduling
+and load affect latency. Keep the timing protocol and environment comparable
+in future experiments. Latency alone cannot determine complexity or peak RAM.
+
+Python 3.13.14 passed pip check. All 76 tests passed (60 previous and 16 new,
+zero failures or skips). All 31 manifest entries and 240 variants verified,
+including 15 pixel and byte replays. No held-out evaluation, parameter search
+or formal Experiment 2 was performed.
+
+Codex assisted with implementation, numerical checks, tests, review artifacts,
+documentation and packaging. Independent student review remains pending.
