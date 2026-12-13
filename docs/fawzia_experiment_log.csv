@@ -1,0 +1,8 @@
+ID,Task,Input,Method,Result,Status
+A01,Image Analysis,Clean Document,Intensity Statistics,Range 255,Passed
+A02,Image Analysis,Dark Document,Intensity Statistics,Range 102,Passed
+A03,Image Analysis,Low Contrast Document,Intensity Statistics,Range 89,Passed
+A04,Image Analysis,Noisy Document,Histogram Analysis,Range 255,Passed
+A05,Image Analysis,Uneven Illumination,Intensity Statistics,Std 61.18,Passed
+A06,Pixel Adjacency,3x3 Matrix,4 and 8 Adjacency,Correct Coordinates,Passed
+A07,Unit Testing,Image Analysis Module,Pytest,16 of 16 Passed,Passed

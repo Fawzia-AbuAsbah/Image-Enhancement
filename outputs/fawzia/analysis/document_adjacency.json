@@ -1,0 +1,47 @@
+{
+    "center_row": 55,
+    "center_column": 66,
+    "center_intensity": 64,
+    "threshold": 127,
+    "neighborhood": [
+        [
+            255,
+            255,
+            255
+        ],
+        [
+            255,
+            64,
+            1
+        ],
+        [
+            255,
+            11,
+            0
+        ]
+    ],
+    "4_adjacency_local": [
+        [
+            2,
+            1
+        ],
+        [
+            1,
+            2
+        ]
+    ],
+    "8_adjacency_local": [
+        [
+            1,
+            2
+        ],
+        [
+            2,
+            1
+        ],
+        [
+            2,
+            2
+        ]
+    ]
+}

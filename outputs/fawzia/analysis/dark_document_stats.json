@@ -1,0 +1,13 @@
+{
+    "height": 900,
+    "width": 700,
+    "total_pixels": 630000,
+    "data_type": "uint8",
+    "bit_depth": 8,
+    "minimum_intensity": 0,
+    "maximum_intensity": 102,
+    "intensity_range": 102,
+    "mean_intensity": 98.47833968253968,
+    "standard_deviation": 16.987792368663044,
+    "unique_intensities": 103
+}
