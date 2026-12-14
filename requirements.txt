@@ -43,7 +43,7 @@ scikit-image==0.26.0
 scipy==1.18.1
 starlette==1.10.0
 streamlit==1.68.0
-tifffile==2026.11.26
+tifffile==2026.12.12
 typing_extensions==4.16.0
 tzdata==2026.6
 urllib3==2.8.0
