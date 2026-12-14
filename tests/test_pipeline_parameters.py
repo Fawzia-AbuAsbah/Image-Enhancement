@@ -24,11 +24,13 @@ def isolated(monkeypatch, name, specs, apply):
 
 def test_production_registry_and_legacy_algorithm_constructor():
     spatial = ("median", "mean", "gaussian", "numpy_mean")
-    assert tuple(p.REGISTRY) == spatial + ("gamma", "contrast_stretching", "histogram_equalization")
-    # Exact membership/order also excludes frequency and other unintended methods.
+    assert tuple(p.REGISTRY) == spatial + ("gamma", "contrast_stretching", "histogram_equalization",
+                                           "ideal_lowpass", "gaussian_lowpass")
+    # Exact membership/order excludes high-pass diagnostics and unintended methods.
     schemas = {"median": ("kernel_size",), "mean": ("kernel_size",),
                "gaussian": ("kernel_size", "sigma"), "numpy_mean": ("kernel_size",),
-               "gamma": ("gamma",), "contrast_stretching": (), "histogram_equalization": ()}
+               "gamma": ("gamma",), "contrast_stretching": (), "histogram_equalization": (),
+               "ideal_lowpass": ("cutoff",), "gaussian_lowpass": ("cutoff",)}
     for key, algorithm in p.REGISTRY.items():
         assert algorithm.available is True
         expected = schemas[key]
@@ -57,6 +59,13 @@ def test_production_registry_and_legacy_algorithm_constructor():
         assert p.REGISTRY[key].validate_parameters() == {}
         with pytest.raises(ValueError, match="Unknown parameters"):
             p.REGISTRY[key].validate_parameters({"kernel_size": 3})
+    for key in ("ideal_lowpass", "gaussian_lowpass"):
+        cutoff, = p.REGISTRY[key].parameter_specs
+        assert cutoff.kind is float and cutoff.required and cutoff.default is None
+        assert cutoff.minimum == 0 and cutoff.exclusive_minimum and cutoff.maximum is None
+        assert cutoff.choices == ()
+        with pytest.raises(ValueError, match="Missing required parameter: cutoff"):
+            p.REGISTRY[key].validate_parameters()
     legacy = p.Algorithm("fixture", "description", "None", lambda x: x, (), False)
     assert legacy.parameters == legacy.parameter_specs == () and not legacy.available
 

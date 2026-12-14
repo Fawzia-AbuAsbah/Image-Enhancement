@@ -43,7 +43,7 @@ def source(request):
 
 
 def test_registry_identity_and_schemas():
-    assert tuple(p.REGISTRY) == SPATIAL + NEW_METHODS
+    assert tuple(p.REGISTRY) == SPATIAL + NEW_METHODS + ("ideal_lowpass", "gaussian_lowpass")
     assert p.REGISTRY["gamma"].apply is it.gamma_correction
     assert p.REGISTRY["contrast_stretching"].apply is it.contrast_stretching
     assert p.REGISTRY["histogram_equalization"].apply is hi.histogram_equalization

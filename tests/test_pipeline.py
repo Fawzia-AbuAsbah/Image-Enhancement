@@ -53,9 +53,11 @@ def test_failure(monkeypatch, bad):
 
 
 def test_pending(monkeypatch):
-    # Exact backend contract: implemented intensity methods are no longer pending.
+    # Exact restoration contract; high-pass diagnostics are not restoration methods.
     assert set(REGISTRY) == {"mean", "median", "gaussian", "numpy_mean",
-                             "gamma", "contrast_stretching", "histogram_equalization"}
+                             "gamma", "contrast_stretching", "histogram_equalization",
+                             "ideal_lowpass", "gaussian_lowpass"}
+    assert {"ideal_highpass", "gaussian_highpass"}.isdisjoint(REGISTRY)
     assert all(algorithm.available is True for algorithm in REGISTRY.values())
     monkeypatch.setitem(REGISTRY, "mean", replace(REGISTRY["mean"], available=False))
     with pytest.raises(ValueError):
