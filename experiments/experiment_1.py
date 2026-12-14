@@ -5,6 +5,7 @@ from time import perf_counter
 import cv2
 import numpy as np
 import pandas as pd
+import evaluation as ev
 
 import matplotlib
 matplotlib.use("Agg")
@@ -62,6 +63,16 @@ def evaluate_image(reference, processed):
             "Reference and processed shapes must match."
         )
 
+    # Share the document metrics without narrowing this historical wrapper's
+    # broader NumPy/scikit-image inputs or changing its small-image errors.
+    if (type(reference) is np.ndarray and type(processed) is np.ndarray
+            and reference.dtype == processed.dtype == np.uint8
+            and reference.ndim == 2 and min(reference.shape) >= 7):
+        metrics = ev.evaluate_image(reference, processed)
+        return {key: metrics[key] for key in ("mse", "psnr", "ssim")}
+
+    # Compatibility path: preserve legacy dtype/dimensionality semantics,
+    # error messages, and arithmetic outside the shared document contract.
     psnr = peak_signal_noise_ratio(
         reference,
         processed,
