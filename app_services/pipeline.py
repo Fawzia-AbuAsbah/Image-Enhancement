@@ -7,6 +7,8 @@ from types import MappingProxyType
 from typing import Callable
 import numpy as np
 import spatial_filters as sf
+from src.intensity import gamma_correction, contrast_stretching
+from src.histogram import histogram_equalization
 from .image_io import frozen
 from .parameters import ParameterSpec, bind_parameters
 
@@ -62,6 +64,15 @@ REGISTRY = {
                           sf.gaussian_filter, ("kernel_size", "sigma"), parameter_specs=(KERNEL, SIGMA)),
     "numpy_mean": Algorithm("Mean · NumPy", "From scratch, checked against OpenCV.",
                             "Reflect101", sf.mean_filter_from_scratch, parameter_specs=(KERNEL,)),
+    "gamma": Algorithm("Gamma correction", "Power-law intensity adjustment; gamma below one brightens.",
+                       "Not applicable", gamma_correction,
+                       parameter_specs=(ParameterSpec("gamma", float, default=1.0, minimum=0,
+                                                      exclusive_minimum=True,
+                                                      description="Positive power-law exponent."),)),
+    "contrast_stretching": Algorithm("Contrast stretching", "Stretch the image's intensity range to 0–255.",
+                                     "Not applicable", contrast_stretching, parameter_specs=()),
+    "histogram_equalization": Algorithm("Histogram equalization · NumPy", "Equalize using the original NumPy histogram/CDF mapping.",
+                                       "Not applicable", histogram_equalization, parameter_specs=()),
 }
 
 

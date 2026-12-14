@@ -8,6 +8,9 @@ from app_services.report import evaluate, bundle
 from .components import (PAGES, S, choose, compare, go, heading, info, number,
                          preview, source, toggle, upload)
 
+# Keep the existing kernel/sigma editor spatial-only until its controls are generalized.
+STUDIO_METHODS = ("median", "mean", "gaussian", "numpy_mean")
+
 
 def add():
     S.serial += 1
@@ -37,7 +40,7 @@ def editor():
     for i, uid in enumerate(S.stages):
         with st.container(border=True):
             st.markdown(f"**Stage {i+1:02}**")
-            method = choose("method"+uid, "Filter", REGISTRY, format_func=lambda k: REGISTRY[k].name)
+            method = choose("method"+uid, "Filter", STUDIO_METHODS, format_func=lambda k: REGISTRY[k].name)
             model = REGISTRY[method]
             size = choose("kernel"+uid, "Kernel", SIZES, format_func=lambda v: f"{v} × {v}")
             sigma = 0.0
