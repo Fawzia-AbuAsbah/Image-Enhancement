@@ -1,5 +1,26 @@
+# Virtual environments
 .venv/
+venv/
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Testing cache
 .pytest_cache/
+
+# IDE settings
 .vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+
+# Reproducible degradation outputs
+/outputs/degradations/development/
+
+# Reproducible full-resolution spatial filtering outputs
+/outputs/spatial_filter_review/full_resolution/

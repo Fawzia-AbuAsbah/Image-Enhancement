@@ -1,0 +1,29 @@
+timestamp,task,activity,result
+2026-12-12T19:13:05+02:00,Task 1,Source selection and preparation,30 Commons documents converted to native-size grayscale PNG. Seed 42 split: 20 development and 10 testing. Development sheet generated.
+2026-12-12T19:14:59+02:00,Task 1,pytest tests/test_dataset.py -v,"6 collected, 6 passed, 0 failed, 0 skipped. Manifest and split verified."
+2026-12-12T19:15:17+02:00,Task 1,Review of duplicate screening results,"435 pairs, minimum DCT hash distance 98 of 255, no candidates at or below 36."
+2026-12-12T20:58:15+02:00,Task 1 refinement,One-time curation revision,Rechecked 30 prior originals and notices. Retained 17. Replaced 10 development and 3 testing clean slots with 240 DPI PDF pages. Fixed seed 42 slot assignment preserved. Arabic confirmed in Coptic prayer book.
+2026-12-12T20:58:15+02:00,Task 1 refinement,Source and duplicate review,"30 distinct original hashes and 30 PNG hashes. 435 pairs, minimum DCT distance 76/255, no flags at 36. Regenerated manifest."
+2026-12-12T20:58:58+02:00,Task 1 refinement,Development review,"20 development pages audited. 15 suitable clean references, one conditional manuscript and four real degraded pages without paired references. Contact sheet refreshed."
+2026-12-12T21:00:22+02:00,Task 1 refinement,Final dataset verification,"8 collected, 8 passed, 0 failed, 0 skipped. Verified 30 source hashes against temporary downloads. Metadata raw and filtered git hash-object agree. Seed 42 and manifest checks passed."
+2026-12-12T23:48:43.996835+02:00,Task 2,Batch preflight,16 clean development references. Raw estimate 1650258735 bytes. Available at generation 83443367936 bytes.
+2026-12-12T23:49:41.425462+02:00,Task 2,Development generation,"240 PNGs, 379354758 bytes. Master seed 42. No testing or real-degraded variants."
+2026-12-12T23:50:05.706944+02:00,Task 2,pytest tests/ -v,"32 collected, 32 passed, 0 failed, 0 skipped."
+2026-12-12T23:50:28.760960+02:00,Task 2,Full batch verification,Verified 240 PNGs and records. All 15 dev_clean_001 variants reproduced identical pixels and PNG bytes.
+2026-12-12T23:51:35.724323+02:00,Task 2,Review artifacts,"Three development comparison sheets, six illumination ramps in one figure, 15 summary rows."
+2026-12-12T23:52:30.592936+02:00,Task 2,Independent integrity and review replay,240 distinct grayscale PNGs passed Pillow verification. All 31 frozen manifest entries unchanged. All 15 moderate review pairs replayed with matching pixels and bytes.
+2026-12-13T18:42:22.872725+02:00,Task 3,Spatial implementation validation,"Six signed float comparisons with OpenCV max error 0. All 18 full-page means exact. Single-call feasibility timings saved in mean_comparison.csv, separate from Experiment 2."
+2026-12-13T18:42:40.342618+02:00,Task 3,pytest tests/ -v,"60 collected, 60 passed, 0 failed, 0 skipped. Includes 28 spatial tests."
+2026-12-13T18:43:04.383719+02:00,Task 3,Task 2 verification,240 existing variants verified with 15 pixel and byte replays. No regeneration on disk.
+2026-12-13T18:44:45+02:00,Task 3,Visual and frozen data review,"Six matched comparison sheets, padding and fixed-scale difference inspected. All 31 frozen manifest entries matched."
+2026-12-13T20:09:43+02:00,Task 4,Evaluation implementation and integration validation,16 mathematical checks passed. Three moderate development cases with fixed 3x3 median and five timed calls each.
+2026-12-13T20:13:36.650913+02:00,Task 4,Regression and integrity review,76 tests passed. pip check passed. Verified 31 manifest records and 240 variants including 15 replays. Added visual rubric without ratings.
+2026-12-13T20:29:53+02:00,Task 5,Development smoke,"dev_clean_012 moderate Gaussian, ten records in 45.38 s, isolated temporary directory."
+2026-12-13T20:30:21.594657+02:00,Task 5,CE2 start,Sequential run with frozen configuration af2463163e7e25869628832fd3abb6b371f49c436a57105b5cfc3e259940a63c
+2026-12-13T21:52:58.770637+02:00,Task 5,CE2 complete,"96 baselines, 864 restorations, 4320 measured samples and 5184 total filter calls."
+2026-12-13T21:56:12.525940+02:00,Task 5,Analysis and verification,"54 cells, 26 derived tables, 14 figures, six replayed scores, 96 tests passed. All 240 variants verified."
+2026-12-13T22:32:28+02:00,Task 6,DocuRestore local startup,Streamlit started on 127.0.0.1 port 8501. HTTP GET returned 200.
+2026-12-13T22:39:38+02:00,Task 6,Local UI revision,Restarted after responsive statistics and controls changes. Verified 920 px dashboard in Chrome.
+2026-12-13T22:43:23.648644+02:00,Task 6,Application and regression verification,"Browser workflows A to F, 39 new tests and 96 existing tests passed. Verified 240 variants and historical CE2 in read-only mode."
+2026-12-13T23:07:32.661186+02:00,Task 6,Focused final QA,"Chrome state and reference transitions, PNG integrity, TIFF tags, demo hashes and infinite PSNR reviewed. Four-stage service memory peak 245.43 MiB over two cycles."
+2026-12-13T23:07:32.661186+02:00,Task 6,Regression verification,164 tests passed including 29 new regressions. Verified 240 variants with 15 replays and read-only CE2 checks including 26 tables.
