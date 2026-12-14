@@ -9,16 +9,17 @@ from typing import Literal
 import cv2
 import numpy as np
 from numpy.typing import NDArray
+from src.validation import validate_grayscale_image
 
 Image = NDArray[np.uint8]
 Direction = Literal["horizontal", "vertical"]
 
 
 def _check(image: Image) -> None:
-    if not isinstance(image, np.ndarray) or image.dtype != np.uint8:
-        raise TypeError("image must be a uint8 NumPy array")
-    if image.ndim != 2 or not image.size:
-        raise ValueError("image must be a nonempty two-dimensional grayscale array")
+    try:
+        validate_grayscale_image(image)
+    except ValueError:
+        raise ValueError("image must be a nonempty two-dimensional grayscale array") from None
 
 
 def _number(value: float, name: str, *, unit: bool = False) -> float:

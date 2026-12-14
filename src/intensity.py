@@ -4,6 +4,11 @@ from pathlib import Path
 import cv2
 import numpy as np
 
+if __package__:
+    from .validation import validate_finite_real, validate_grayscale_image
+else:  # Preserve direct execution: python src/intensity.py.
+    from validation import validate_finite_real, validate_grayscale_image
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -17,18 +22,19 @@ OUTPUT_DIR = ROOT_DIR / "outputs" / "fawzia" / "intensity"
 
 # 1. Validate the input image
 def validate_image(image):
-
-    if not isinstance(image, np.ndarray):
-        raise ValueError("Image must be a NumPy array.")
-
-    if image.ndim != 2:
-        raise ValueError("Image must be grayscale.")
-
-    if image.dtype != np.uint8:
-        raise ValueError("Image must have uint8 data type.")
-
-    if image.size == 0:
-        raise ValueError("Image must not be empty.")
+    """Backward-compatible wrapper preserving legacy ValueError messages/order."""
+    try:
+        validate_grayscale_image(image)
+    except TypeError:
+        if not isinstance(image, np.ndarray):
+            raise ValueError("Image must be a NumPy array.") from None
+        if image.ndim != 2:
+            raise ValueError("Image must be grayscale.") from None
+        raise ValueError("Image must have uint8 data type.") from None
+    except ValueError:
+        if image.ndim != 2:
+            raise ValueError("Image must be grayscale.") from None
+        raise ValueError("Image must not be empty.") from None
 
 
 # 2. Gamma correction
@@ -36,7 +42,11 @@ def gamma_correction(image, gamma=1.0):
 
     validate_image(image)
 
-    if not np.isfinite(gamma) or gamma <= 0:
+    try:
+        validate_finite_real(gamma, name="gamma")
+    except ValueError:
+        raise ValueError("Gamma must be positive and finite.") from None
+    if gamma <= 0:
         raise ValueError("Gamma must be positive and finite.")
 
     # Normalize pixel values to [0, 1]

@@ -9,6 +9,7 @@ import warnings
 
 import numpy as np
 from PIL import Image, ImageOps
+from src.validation import validate_grayscale_image
 
 LIMIT = 25 * 1024**2
 PIXELS = 10_000_000
@@ -26,8 +27,11 @@ class Document:
 
 
 def frozen(image):
-    if (not isinstance(image, np.ndarray) or image.ndim != 2 or image.dtype != np.uint8
-            or not image.size or image.size > PIXELS or max(image.shape) > 16384):
+    try:
+        validate_grayscale_image(image)
+    except (TypeError, ValueError):
+        raise ValueError("Expected a nonempty 8-bit grayscale image within size limits.") from None
+    if image.size > PIXELS or max(image.shape) > 16384:
         raise ValueError("Expected a nonempty 8-bit grayscale image within size limits.")
     copy = image.copy(order="C")
     copy.flags.writeable = False

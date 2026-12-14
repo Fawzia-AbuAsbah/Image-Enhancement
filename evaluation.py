@@ -13,6 +13,7 @@ import cv2
 import numpy as np
 from numpy.typing import NDArray
 from skimage.metrics import structural_similarity
+from src.validation import validate_grayscale_image
 
 Image = NDArray[np.uint8]
 Mask = NDArray[np.bool_]
@@ -21,10 +22,10 @@ T = TypeVar("T")
 
 
 def _image(a: Image, name: str) -> None:
-    if not isinstance(a, np.ndarray) or a.dtype != np.uint8:
-        raise TypeError(f"{name} must be a uint8 NumPy array")
-    if a.ndim != 2 or not a.size:
-        raise ValueError(f"{name} must be a nonempty 2D grayscale image")
+    try:
+        validate_grayscale_image(a, name=name)
+    except ValueError:
+        raise ValueError(f"{name} must be a nonempty 2D grayscale image") from None
 
 
 def _pair(original: Image, processed: Image) -> None:

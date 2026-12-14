@@ -11,6 +11,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 from src.intensity import validate_image
+from src.validation import validate_finite_real
 
 
 # Project paths
@@ -77,7 +78,11 @@ def create_filter_mask(
     filter_type
 ):
 
-    if not np.isfinite(cutoff) or cutoff <= 0:
+    try:
+        validate_finite_real(cutoff, name="cutoff")
+    except ValueError:
+        raise ValueError("Cutoff must be positive and finite.") from None
+    if cutoff <= 0:
         raise ValueError(
             "Cutoff must be positive and finite."
         )

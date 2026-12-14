@@ -5,6 +5,7 @@ from typing import Literal
 import cv2
 import numpy as np
 from numpy.typing import ArrayLike, NDArray
+from src.validation import validate_grayscale_image
 
 Image = NDArray[np.uint8]
 Response = NDArray[np.float64]
@@ -13,10 +14,7 @@ _PAD = {"reflect101": "reflect", "replicate": "edge", "zero": "constant"}
 
 
 def _validate(image: Image) -> None:
-    if not isinstance(image, np.ndarray) or image.dtype != np.uint8:
-        raise TypeError("image must be a uint8 NumPy array")
-    if image.ndim != 2 or image.size == 0:
-        raise ValueError("image must be a nonempty 2D grayscale array")
+    validate_grayscale_image(image)
 
 
 def _size(kernel_size: int) -> int:
