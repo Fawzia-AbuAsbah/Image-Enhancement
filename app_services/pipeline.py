@@ -1,6 +1,7 @@
 """Registry and bounded, single-run pipelines. No Streamlit dependency."""
 from collections.abc import Mapping
 from dataclasses import dataclass, field
+from functools import partial
 from math import isfinite
 from time import perf_counter_ns
 from types import MappingProxyType
@@ -9,8 +10,10 @@ import numpy as np
 import spatial_filters as sf
 from src.intensity import gamma_correction, contrast_stretching
 from src.histogram import histogram_equalization
+from src.frequency_filters import frequency_filter
 from .image_io import frozen
 from .parameters import ParameterSpec, bind_parameters
+from .frequency import CUTOFF
 
 MAX_STAGES = 4
 SIZES = (3, 5, 7)
@@ -73,6 +76,12 @@ REGISTRY = {
                                      "Not applicable", contrast_stretching, parameter_specs=()),
     "histogram_equalization": Algorithm("Histogram equalization · NumPy", "Equalize using the original NumPy histogram/CDF mapping.",
                                        "Not applicable", histogram_equalization, parameter_specs=()),
+    "ideal_lowpass": Algorithm("Ideal low-pass", "Retain centered frequencies within the cutoff radius.",
+                               "Periodic FFT", partial(frequency_filter, filter_type="ideal_lowpass"),
+                               parameter_specs=(CUTOFF,)),
+    "gaussian_lowpass": Algorithm("Gaussian low-pass", "Smooth attenuation by centered FFT-bin distance.",
+                                  "Periodic FFT", partial(frequency_filter, filter_type="gaussian_lowpass"),
+                                  parameter_specs=(CUTOFF,)),
 }
 
 
