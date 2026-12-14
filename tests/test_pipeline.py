@@ -53,7 +53,10 @@ def test_failure(monkeypatch, bad):
 
 
 def test_pending(monkeypatch):
-    assert set(REGISTRY) == {"mean", "median", "gaussian", "numpy_mean"}
+    # Exact backend contract: implemented intensity methods are no longer pending.
+    assert set(REGISTRY) == {"mean", "median", "gaussian", "numpy_mean",
+                             "gamma", "contrast_stretching", "histogram_equalization"}
+    assert all(algorithm.available is True for algorithm in REGISTRY.values())
     monkeypatch.setitem(REGISTRY, "mean", replace(REGISTRY["mean"], available=False))
     with pytest.raises(ValueError):
         run(image(), [Stage("z", "mean")])

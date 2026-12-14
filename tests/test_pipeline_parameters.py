@@ -23,11 +23,40 @@ def isolated(monkeypatch, name, specs, apply):
 
 
 def test_production_registry_and_legacy_algorithm_constructor():
-    assert tuple(p.REGISTRY) == ("median", "mean", "gaussian", "numpy_mean")
+    spatial = ("median", "mean", "gaussian", "numpy_mean")
+    assert tuple(p.REGISTRY) == spatial + ("gamma", "contrast_stretching", "histogram_equalization")
+    # Exact membership/order also excludes frequency and other unintended methods.
+    schemas = {"median": ("kernel_size",), "mean": ("kernel_size",),
+               "gaussian": ("kernel_size", "sigma"), "numpy_mean": ("kernel_size",),
+               "gamma": ("gamma",), "contrast_stretching": (), "histogram_equalization": ()}
     for key, algorithm in p.REGISTRY.items():
-        expected = ("kernel_size", "sigma") if key == "gaussian" else ("kernel_size",)
+        assert algorithm.available is True
+        expected = schemas[key]
         assert algorithm.parameters == expected
         assert tuple(spec.name for spec in algorithm.parameter_specs) == expected
+    for key in spatial:
+        kernel = p.REGISTRY[key].parameter_specs[0]
+        assert kernel.kind is int and kernel.default == 3 and kernel.choices == (3, 5, 7)
+    sigma = p.REGISTRY["gaussian"].parameter_specs[1]
+    assert sigma.kind is float and sigma.default == 0.0
+    assert sigma.minimum == 0 and not sigma.exclusive_minimum and sigma.maximum is None
+    gamma, = p.REGISTRY["gamma"].parameter_specs
+    assert gamma.kind is float and gamma.default == 1.0 and gamma.required
+    assert gamma.minimum == 0 and gamma.exclusive_minimum and gamma.maximum is None
+    assert gamma.choices == ()
+    assert p.REGISTRY["gamma"].validate_parameters() == {"gamma": 1.0}
+    assert gamma.validate(np.float32(0.5)) == 0.5
+    for invalid in (0, -1, np.nan, np.inf, -np.inf):
+        with pytest.raises(ValueError):
+            gamma.validate(invalid)
+    for invalid in (True, np.bool_(True), "0.5", np.array(0.5)):
+        with pytest.raises(TypeError):
+            gamma.validate(invalid)
+    for key in ("contrast_stretching", "histogram_equalization"):
+        assert p.REGISTRY[key].parameter_specs == ()
+        assert p.REGISTRY[key].validate_parameters() == {}
+        with pytest.raises(ValueError, match="Unknown parameters"):
+            p.REGISTRY[key].validate_parameters({"kernel_size": 3})
     legacy = p.Algorithm("fixture", "description", "None", lambda x: x, (), False)
     assert legacy.parameters == legacy.parameter_specs == () and not legacy.available
 
