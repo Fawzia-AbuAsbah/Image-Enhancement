@@ -5,11 +5,15 @@ from PIL import Image
 from app_services.image_io import DEMOS, decode, demo
 
 S = st.session_state
-PAGES = ["Overview", "Restoration Studio", "Degradation Lab", "Experiment Dashboard", "Methodology"]
-ICONS = ["space_dashboard", "tune", "science", "monitoring", "menu_book"]
+PAGES = ["Overview", "Restoration Studio", "Degradation Lab", "Experiment Dashboard", "Methodology",
+         "Image Analysis", "Frequency Lab"]
+ICONS = ["space_dashboard", "tune", "science", "monitoring", "menu_book", "grid_on", "waves"]
 
 
 def go(page):
+    if page != S.page:
+        for key in ("diagnostic", "diagnostic_zip", "analysis", "equalized", "exports"):
+            S.pop(key, None)
     S.page = page
 
 
@@ -45,6 +49,7 @@ def toggle(key, label, default=False):
 
 def number(key, label, low, high, value, step):
     return st.number_input(label, low, high, S.prefs.get(key, value), step,
+                           format="%.6g" if high is None else None,
                            key="w_"+key, on_change=remember, args=(key,))
 
 
@@ -75,11 +80,19 @@ def upload(key, label):
 
 
 def source(area):
-    lab = area == "lab"
+    lab = area != "studio"
     modes = ["Development demo", "Upload"]
+    if area in ("analysis", "frequency"):
+        modes.extend(("Studio input", "Studio final"))
     if not lab and "transfer" in S:
         modes.append("Lab result")
     mode = choose(area+"mode", "Source", modes)
+    if mode != "Development demo":
+        S.pop(area+"_demo_data", None)
+    if mode == "Studio input":
+        return S.get("studio_input"), None
+    if mode == "Studio final":
+        return S.get("studio_final"), None
     if mode == "Upload":
         st.caption("PNG, JPEG, TIFF or BMP · 25 MiB · 10 MP")
         return upload(area, "Document"), None

@@ -38,7 +38,7 @@ def test_exact_restoration_registry_and_separate_ui():
     assert tuple(p.REGISTRY) == OLD + LOW
     assert all(model.available for model in p.REGISTRY.values())
     assert set(HIGH).isdisjoint(p.REGISTRY)
-    assert STUDIO_METHODS == OLD[:4]
+    assert STUDIO_METHODS == OLD + LOW
     for name in LOW:
         model = p.REGISTRY[name]
         assert model.apply.func is ff.frequency_filter

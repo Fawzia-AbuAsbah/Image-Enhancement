@@ -1,15 +1,26 @@
 """Studio and Lab. Widget changes never execute image transformations."""
 import math
+from contextlib import nullcontext
+
 import streamlit as st
 import degradation as deg
+from app_services.diagnostics import LOW, ResourceError, admission
+from .inspection import cutoff_control, distributions
 from app_services.image_io import Document, frozen, png
-from app_services.pipeline import MAX_STAGES, REGISTRY, SIZES, Stage, run
+from app_services.pipeline import MAX_STAGES, REGISTRY, Stage, run
 from app_services.report import evaluate, bundle
 from .components import (PAGES, S, choose, compare, go, heading, info, number,
                          preview, source, toggle, upload)
 
-# Keep the existing kernel/sigma editor spatial-only until its controls are generalized.
-STUDIO_METHODS = ("median", "mean", "gaussian", "numpy_mean")
+STUDIO_METHODS = tuple(REGISTRY)
+FAMILIES = {"gamma": "Intensity transformation", "contrast_stretching": "Intensity transformation",
+            "histogram_equalization": "Histogram enhancement", **dict.fromkeys(LOW, "Frequency restoration")}
+
+
+def forget_parameters(uid):
+    for field in ("kernel", "sigma", "gamma", "cutoff"):
+        S.prefs.pop(field+uid, None)
+        S.pop("w_"+field+uid, None)
 
 
 def add():
@@ -23,18 +34,20 @@ def move(uid, offset):
     if offset:
         S.stages.insert(i+offset, uid)
     else:
-        for k in ("method", "kernel", "auto", "sigma"):
-            S.prefs.pop(k+uid, None)
+        forget_parameters(uid)
+        S.prefs.pop("method"+uid, None)
+        S.pop("last_"+uid, None)
 
 
 def reset():
     for uid in S.stages.copy():
         move(uid, 0)
     S.pop("studio_run", None)
+    S.pop("studio_final", None)
     S.pop("exports", None)
 
 
-def editor():
+def editor(doc):
     st.subheader("Pipeline")
     stages = []
     for i, uid in enumerate(S.stages):
@@ -42,24 +55,42 @@ def editor():
             st.markdown(f"**Stage {i+1:02}**")
             method = choose("method"+uid, "Filter", STUDIO_METHODS, format_func=lambda k: REGISTRY[k].name)
             model = REGISTRY[method]
-            size = choose("kernel"+uid, "Kernel", SIZES, format_func=lambda v: f"{v} × {v}")
-            sigma = 0.0
-            if method == "gaussian" and not toggle("auto"+uid, "Automatic sigma", True):
-                sigma = number("sigma"+uid, "Sigma", .01, 100., 1., .1)
-            st.caption(f"{model.description} · {model.border}")
+            if S.get("last_"+uid) != method:
+                forget_parameters(uid)
+                S["last_"+uid] = method
+            st.caption(FAMILIES.get(method, "Spatial filtering")+" · "+model.description)
+            params = {}
+            for spec in model.parameter_specs:
+                if spec.name == "kernel_size":
+                    value = choose("kernel"+uid, "Kernel", spec.choices, spec.choices.index(spec.default),
+                                   format_func=lambda v: f"{v} × {v}")
+                    st.caption("Boundary · "+model.border)
+                elif spec.name == "cutoff":
+                    value = cutoff_control(uid, doc)
+                else:
+                    value = number(spec.name+uid, spec.name.title(), float(spec.minimum), None,
+                                   spec.default, .01)
+                    st.caption("Zero selects automatic sigma." if spec.name == "sigma" else
+                               "Above 1 darkens. Use 1 for identity.")
+                params[spec.name] = value
+            if not model.parameter_specs:
+                st.caption("No additional parameters.")
             for col, label, offset, icon, off in zip(
                     st.columns(3), ["Move up", "Move down", "Remove"], [-1, 1, 0],
                     ["arrow_upward", "arrow_downward", "delete"], [i == 0, i == len(S.stages)-1, False]):
                 col.button(f":material/{icon}:", help=label, key=label+uid, disabled=off,
                            on_click=move, args=(uid, offset), width="stretch")
-            stages.append(Stage(uid, method, size, sigma))
+            try:
+                stages.append(Stage(uid, method, parameters=params))
+            except (TypeError, ValueError) as exc:
+                st.error(str(exc))
     st.button("Add stage", on_click=add, disabled=len(stages) == MAX_STAGES,
               icon=":material/add:", width="stretch")
-    if stages:
+    if S.stages:
         st.button("Reset pipeline", on_click=reset, width="stretch")
     else:
         st.caption("Add a stage to begin. Up to four stages.")
-    return tuple(stages)
+    return tuple(stages) if len(stages) == len(S.stages) else ()
 
 
 def display(value):
@@ -136,24 +167,31 @@ def studio():
     controls, canvas = st.columns([1, 2.15], gap="large")
     with controls:
         doc, known = source("studio")
+        candidate = None
+        confirmed = False
         if known is not None:
             ref = known if toggle("known", "Evaluate with paired clean source") else None
         elif toggle("provide", "Provide a clean reference"):
             candidate = upload("reference", "Aligned reference")
             st.caption("Equal dimensions alone do not establish correspondence.")
-            ref = candidate if candidate and doc and st.checkbox("I confirm clean, aligned content",
-                                                      key="aligned_"+candidate.token+doc.token) else None
+            if candidate and doc:
+                confirmed = st.checkbox("I confirm clean, aligned content",
+                                        key="aligned_"+candidate.token+doc.token)
+            ref = candidate if confirmed else None
         else:
             ref = None
         if ref and doc and ref.image.shape != doc.image.shape:
             st.error("Reference dimensions differ. Replace the reference. Restoration remains available.")
             ref = None
-        stages = editor()
+        S.studio_input = doc
+        stages = editor(doc)
         execute = st.button("Run pipeline", type="primary", width="stretch",
                             disabled=not stages or doc is None, icon=":material/play_arrow:")
-    token = (doc, ref, stages)
+    token = (doc, ref, stages, S.prefs.get("studiomode"), candidate, confirmed,
+             S.prefs.get("provide") if known is None else S.prefs.get("known"))
     if S.get("studio_run", (None,))[0] != token or execute:
         S.pop("studio_run", None)
+        S.pop("studio_final", None)
         S.pop("exports", None)
     with canvas:
         if doc is None:
@@ -163,9 +201,17 @@ def studio():
         if execute:
             with st.spinner("Processing full-resolution pixels…"):
                 try:
-                    result = run(doc.image, stages)
+                    guard = admission(doc.image) if any(s.method in LOW for s in stages) else nullcontext()
+                    with guard:
+                        result = run(doc.image, stages)
                     metrics = None if result.error else evaluate(result, ref.image if ref else None)
                     S.studio_run = (token, result, metrics)
+                    if not result.error:
+                        S.studio_final = Document("Studio final", "L", "Full-resolution restoration", result.final)
+                except ResourceError as exc:
+                    st.error(str(exc))
+                except MemoryError:
+                    st.error("Insufficient memory. Clear the workspace and try a smaller source.")
                 except Exception:
                     st.error("Processing failed. Check the document, reference and settings.")
         if "studio_run" not in S:
@@ -182,11 +228,13 @@ def studio():
             return
         count = len(stages)
         st.success(f"Complete · {count} {'stage' if count == 1 else 'stages'} · {result.total_ms:.4f} ms filter time")
-        options = ["Final output"]+[f"Stage {i+1} · {REGISTRY[s.method].name} {s.kernel_size}×{s.kernel_size}"
+        options = ["Final output"]+[f"Stage {i+1} · {REGISTRY[s.method].name}"
                                     for i, s in enumerate(stages[:-1])]
         target = st.selectbox("Compare input with", options)
         im = result.images[options.index(target)-1]
         compare(doc.image, im, target, "studio")
+        if st.checkbox("Compare input and final histograms"):
+            distributions({"Input": doc.image, "Final": result.final})
         st.subheader("Run details")
         st.caption("One call per stage · filter time only · quality always compares input and final")
         st.table([{"Stage": i, "Method": REGISTRY[s.method].name, "Parameters": str(s.params()),
@@ -198,6 +246,8 @@ def studio():
 
 def transfer(doc, clean, config):
     S.transfer = (doc, clean, config)
+    S.studio_input = doc
+    S.pop("studio_final", None)
     S.prefs.update(studiomode="Lab result", known=clean is not None, provide=False)
     S.pop("studio_run", None)
     S.pop("exports", None)

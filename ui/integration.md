@@ -1,4 +1,10 @@
-# Integration contract for the joint project
+# DocuRestore UI integration
+
+See [Phase 4](../docs/streamlit_ui_integration.md) for the current seven-page
+application, registry editor, diagnostic service and reproduction steps.
+The spatial-only constraints below describe the original Task 6 handoff.
+
+## Historical Task 6 contract
 
 The current registry exposes only working spatial filters. Future work with
 Fawzia includes gamma transformation, contrast stretching, histogram

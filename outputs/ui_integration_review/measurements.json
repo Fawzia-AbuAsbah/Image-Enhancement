@@ -1,0 +1,291 @@
+{
+  "application_samples": [
+    {
+      "label": "overview",
+      "elapsed_ms": null,
+      "WorkingSet64": 177213440,
+      "PeakWorkingSet64": 219525120
+    },
+    {
+      "label": "large initial",
+      "elapsed_ms": null,
+      "WorkingSet64": 195944448,
+      "PeakWorkingSet64": 229347328
+    },
+    {
+      "label": "large median",
+      "elapsed_ms": 1389,
+      "WorkingSet64": 215744512,
+      "PeakWorkingSet64": 229347328
+    },
+    {
+      "label": "large median repeat",
+      "elapsed_ms": null,
+      "WorkingSet64": 216735744,
+      "PeakWorkingSet64": 229347328
+    },
+    {
+      "label": "small initial",
+      "elapsed_ms": null,
+      "WorkingSet64": 183738368,
+      "PeakWorkingSet64": 229347328
+    },
+    {
+      "label": "small mixed",
+      "elapsed_ms": 722,
+      "WorkingSet64": 184328192,
+      "PeakWorkingSet64": 229347328
+    },
+    {
+      "label": "small FFT initial",
+      "elapsed_ms": null,
+      "WorkingSet64": 216182784,
+      "PeakWorkingSet64": 256499712
+    },
+    {
+      "label": "small FFT",
+      "elapsed_ms": 733,
+      "WorkingSet64": 217206784,
+      "PeakWorkingSet64": 261373952
+    },
+    {
+      "label": "small export",
+      "elapsed_ms": null,
+      "WorkingSet64": 218288128,
+      "PeakWorkingSet64": 261373952
+    },
+    {
+      "label": "small released",
+      "elapsed_ms": null,
+      "WorkingSet64": 218288128,
+      "PeakWorkingSet64": 261373952
+    },
+    {
+      "label": "small FFT repeated",
+      "elapsed_ms": 736,
+      "WorkingSet64": 218394624,
+      "PeakWorkingSet64": 263442432
+    },
+    {
+      "label": "medium initial",
+      "elapsed_ms": null,
+      "WorkingSet64": 220176384,
+      "PeakWorkingSet64": 263442432
+    },
+    {
+      "label": "medium FFT 1",
+      "elapsed_ms": 1372,
+      "WorkingSet64": 220839936,
+      "PeakWorkingSet64": 378605568
+    },
+    {
+      "label": "medium release 1",
+      "elapsed_ms": null,
+      "WorkingSet64": 220475392,
+      "PeakWorkingSet64": 378605568
+    },
+    {
+      "label": "medium FFT 2",
+      "elapsed_ms": 1131,
+      "WorkingSet64": 221593600,
+      "PeakWorkingSet64": 379011072
+    },
+    {
+      "label": "medium release 2",
+      "elapsed_ms": null,
+      "WorkingSet64": 219496448,
+      "PeakWorkingSet64": 379011072
+    },
+    {
+      "label": "large FFT initial",
+      "elapsed_ms": null,
+      "WorkingSet64": 235335680,
+      "PeakWorkingSet64": 379011072
+    },
+    {
+      "label": "large FFT 1",
+      "elapsed_ms": 3225,
+      "WorkingSet64": 228311040,
+      "PeakWorkingSet64": 899563520
+    },
+    {
+      "label": "large release 1",
+      "elapsed_ms": null,
+      "WorkingSet64": 228331520,
+      "PeakWorkingSet64": 899563520
+    },
+    {
+      "label": "large FFT 2",
+      "elapsed_ms": 3239,
+      "WorkingSet64": 229031936,
+      "PeakWorkingSet64": 901242880
+    },
+    {
+      "label": "large release 2",
+      "elapsed_ms": null,
+      "WorkingSet64": 227454976,
+      "PeakWorkingSet64": 901242880
+    },
+    {
+      "label": "cleared",
+      "elapsed_ms": null,
+      "WorkingSet64": 219074560,
+      "PeakWorkingSet64": 901242880
+    }
+  ],
+  "isolated_service": [
+    {
+      "name": "synthetic.png",
+      "shape": [
+        800,
+        640
+      ],
+      "initial": {
+        "working": 120524800,
+        "peak": 120524800
+      },
+      "runs": [
+        {
+          "elapsed_s": 0.21648539998568594,
+          "filter_ms": 91.30930004175752,
+          "cutoff": 12.0,
+          "retained_preview_bytes": 828658,
+          "end": {
+            "working": 122261504,
+            "peak": 165797888
+          },
+          "exported": {
+            "working": 123957248,
+            "peak": 165797888
+          },
+          "zip_bytes": 852395,
+          "released": {
+            "working": 121004032,
+            "peak": 165797888
+          }
+        },
+        {
+          "elapsed_s": 0.27083279995713383,
+          "filter_ms": 136.1445999937132,
+          "cutoff": 24.0,
+          "retained_preview_bytes": 833840,
+          "end": {
+            "working": 121925632,
+            "peak": 166084608
+          },
+          "exported": {
+            "working": 123596800,
+            "peak": 166084608
+          },
+          "zip_bytes": 857588,
+          "released": {
+            "working": 121925632,
+            "peak": 166084608
+          }
+        }
+      ]
+    },
+    {
+      "name": "dev_real_004.png",
+      "shape": [
+        1536,
+        1159
+      ],
+      "initial": {
+        "working": 119271424,
+        "peak": 127258624
+      },
+      "runs": [
+        {
+          "elapsed_s": 0.7540573999285698,
+          "filter_ms": 526.6746999695897,
+          "cutoff": 12.0,
+          "retained_preview_bytes": 1331679,
+          "end": {
+            "working": 124182528,
+            "peak": 278011904
+          },
+          "exported": {
+            "working": 126668800,
+            "peak": 278011904
+          },
+          "zip_bytes": 2241787,
+          "released": {
+            "working": 121864192,
+            "peak": 278011904
+          }
+        },
+        {
+          "elapsed_s": 0.871743299998343,
+          "filter_ms": 586.8891000282019,
+          "cutoff": 24.0,
+          "retained_preview_bytes": 1353400,
+          "end": {
+            "working": 124346368,
+            "peak": 280530944
+          },
+          "exported": {
+            "working": 128225280,
+            "peak": 280530944
+          },
+          "zip_bytes": 2263505,
+          "released": {
+            "working": 122015744,
+            "peak": 280530944
+          }
+        }
+      ]
+    },
+    {
+      "name": "dev_clean_008.png",
+      "shape": [
+        3150,
+        2400
+      ],
+      "initial": {
+        "working": 125968384,
+        "peak": 156377088
+      },
+      "runs": [
+        {
+          "elapsed_s": 2.7570816000225022,
+          "filter_ms": 1950.542000005953,
+          "cutoff": 12.0,
+          "retained_preview_bytes": 1064771,
+          "end": {
+            "working": 130371584,
+            "peak": 798949376
+          },
+          "exported": {
+            "working": 132685824,
+            "peak": 798949376
+          },
+          "zip_bytes": 1429743,
+          "released": {
+            "working": 129429504,
+            "peak": 798949376
+          }
+        },
+        {
+          "elapsed_s": 3.3467649000231177,
+          "filter_ms": 2561.509700026363,
+          "cutoff": 24.0,
+          "retained_preview_bytes": 1096383,
+          "end": {
+            "working": 131313664,
+            "peak": 802287616
+          },
+          "exported": {
+            "working": 132698112,
+            "peak": 802287616
+          },
+          "zip_bytes": 1461356,
+          "released": {
+            "working": 129908736,
+            "peak": 802287616
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -210,8 +210,8 @@ def test_backend_export_uses_only_algorithm_specific_parameters():
         assert archive.testzip() is None
 
 
-def test_studio_retains_spatial_only_options_and_execution(monkeypatch):
-    assert workspaces.STUDIO_METHODS == SPATIAL
+def test_studio_retains_spatial_options_and_execution(monkeypatch):
+    assert workspaces.STUDIO_METHODS == SPATIAL + NEW_METHODS + ("ideal_lowpass", "gaussian_lowpass")
     fixture = Document("synthetic.png", "L", "fixture", np.full((1100, 1200), 128, np.uint8))
     monkeypatch.setattr(components, "demo", lambda *args: fixture)
     monkeypatch.setattr(pages, "demo", lambda *args: fixture)
@@ -221,6 +221,6 @@ def test_studio_retains_spatial_only_options_and_execution(monkeypatch):
     next(button for button in at.button if button.label == "Restoration Studio").click().run()
     assert not at.exception
     editor = at.selectbox(key="w_method1")
-    assert list(editor.options) == [p.REGISTRY[name].name for name in SPATIAL]
+    assert list(editor.options) == [p.REGISTRY[name].name for name in workspaces.STUDIO_METHODS]
     next(button for button in at.button if button.label == "Run pipeline").click().run()
     assert not at.exception and at.success

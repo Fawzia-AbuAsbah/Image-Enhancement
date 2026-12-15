@@ -31,8 +31,9 @@ def overview():
         a, b = st.columns([1.05, 1], gap="large")
         with a:
             st.subheader("Restore a document")
-            st.write("Inspect a scan, build a sequence of spatial filters and compare fine text "
-                     "against the original input. Export each step at full resolution.")
+            st.write("Build up to four stages with nine restoration methods across spatial, "
+                     "intensity, histogram and frequency processing. Compare with a confirmed "
+                     "clean reference and export full-resolution images and replay settings.")
             st.button("Open Restoration Studio", type="primary", on_click=go, args=(PAGES[1],),
                       icon=":material/arrow_forward:")
         with b:
@@ -45,6 +46,12 @@ def overview():
                 st.caption("Development sample 008 · matched details")
             except ValueError:
                 st.info("Demo unavailable. You can still upload a document.")
+    st.markdown("**Input image → Analysis → Restoration pipeline → Evaluation → Export**")
+    a, b = st.columns(2)
+    a.button("Image Analysis", key="inspect", on_click=go, args=("Image Analysis",), width="stretch")
+    b.button("Frequency Lab", key="spectra", on_click=go, args=("Frequency Lab",), width="stretch")
+    a.caption("Explore pixel neighborhoods, histograms and equalization.")
+    b.caption("Inspect spectra with two high-pass diagnostics separate from restoration.")
     st.markdown("#### Controlled Experiment 2")
     try:
         s = data()[0]
@@ -62,8 +69,9 @@ def overview():
         "Explore convolution, padding, image fidelity and the evaluation protocol."]):
         col.button(PAGES[i], key="open"+str(i), on_click=go, args=(PAGES[i],), width="stretch")
         col.write(desc)
-    st.caption("Available · Mean (OpenCV and NumPy), Median and Gaussian. "
-               "Pending integration · intensity, histogram, frequency and additional analysis tools.")
+    st.caption("Development demos use documented sources 002, 008 and 012. "
+               "Five controlled defects are generated from clean development references. "
+               "Held-out documents remain excluded. No final pipeline has been selected.")
 
 
 def figure(name):
@@ -82,7 +90,9 @@ def dashboard():
     except Exception:
         st.error("Missing or inconsistent Experiment 2 files. Restore the approved outputs to continue.")
         return
-    st.badge("Run complete", color="green")
+    st.badge("Balsam · Experiment 2 · shared development set", color="green")
+    st.caption("Fawzia’s preliminary Experiments 1 and 3 used synthetic data. Formal shared-corpus "
+               "Experiments 1 and 3 are pending. Edge correlation and Edge F1 are distinct measures.")
     stats_row(stats)
     with st.container(horizontal=True):
         a, b, c, d = [st.container(width=w) for w in (205, 150, 150, 115)]
@@ -174,8 +184,21 @@ def methodology():
              "and excluded as a duplicate method. Large backgrounds, threshold choice and shared "
              "realizations limit interpretation. These results establish no statistical significance.")
     figure("ssim")
-    st.info("Pending Fawzia integration · gamma, contrast stretching, histogram equalization, "
-            "frequency low-pass and high-pass filtering, and additional analysis. "
-            "Experiments 4 and 5 remain joint work.")
+    st.subheader("Pixels and tone")
+    st.write("Black is 0 and white is 255. Four neighbors share a side. Eight also include "
+             "diagonals. Adjacency requires both values in V. A histogram counts intensities. "
+             "The PDF divides counts by the pixel count and the CDF accumulates those probabilities.")
+    st.latex(r"g=255(f/255)^\gamma,\quad T(k)=255\,\frac{CDF(k)-CDF_{min}}{1-CDF_{min}}")
+    st.write("Positive gamma below one brightens. Contrast stretching maps the observed minimum "
+             "and maximum linearly to the full range. NumPy equalization uses the first occupied "
+             "CDF value and a rounded lookup table. Constant inputs keep their intensity.")
+    st.subheader("Centered frequency filters")
+    st.latex(r"H_G(D)=e^{-D^2/(2c^2)},\quad H_I(D)=\mathbf{1}_{D\le c},\quad H_{HP}=1-H_{LP}")
+    st.write("The FFT shifts DC to the center for inspection. D and cutoff c are radial distances "
+             "in FFT bins. Ideal truncation can cause ringing near text edges. Gaussian attenuation "
+             "is smooth. Extreme cutoffs use representable limiting gains to avoid overflow and "
+             "preserve DC. Low-pass reconstructs a document. High-pass displays signed detail only.")
+    st.caption("Without a reference inspect text and artifacts visually. Shared Experiments 1, 3, "
+               "4 and 5 remain pending.")
     st.caption("Codex assisted with implementation, explanatory text, tests and verification. "
                "Independent student review remains pending.")
