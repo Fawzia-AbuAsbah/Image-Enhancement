@@ -71,6 +71,31 @@ def distance_matrix(shape):
     return distance
 
 
+def _gaussian_mask(distance, cutoff):
+    """Preserve the original arithmetic wherever the denominator is safe."""
+    c = float(cutoff)
+    limits = np.finfo(np.float64)
+    # FFT-bin distances are either zero or >= 1. Below this boundary
+    # exp(-1/(2*c*c)) already rounds to zero at every non-DC bin.
+    if c < np.sqrt(limits.tiny):
+        return (distance == 0).astype(np.float64)
+    # Even the largest addressable array's squared bin distance divided
+    # by this denominator is far below half an ulp at unity.
+    if c >= np.sqrt(limits.max / 2):
+        return np.ones_like(distance)
+
+    # Avoid fixed-width integer wrap and narrow NumPy scalar overflow.
+    # Keep historical scalar rounding for safe float16/32 denominators.
+    if isinstance(cutoff, np.floating) and cutoff.itemsize < 8:
+        native = np.finfo(cutoff.dtype)
+        if np.sqrt(float(native.tiny)) <= c < np.sqrt(float(native.max) / 2):
+            c = cutoff
+    denominator = 2 * c**2
+    # A positive quotient beyond float64 range implies zero Gaussian gain.
+    with np.errstate(over="ignore", under="ignore"):
+        return np.exp(-(distance**2) / denominator)
+
+
 # 5. Construct frequency filter mask
 def create_filter_mask(
     shape,
@@ -103,15 +128,11 @@ def create_filter_mask(
 
     elif filter_type == "gaussian_lowpass":
 
-        mask = np.exp(
-            -(D**2) / (2 * cutoff**2)
-        )
+        mask = _gaussian_mask(D, cutoff)
 
     elif filter_type == "gaussian_highpass":
 
-        mask = 1.0 - np.exp(
-            -(D**2) / (2 * cutoff**2)
-        )
+        mask = 1.0 - _gaussian_mask(D, cutoff)
 
     else:
 

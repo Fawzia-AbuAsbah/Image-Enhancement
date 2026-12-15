@@ -1,0 +1,344 @@
+[
+  {
+    "id": "dev_clean_002",
+    "noise": "gaussian_noise",
+    "case": "B",
+    "path": "outputs/degradations/development/gaussian_noise/moderate/dev_clean_002__gaussian_noise__moderate.png",
+    "shape": [
+      3295,
+      2551
+    ],
+    "specs": [
+      [
+        "contrast_stretching",
+        {}
+      ],
+      [
+        "gaussian",
+        {
+          "kernel_size": 7,
+          "sigma": 1.2
+        }
+      ]
+    ],
+    "input": "63a782c5a9d4783acb729e6634863ee8da189955f7cfd47a41a01542f15af46a",
+    "intermediate": [
+      "63a782c5a9d4783acb729e6634863ee8da189955f7cfd47a41a01542f15af46a",
+      "fed3e5cec3ae9604d7bb26c2b8704724af3b712da420be4c6cf8a6ba10f9bb7a"
+    ],
+    "final": "fed3e5cec3ae9604d7bb26c2b8704724af3b712da420be4c6cf8a6ba10f9bb7a"
+  },
+  {
+    "id": "dev_clean_008",
+    "noise": "salt_and_pepper",
+    "case": "A",
+    "path": "outputs/degradations/development/salt_and_pepper/moderate/dev_clean_008__salt_and_pepper__moderate.png",
+    "shape": [
+      3150,
+      2400
+    ],
+    "specs": [
+      [
+        "median",
+        {
+          "kernel_size": 5
+        }
+      ],
+      [
+        "gamma",
+        {
+          "gamma": 0.7
+        }
+      ],
+      [
+        "histogram_equalization",
+        {}
+      ]
+    ],
+    "input": "7d185fe99011763b02f3f8ab9d99a0cd3b2450343e1207aa1e3cd73a679aa12e",
+    "intermediate": [
+      "7bcbc9829a11c135ed3b09cf9e8f77ae74f2c0133b613d70e3c2c0a40e1635db",
+      "227cf053750f4549f8efe986739fefdb103b1ea5bc7a06210900135dd5cb8260",
+      "2faf5ed087f3cf62af5f7b645bb99154014067114d0ecf33eb30bffc8401b18d"
+    ],
+    "final": "2faf5ed087f3cf62af5f7b645bb99154014067114d0ecf33eb30bffc8401b18d"
+  },
+  {
+    "id": "dev_clean_012",
+    "noise": "uneven_illumination",
+    "case": "B",
+    "path": "outputs/degradations/development/uneven_illumination/moderate/dev_clean_012__uneven_illumination__moderate.png",
+    "shape": [
+      3300,
+      2550
+    ],
+    "specs": [
+      [
+        "contrast_stretching",
+        {}
+      ],
+      [
+        "gaussian",
+        {
+          "kernel_size": 7,
+          "sigma": 1.2
+        }
+      ]
+    ],
+    "input": "28a8670e5fdaefd8d101828c2629953623600d13b159e9d01f7cc8bdeb56d647",
+    "intermediate": [
+      "4ddaaa3bb66369aaa2643163e66ff5ea49ff3ce0e3b00a586c31a1a13af4dadf",
+      "3732af73477d791a4106adacf3a17d8a20628837786f083dfa6623bc2cadd5e6"
+    ],
+    "final": "3732af73477d791a4106adacf3a17d8a20628837786f083dfa6623bc2cadd5e6"
+  },
+  {
+    "id": "dev_clean_012",
+    "noise": "low_contrast",
+    "case": "A",
+    "path": "outputs/degradations/development/low_contrast/moderate/dev_clean_012__low_contrast__moderate.png",
+    "shape": [
+      3300,
+      2550
+    ],
+    "specs": [
+      [
+        "median",
+        {
+          "kernel_size": 5
+        }
+      ],
+      [
+        "gamma",
+        {
+          "gamma": 0.7
+        }
+      ],
+      [
+        "histogram_equalization",
+        {}
+      ]
+    ],
+    "input": "d360adc1d7446684ad320b391963d6473d6d502238ed0b8df81e2fe9ceee69d4",
+    "intermediate": [
+      "777cf91d5b1fa3b7522976f3ad50ad480c9664b156db38cd69c1e33c1b15969a",
+      "7f69e5021eff337418fa98193e8280ebbe478c02581c41ca7c7154e1e49eda57",
+      "b8dbef83b2ae802384e6029b0b11a15684200415008d618e632fbe692a1b6531"
+    ],
+    "final": "b8dbef83b2ae802384e6029b0b11a15684200415008d618e632fbe692a1b6531"
+  },
+  {
+    "id": "dev_clean_002",
+    "noise": "gaussian_blur",
+    "case": "B",
+    "path": "outputs/degradations/development/gaussian_blur/moderate/dev_clean_002__gaussian_blur__moderate.png",
+    "shape": [
+      3295,
+      2551
+    ],
+    "specs": [
+      [
+        "contrast_stretching",
+        {}
+      ],
+      [
+        "gaussian",
+        {
+          "kernel_size": 7,
+          "sigma": 1.2
+        }
+      ]
+    ],
+    "input": "8da756c21b8c177a52e36a26daa83b99b5938c2347afee8dc2c6b4982f2f7590",
+    "intermediate": [
+      "4f3e3a3a4c6ad37fb6d8e001ef9b17587367e96a735456aa1f589407f1731a74",
+      "975ae1b7c88e115cb0dc0c1070e365e4afd34150ea643c65430044d1d4869bf6"
+    ],
+    "final": "975ae1b7c88e115cb0dc0c1070e365e4afd34150ea643c65430044d1d4869bf6"
+  },
+  {
+    "id": "dev_real_003",
+    "noise": null,
+    "case": "C",
+    "path": "dataset/development/real_degraded/dev_real_003.png",
+    "shape": [
+      858,
+      507
+    ],
+    "specs": [
+      [
+        "gaussian_lowpass",
+        {
+          "cutoff": 40.0
+        }
+      ],
+      [
+        "gamma",
+        {
+          "gamma": 1.4
+        }
+      ]
+    ],
+    "input": "4c28de2420ffa603856e7987f6f580cd1de6bd7bbc87749071af79deac2227e1",
+    "intermediate": [
+      "dc24a4109e15b1101371283c604c908e992dc6857b5485af524e2753b7900202",
+      "902aef0b13051b877594f7d3016f9623e55353fab81b5c47463f1597a08e821b"
+    ],
+    "final": "902aef0b13051b877594f7d3016f9623e55353fab81b5c47463f1597a08e821b"
+  },
+  {
+    "id": "dev_real_004",
+    "noise": null,
+    "case": "D",
+    "path": "dataset/development/real_degraded/dev_real_004.png",
+    "shape": [
+      1536,
+      1159
+    ],
+    "specs": [
+      [
+        "gamma",
+        {
+          "gamma": 0.8
+        }
+      ],
+      [
+        "ideal_lowpass",
+        {
+          "cutoff": 80.0
+        }
+      ],
+      [
+        "contrast_stretching",
+        {}
+      ]
+    ],
+    "input": "3f7e80df99f5d5827f2b41c21b33085bc231e2d71e3f63519549dd2c3277cf7c",
+    "intermediate": [
+      "59efe7c4778c106da50f0871adf2caf1cc5a35dd5f80a7e301df0e634104d7ec",
+      "acb300f1237e1f49a7c53936b0142a5ac6cc2dc30d24db55e5f5a29e49e6a010",
+      "83cf973633df73a9dcd6db6438db502d4f95ee233379d2b3faa2fdb69c8da814"
+    ],
+    "final": "83cf973633df73a9dcd6db6438db502d4f95ee233379d2b3faa2fdb69c8da814"
+  },
+  {
+    "id": "dev_clean_002",
+    "noise": null,
+    "case": "MG",
+    "path": "dataset/development/clean/dev_clean_002.png",
+    "shape": [
+      3295,
+      2551
+    ],
+    "specs": [
+      [
+        "median",
+        {
+          "kernel_size": 5
+        }
+      ],
+      [
+        "gamma",
+        {
+          "gamma": 0.7
+        }
+      ]
+    ],
+    "input": "01c3d1ce2ac8dff773c606ac6daacb3b3aa696f5902e46e92160aef40fb3071b",
+    "intermediate": [
+      "8d3c72b68cb3d8495c74a9cf607899706d5701e68528d15539c43d7b12ea10fc",
+      "4d99ad39d41bf4a96d2ce228dba42f8fa3ee4f8f9338beaca2ab3d6dc2094512"
+    ],
+    "final": "4d99ad39d41bf4a96d2ce228dba42f8fa3ee4f8f9338beaca2ab3d6dc2094512"
+  },
+  {
+    "id": "dev_clean_008",
+    "noise": null,
+    "case": "MG",
+    "path": "dataset/development/clean/dev_clean_008.png",
+    "shape": [
+      3150,
+      2400
+    ],
+    "specs": [
+      [
+        "median",
+        {
+          "kernel_size": 5
+        }
+      ],
+      [
+        "gamma",
+        {
+          "gamma": 0.7
+        }
+      ]
+    ],
+    "input": "0ec0f6d324dd66e49b7b5135eacd67cfaabc57719c5eb7544c81f55f22790ecd",
+    "intermediate": [
+      "de91fb51c102a8dd9037fca6a48a75988b30ecf6b66c8f52fd5d751aeeeb4e44",
+      "d4ac6911d2cba3c5eaa5b45a012a4c6252183c6243ad7db6ec0fb591c7f88f90"
+    ],
+    "final": "d4ac6911d2cba3c5eaa5b45a012a4c6252183c6243ad7db6ec0fb591c7f88f90"
+  },
+  {
+    "id": "dev_clean_008",
+    "noise": null,
+    "case": "GM",
+    "path": "dataset/development/clean/dev_clean_008.png",
+    "shape": [
+      3150,
+      2400
+    ],
+    "specs": [
+      [
+        "gamma",
+        {
+          "gamma": 0.7
+        }
+      ],
+      [
+        "median",
+        {
+          "kernel_size": 5
+        }
+      ]
+    ],
+    "input": "0ec0f6d324dd66e49b7b5135eacd67cfaabc57719c5eb7544c81f55f22790ecd",
+    "intermediate": [
+      "8af729b9125fad7060cb5aea2ddbb5a0811390c950a431b08f85d95309957a16",
+      "d4ac6911d2cba3c5eaa5b45a012a4c6252183c6243ad7db6ec0fb591c7f88f90"
+    ],
+    "final": "d4ac6911d2cba3c5eaa5b45a012a4c6252183c6243ad7db6ec0fb591c7f88f90"
+  },
+  {
+    "id": "dev_clean_012",
+    "noise": null,
+    "case": "MG",
+    "path": "dataset/development/clean/dev_clean_012.png",
+    "shape": [
+      3300,
+      2550
+    ],
+    "specs": [
+      [
+        "median",
+        {
+          "kernel_size": 5
+        }
+      ],
+      [
+        "gamma",
+        {
+          "gamma": 0.7
+        }
+      ]
+    ],
+    "input": "588fd4f35fa04a3370c548cf4e2e7a778ffa9ad66cfc2bd29c76e408b4db6d6b",
+    "intermediate": [
+      "d19f965805a810a3a418e18996e58e6a3dd7ce5b08f0525f16440627e4a622e0",
+      "fee7330b25c50050a7d0877a7cdbbdcaf5ce62326c34ac21c0ea76d3f3a19457"
+    ],
+    "final": "fee7330b25c50050a7d0877a7cdbbdcaf5ce62326c34ac21c0ea76d3f3a19457"
+  }
+]

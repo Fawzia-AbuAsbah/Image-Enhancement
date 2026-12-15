@@ -1,0 +1,898 @@
+[
+  {
+    "source": "256",
+    "shape": [
+      256,
+      256
+    ],
+    "case": "spatial",
+    "iteration": 1,
+    "start": {
+      "working_set": 71962624,
+      "peak": 71962624,
+      "available": 2558316544
+    },
+    "end": {
+      "working_set": 72269824,
+      "peak": 72269824,
+      "available": 2557558784
+    },
+    "release": {
+      "working_set": 72269824,
+      "peak": 72269824,
+      "available": 2557403136
+    },
+    "retained_bytes": 131072,
+    "service_ms": 0.2336,
+    "wall_s": 0.00043810007628053427,
+    "arrays_released": 2
+  },
+  {
+    "source": "256",
+    "shape": [
+      256,
+      256
+    ],
+    "case": "spatial",
+    "iteration": 2,
+    "start": {
+      "working_set": 72269824,
+      "peak": 72269824,
+      "available": 2557403136
+    },
+    "end": {
+      "working_set": 72269824,
+      "peak": 72269824,
+      "available": 2557403136
+    },
+    "release": {
+      "working_set": 72269824,
+      "peak": 72269824,
+      "available": 2557501440
+    },
+    "retained_bytes": 131072,
+    "service_ms": 0.0655,
+    "wall_s": 0.00017070001922547817,
+    "arrays_released": 2
+  },
+  {
+    "source": "256",
+    "shape": [
+      256,
+      256
+    ],
+    "case": "mixed",
+    "iteration": 1,
+    "start": {
+      "working_set": 71831552,
+      "peak": 71831552,
+      "available": 2580422656
+    },
+    "end": {
+      "working_set": 72749056,
+      "peak": 74317824,
+      "available": 2579386368
+    },
+    "release": {
+      "working_set": 72749056,
+      "peak": 74317824,
+      "available": 2579423232
+    },
+    "retained_bytes": 196608,
+    "service_ms": 5.3469999999999995,
+    "wall_s": 0.005808099987916648,
+    "arrays_released": 3
+  },
+  {
+    "source": "256",
+    "shape": [
+      256,
+      256
+    ],
+    "case": "mixed",
+    "iteration": 2,
+    "start": {
+      "working_set": 72749056,
+      "peak": 74317824,
+      "available": 2579427328
+    },
+    "end": {
+      "working_set": 72228864,
+      "peak": 74326016,
+      "available": 2579951616
+    },
+    "release": {
+      "working_set": 72155136,
+      "peak": 74326016,
+      "available": 2580004864
+    },
+    "retained_bytes": 196608,
+    "service_ms": 3.7439,
+    "wall_s": 0.004051299998536706,
+    "arrays_released": 3
+  },
+  {
+    "source": "256",
+    "shape": [
+      256,
+      256
+    ],
+    "case": "fft",
+    "iteration": 1,
+    "start": {
+      "working_set": 71712768,
+      "peak": 71712768,
+      "available": 2554871808
+    },
+    "end": {
+      "working_set": 73428992,
+      "peak": 78237696,
+      "available": 2553188352
+    },
+    "release": {
+      "working_set": 73428992,
+      "peak": 78237696,
+      "available": 2552143872
+    },
+    "retained_bytes": 262144,
+    "service_ms": 28.6474,
+    "wall_s": 0.029033899889327586,
+    "arrays_released": 4
+  },
+  {
+    "source": "256",
+    "shape": [
+      256,
+      256
+    ],
+    "case": "fft",
+    "iteration": 2,
+    "start": {
+      "working_set": 73428992,
+      "peak": 78237696,
+      "available": 2552160256
+    },
+    "end": {
+      "working_set": 73478144,
+      "peak": 78286848,
+      "available": 2553184256
+    },
+    "release": {
+      "working_set": 72237056,
+      "peak": 78286848,
+      "available": 2552872960
+    },
+    "retained_bytes": 262144,
+    "service_ms": 21.914299999999997,
+    "wall_s": 0.0222463000100106,
+    "arrays_released": 4
+  },
+  {
+    "source": "256",
+    "shape": [
+      256,
+      256
+    ],
+    "case": "diagnostic",
+    "iteration": 1,
+    "start": {
+      "working_set": 71790592,
+      "peak": 71790592,
+      "available": 2551992320
+    },
+    "end": {
+      "working_set": 77897728,
+      "peak": 78925824,
+      "available": 2540392448
+    },
+    "release": {
+      "working_set": 72638464,
+      "peak": 78925824,
+      "available": 2545213440
+    },
+    "retained_bytes": 2097152,
+    "service_ms": 26.1982,
+    "wall_s": 0.03321929997764528,
+    "arrays_released": 7
+  },
+  {
+    "source": "256",
+    "shape": [
+      256,
+      256
+    ],
+    "case": "diagnostic",
+    "iteration": 2,
+    "start": {
+      "working_set": 72638464,
+      "peak": 78925824,
+      "available": 2545213440
+    },
+    "end": {
+      "working_set": 77897728,
+      "peak": 78954496,
+      "available": 2541957120
+    },
+    "release": {
+      "working_set": 72638464,
+      "peak": 78954496,
+      "available": 2547466240
+    },
+    "retained_bytes": 2097152,
+    "service_ms": 20.5875,
+    "wall_s": 0.02746709994971752,
+    "arrays_released": 7
+  },
+  {
+    "source": "1024",
+    "shape": [
+      1024,
+      1024
+    ],
+    "case": "spatial",
+    "iteration": 1,
+    "start": {
+      "working_set": 72732672,
+      "peak": 72732672,
+      "available": 2573852672
+    },
+    "end": {
+      "working_set": 75010048,
+      "peak": 76058624,
+      "available": 2572103680
+    },
+    "release": {
+      "working_set": 72904704,
+      "peak": 76058624,
+      "available": 2574471168
+    },
+    "retained_bytes": 2097152,
+    "service_ms": 0.6709,
+    "wall_s": 0.0018797999946400523,
+    "arrays_released": 2
+  },
+  {
+    "source": "1024",
+    "shape": [
+      1024,
+      1024
+    ],
+    "case": "spatial",
+    "iteration": 2,
+    "start": {
+      "working_set": 72904704,
+      "peak": 76058624,
+      "available": 2574409728
+    },
+    "end": {
+      "working_set": 75010048,
+      "peak": 76062720,
+      "available": 2572435456
+    },
+    "release": {
+      "working_set": 72904704,
+      "peak": 76062720,
+      "available": 2570760192
+    },
+    "retained_bytes": 2097152,
+    "service_ms": 1.0217,
+    "wall_s": 0.002754500019364059,
+    "arrays_released": 2
+  },
+  {
+    "source": "1024",
+    "shape": [
+      1024,
+      1024
+    ],
+    "case": "mixed",
+    "iteration": 1,
+    "start": {
+      "working_set": 72957952,
+      "peak": 72957952,
+      "available": 2578403328
+    },
+    "end": {
+      "working_set": 76304384,
+      "peak": 109875200,
+      "available": 2577207296
+    },
+    "release": {
+      "working_set": 73146368,
+      "peak": 109875200,
+      "available": 2578149376
+    },
+    "retained_bytes": 3145728,
+    "service_ms": 50.887299999999996,
+    "wall_s": 0.05285880004521459,
+    "arrays_released": 3
+  },
+  {
+    "source": "1024",
+    "shape": [
+      1024,
+      1024
+    ],
+    "case": "mixed",
+    "iteration": 2,
+    "start": {
+      "working_set": 73146368,
+      "peak": 109875200,
+      "available": 2578964480
+    },
+    "end": {
+      "working_set": 76304384,
+      "peak": 109875200,
+      "available": 2576773120
+    },
+    "release": {
+      "working_set": 73146368,
+      "peak": 109875200,
+      "available": 2579939328
+    },
+    "retained_bytes": 3145728,
+    "service_ms": 75.6121,
+    "wall_s": 0.07739239989314228,
+    "arrays_released": 3
+  },
+  {
+    "source": "1024",
+    "shape": [
+      1024,
+      1024
+    ],
+    "case": "fft",
+    "iteration": 1,
+    "start": {
+      "working_set": 73138176,
+      "peak": 73138176,
+      "available": 2583502848
+    },
+    "end": {
+      "working_set": 77893632,
+      "peak": 169140224,
+      "available": 2517630976
+    },
+    "release": {
+      "working_set": 73682944,
+      "peak": 169140224,
+      "available": 2519023616
+    },
+    "retained_bytes": 4194304,
+    "service_ms": 355.4818,
+    "wall_s": 0.35855690005701035,
+    "arrays_released": 4
+  },
+  {
+    "source": "1024",
+    "shape": [
+      1024,
+      1024
+    ],
+    "case": "fft",
+    "iteration": 2,
+    "start": {
+      "working_set": 73682944,
+      "peak": 169140224,
+      "available": 2519736320
+    },
+    "end": {
+      "working_set": 77893632,
+      "peak": 169140224,
+      "available": 2535563264
+    },
+    "release": {
+      "working_set": 73682944,
+      "peak": 169140224,
+      "available": 2539724800
+    },
+    "retained_bytes": 4194304,
+    "service_ms": 407.9505,
+    "wall_s": 0.4105493000242859,
+    "arrays_released": 4
+  },
+  {
+    "source": "1024",
+    "shape": [
+      1024,
+      1024
+    ],
+    "case": "diagnostic",
+    "iteration": 1,
+    "start": {
+      "working_set": 72843264,
+      "peak": 72843264,
+      "available": 2541895680
+    },
+    "end": {
+      "working_set": 141410304,
+      "peak": 166547456,
+      "available": 2477076480
+    },
+    "release": {
+      "working_set": 73224192,
+      "peak": 166547456,
+      "available": 2543452160
+    },
+    "retained_bytes": 33554432,
+    "service_ms": 287.4539,
+    "wall_s": 0.3977137999609113,
+    "arrays_released": 7
+  },
+  {
+    "source": "1024",
+    "shape": [
+      1024,
+      1024
+    ],
+    "case": "diagnostic",
+    "iteration": 2,
+    "start": {
+      "working_set": 73224192,
+      "peak": 166547456,
+      "available": 2543452160
+    },
+    "end": {
+      "working_set": 141410304,
+      "peak": 166576128,
+      "available": 2478051328
+    },
+    "release": {
+      "working_set": 73224192,
+      "peak": 166576128,
+      "available": 2547335168
+    },
+    "retained_bytes": 33554432,
+    "service_ms": 313.0243,
+    "wall_s": 0.4339298999402672,
+    "arrays_released": 7
+  },
+  {
+    "source": "dev_real_004",
+    "shape": [
+      1536,
+      1159
+    ],
+    "case": "spatial",
+    "iteration": 1,
+    "start": {
+      "working_set": 72114176,
+      "peak": 80084992,
+      "available": 2543964160
+    },
+    "end": {
+      "working_set": 75845632,
+      "peak": 80084992,
+      "available": 2540793856
+    },
+    "release": {
+      "working_set": 72282112,
+      "peak": 80084992,
+      "available": 2591596544
+    },
+    "retained_bytes": 3560448,
+    "service_ms": 1.8405,
+    "wall_s": 0.0033164999913424253,
+    "arrays_released": 2
+  },
+  {
+    "source": "dev_real_004",
+    "shape": [
+      1536,
+      1159
+    ],
+    "case": "spatial",
+    "iteration": 2,
+    "start": {
+      "working_set": 72282112,
+      "peak": 80084992,
+      "available": 2582528000
+    },
+    "end": {
+      "working_set": 75849728,
+      "peak": 80084992,
+      "available": 2579460096
+    },
+    "release": {
+      "working_set": 72286208,
+      "peak": 80084992,
+      "available": 2582528000
+    },
+    "retained_bytes": 3560448,
+    "service_ms": 1.4146,
+    "wall_s": 0.0034725998993963003,
+    "arrays_released": 2
+  },
+  {
+    "source": "dev_real_004",
+    "shape": [
+      1536,
+      1159
+    ],
+    "case": "mixed",
+    "iteration": 1,
+    "start": {
+      "working_set": 71806976,
+      "peak": 79781888,
+      "available": 2570444800
+    },
+    "end": {
+      "working_set": 77344768,
+      "peak": 134324224,
+      "available": 2567901184
+    },
+    "release": {
+      "working_set": 71999488,
+      "peak": 134324224,
+      "available": 2570244096
+    },
+    "retained_bytes": 5340672,
+    "service_ms": 144.3638,
+    "wall_s": 0.14911170001141727,
+    "arrays_released": 3
+  },
+  {
+    "source": "dev_real_004",
+    "shape": [
+      1536,
+      1159
+    ],
+    "case": "mixed",
+    "iteration": 2,
+    "start": {
+      "working_set": 71999488,
+      "peak": 134324224,
+      "available": 2570436608
+    },
+    "end": {
+      "working_set": 77348864,
+      "peak": 134332416,
+      "available": 2567913472
+    },
+    "release": {
+      "working_set": 72003584,
+      "peak": 134332416,
+      "available": 2570268672
+    },
+    "retained_bytes": 5340672,
+    "service_ms": 170.0999,
+    "wall_s": 0.17493169999215752,
+    "arrays_released": 3
+  },
+  {
+    "source": "dev_real_004",
+    "shape": [
+      1536,
+      1159
+    ],
+    "case": "fft",
+    "iteration": 1,
+    "start": {
+      "working_set": 71933952,
+      "peak": 79904768,
+      "available": 2560806912
+    },
+    "end": {
+      "working_set": 79753216,
+      "peak": 234651648,
+      "available": 2563780608
+    },
+    "release": {
+      "working_set": 72626176,
+      "peak": 234651648,
+      "available": 2579529728
+    },
+    "retained_bytes": 7120896,
+    "service_ms": 676.353,
+    "wall_s": 0.6805844000773504,
+    "arrays_released": 4
+  },
+  {
+    "source": "dev_real_004",
+    "shape": [
+      1536,
+      1159
+    ],
+    "case": "fft",
+    "iteration": 2,
+    "start": {
+      "working_set": 72626176,
+      "peak": 234651648,
+      "available": 2561167360
+    },
+    "end": {
+      "working_set": 79757312,
+      "peak": 234659840,
+      "available": 2579738624
+    },
+    "release": {
+      "working_set": 72630272,
+      "peak": 234659840,
+      "available": 2584625152
+    },
+    "retained_bytes": 7120896,
+    "service_ms": 704.4947,
+    "wall_s": 0.7091006999835372,
+    "arrays_released": 4
+  },
+  {
+    "source": "dev_real_004",
+    "shape": [
+      1536,
+      1159
+    ],
+    "case": "diagnostic",
+    "iteration": 1,
+    "start": {
+      "working_set": 71938048,
+      "peak": 79912960,
+      "available": 2598825984
+    },
+    "end": {
+      "working_set": 188264448,
+      "peak": 230957056,
+      "available": 2478112768
+    },
+    "release": {
+      "working_set": 72523776,
+      "peak": 230957056,
+      "available": 2589171712
+    },
+    "retained_bytes": 56967168,
+    "service_ms": 710.5014,
+    "wall_s": 0.9429688000818714,
+    "arrays_released": 7
+  },
+  {
+    "source": "dev_real_004",
+    "shape": [
+      1536,
+      1159
+    ],
+    "case": "diagnostic",
+    "iteration": 2,
+    "start": {
+      "working_set": 72523776,
+      "peak": 230957056,
+      "available": 2602455040
+    },
+    "end": {
+      "working_set": 188264448,
+      "peak": 230989824,
+      "available": 2494001152
+    },
+    "release": {
+      "working_set": 72523776,
+      "peak": 230989824,
+      "available": 2606710784
+    },
+    "retained_bytes": 56967168,
+    "service_ms": 1031.5707,
+    "wall_s": 1.318361899931915,
+    "arrays_released": 7
+  },
+  {
+    "source": "dev_clean_008",
+    "shape": [
+      3150,
+      2400
+    ],
+    "case": "spatial",
+    "iteration": 1,
+    "start": {
+      "working_set": 77709312,
+      "peak": 108298240,
+      "available": 2546827264
+    },
+    "end": {
+      "working_set": 92995584,
+      "peak": 108298240,
+      "available": 2532671488
+    },
+    "release": {
+      "working_set": 77873152,
+      "peak": 108298240,
+      "available": 2546655232
+    },
+    "retained_bytes": 15120000,
+    "service_ms": 3.274,
+    "wall_s": 0.007432399899698794,
+    "arrays_released": 2
+  },
+  {
+    "source": "dev_clean_008",
+    "shape": [
+      3150,
+      2400
+    ],
+    "case": "spatial",
+    "iteration": 2,
+    "start": {
+      "working_set": 77873152,
+      "peak": 108298240,
+      "available": 2546655232
+    },
+    "end": {
+      "working_set": 92995584,
+      "peak": 108298240,
+      "available": 2532667392
+    },
+    "release": {
+      "working_set": 77873152,
+      "peak": 108298240,
+      "available": 2546655232
+    },
+    "retained_bytes": 15120000,
+    "service_ms": 4.6602,
+    "wall_s": 0.011563500040210783,
+    "arrays_released": 2
+  },
+  {
+    "source": "dev_clean_008",
+    "shape": [
+      3150,
+      2400
+    ],
+    "case": "mixed",
+    "iteration": 1,
+    "start": {
+      "working_set": 77660160,
+      "peak": 108232704,
+      "available": 2616922112
+    },
+    "end": {
+      "working_set": 100532224,
+      "peak": 342454272,
+      "available": 2618585088
+    },
+    "release": {
+      "working_set": 77848576,
+      "peak": 342454272,
+      "available": 2633031680
+    },
+    "retained_bytes": 22680000,
+    "service_ms": 202.6107,
+    "wall_s": 0.21452260005753487,
+    "arrays_released": 3
+  },
+  {
+    "source": "dev_clean_008",
+    "shape": [
+      3150,
+      2400
+    ],
+    "case": "mixed",
+    "iteration": 2,
+    "start": {
+      "working_set": 77848576,
+      "peak": 342454272,
+      "available": 2633031680
+    },
+    "end": {
+      "working_set": 100532224,
+      "peak": 342458368,
+      "available": 2620370944
+    },
+    "release": {
+      "working_set": 77848576,
+      "peak": 342458368,
+      "available": 2632863744
+    },
+    "retained_bytes": 22680000,
+    "service_ms": 276.74060000000003,
+    "wall_s": 0.28622510004788637,
+    "arrays_released": 3
+  },
+  {
+    "source": "dev_clean_008",
+    "shape": [
+      3150,
+      2400
+    ],
+    "case": "fft",
+    "iteration": 1,
+    "start": {
+      "working_set": 77688832,
+      "peak": 108249088,
+      "available": 2652463104
+    },
+    "end": {
+      "working_set": 108716032,
+      "peak": 766447616,
+      "available": 2651054080
+    },
+    "release": {
+      "working_set": 78471168,
+      "peak": 766447616,
+      "available": 2678628352
+    },
+    "retained_bytes": 30240000,
+    "service_ms": 3547.6295,
+    "wall_s": 3.567780299927108,
+    "arrays_released": 4
+  },
+  {
+    "source": "dev_clean_008",
+    "shape": [
+      3150,
+      2400
+    ],
+    "case": "fft",
+    "iteration": 2,
+    "start": {
+      "working_set": 78471168,
+      "peak": 766447616,
+      "available": 2678628352
+    },
+    "end": {
+      "working_set": 108720128,
+      "peak": 766455808,
+      "available": 2638184448
+    },
+    "release": {
+      "working_set": 78475264,
+      "peak": 766455808,
+      "available": 2667933696
+    },
+    "retained_bytes": 30240000,
+    "service_ms": 5157.4938,
+    "wall_s": 5.183663900010288,
+    "arrays_released": 4
+  },
+  {
+    "source": "dev_clean_008",
+    "shape": [
+      3150,
+      2400
+    ],
+    "case": "diagnostic",
+    "iteration": 1,
+    "start": {
+      "working_set": 78000128,
+      "peak": 108568576,
+      "available": 2720964608
+    },
+    "end": {
+      "working_set": 570105856,
+      "peak": 751521792,
+      "available": 2208583680
+    },
+    "release": {
+      "working_set": 78692352,
+      "peak": 751521792,
+      "available": 2701332480
+    },
+    "retained_bytes": 241920000,
+    "service_ms": 2983.3177,
+    "wall_s": 4.237686599954031,
+    "arrays_released": 7
+  },
+  {
+    "source": "dev_clean_008",
+    "shape": [
+      3150,
+      2400
+    ],
+    "case": "diagnostic",
+    "iteration": 2,
+    "start": {
+      "working_set": 78692352,
+      "peak": 751521792,
+      "available": 2703368192
+    },
+    "end": {
+      "working_set": 570105856,
+      "peak": 751550464,
+      "available": 2203443200
+    },
+    "release": {
+      "working_set": 78692352,
+      "peak": 751550464,
+      "available": 2692182016
+    },
+    "retained_bytes": 241920000,
+    "service_ms": 4141.5401,
+    "wall_s": 5.315864300006069,
+    "arrays_released": 7
+  }
+]
