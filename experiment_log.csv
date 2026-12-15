@@ -27,3 +27,4 @@ timestamp,task,activity,result
 2026-12-13T22:43:23.648644+02:00,Task 6,Application and regression verification,"Browser workflows A to F, 39 new tests and 96 existing tests passed. Verified 240 variants and historical CE2 in read-only mode."
 2026-12-13T23:07:32.661186+02:00,Task 6,Focused final QA,"Chrome state and reference transitions, PNG integrity, TIFF tags, demo hashes and infinite PSNR reviewed. Four-stage service memory peak 245.43 MiB over two cycles."
 2026-12-13T23:07:32.661186+02:00,Task 6,Regression verification,164 tests passed including 29 new regressions. Verified 240 variants with 15 replays and read-only CE2 checks including 26 tables.
+2026-12-15T09:19:09.747272+02:00,Integration Phase 3F,Balsam spatial consolidation via Codex,342 exact matches. Safe suite 869 to 877 passed with 2 deferred. See docs/spatial_filter_consolidation.md. Independent review pending.

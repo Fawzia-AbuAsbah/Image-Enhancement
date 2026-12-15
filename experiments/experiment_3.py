@@ -9,6 +9,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+import spatial_filters as spatial
+
 from experiments.experiment_1 import (
     load_image,
     evaluate_image,
@@ -61,10 +63,7 @@ def mean_filter(image, kernel_size=3):
     validate_image(image)
     validate_kernel_size(kernel_size)
 
-    return cv2.blur(
-        image,
-        (kernel_size, kernel_size)
-    )
+    return spatial.mean_filter(image, kernel_size)
 
 
 # 3. Median filter
@@ -73,10 +72,7 @@ def median_filter(image, kernel_size=3):
     validate_image(image)
     validate_kernel_size(kernel_size)
 
-    return cv2.medianBlur(
-        image,
-        kernel_size
-    )
+    return spatial.median_filter(image, kernel_size)
 
 
 # 4. Gaussian spatial filter
@@ -85,11 +81,7 @@ def gaussian_filter(image, kernel_size=3):
     validate_image(image)
     validate_kernel_size(kernel_size)
 
-    return cv2.GaussianBlur(
-        image,
-        (kernel_size, kernel_size),
-        sigmaX=0
-    )
+    return spatial.gaussian_filter(image, kernel_size, sigma=0.0)
 
 
 # 5. Calculate gradient magnitude
