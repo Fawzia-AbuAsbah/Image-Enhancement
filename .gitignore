@@ -23,4 +23,7 @@ Thumbs.db
 /outputs/degradations/development/
 
 # Reproducible full-resolution spatial filtering outputs
-/outputs/spatial_filter_review/full_resolution//outputs/formal_experiments/experiment_4/inputs/phase5f_inputs/*.png
+/outputs/spatial_filter_review/full_resolution/
+
+# Reproducible Experiment 4 mixed inputs
+/outputs/formal_experiments/experiment_4/inputs/phase5f_inputs/*.png
