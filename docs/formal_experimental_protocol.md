@@ -981,3 +981,21 @@ algorithm, dataset, historical result, requirement, UI or test was changed.
 No pilot/formal run, runner implementation, held-out content access, Git staging,
 commit, branch change or remote operation was performed. Final Git state remains
 the same branch/commit with only `?? docs/formal_experimental_protocol.md`.
+
+## Approved Phase 5B.1 implementation decisions
+
+The subsequent Phase 5B.1 request explicitly authorized separate formal
+infrastructure, historical CE2 verification and the isolated 144-record pilot.
+It prefers controlled single-thread numerical benchmarking. The new benchmark
+CLI therefore requests one numerical thread before imports and sets effective
+OpenCV threads to **1 in its own process**, superseding the illustrative
+12-thread proposal above. No production UI thread setting is changed. Native
+BLAS pool sizes are not independently queried when optional `threadpoolctl` is
+absent; this limitation is recorded, not hidden by installing dependencies.
+
+All approved scientific matrices, metric defaults, one warmup/five measured
+repetitions, cutoff policy, historical-quality preservation and representative
+retention policy remain unchanged. Earlier no-run/no-implementation statements
+describe Phase 5A preparation; implementation and actual pilot evidence belong
+to [the Phase 5B.1 record](formal_experiment_infrastructure.md). Full formal
+execution remains separately approval-gated.
