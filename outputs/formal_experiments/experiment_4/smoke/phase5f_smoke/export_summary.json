@@ -1,0 +1,1 @@
+{"benchmark_samples_added":0,"native_images":17,"pixel_reproduction":"passed","replay_primitive_invocations":19,"replay_sequence_calls":9,"scoring_calls":0,"triple_sequences":4,"unavailable_criteria":["anchor:dev_clean_008:salt_and_pepper:uneven_illumination:severe","anchor:dev_clean_012:salt_and_pepper:low_contrast:moderate"],"visual_review":"pending"}

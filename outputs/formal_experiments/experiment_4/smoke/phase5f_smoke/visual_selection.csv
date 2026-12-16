@@ -1,0 +1,10 @@
+case_id,reasons,detail_x,detail_y,crop_width,crop_height,boundary_x,boundary_y
+smoke__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__G,"[""anchor_single""]",850,1098,256,256,0,0
+smoke__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__M,"[""anchor_single""]",850,1098,256,256,0,0
+smoke__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__MG,"[""best_proper_ablation:smoke__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__MGS"",""best_proper_ablation:smoke__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__MSG"",""best_proper_ablation:smoke__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__SMG""]",850,1098,256,256,0,0
+smoke__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__MGS,"[""anchor"",""cell_failure:('gaussian_noise', 'low_contrast', 'moderate')"",""worst_exact:('gaussian_noise', 'low_contrast')""]",850,1098,256,256,0,0
+smoke__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__MSG,"[""anchor""]",850,1098,256,256,0,0
+smoke__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__S,"[""anchor_single""]",850,1098,256,256,0,0
+smoke__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__SMG,"[""anchor"",""cell_success:('gaussian_noise', 'low_contrast', 'moderate')"",""tolerance_warning:('gaussian_noise', 'low_contrast')"",""worst_psnr:('gaussian_noise', 'low_contrast')""]",850,1098,256,256,0,0
+smoke__exp4__dev_clean_014__salt_and_pepper__uneven_illumination__severe__MG,"[""best_proper_ablation:smoke__exp4__dev_clean_014__salt_and_pepper__uneven_illumination__severe__MGS""]",390,579,256,256,0,0
+smoke__exp4__dev_clean_014__salt_and_pepper__uneven_illumination__severe__MGS,"[""cell_failure:('salt_and_pepper', 'uneven_illumination', 'severe')"",""cell_success:('salt_and_pepper', 'uneven_illumination', 'severe')"",""tolerance_warning:('salt_and_pepper', 'uneven_illumination')"",""worst_exact:('salt_and_pepper', 'uneven_illumination')"",""worst_psnr:('salt_and_pepper', 'uneven_illumination')""]",390,579,256,256,0,0
