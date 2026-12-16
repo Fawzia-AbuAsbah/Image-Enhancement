@@ -1,0 +1,2 @@
+attempt_id,case_id,environment_id,measurement_origin,repetition_index,runtime_ms,case_median_ms,ratio_to_case_median,rule
+a6db0fed5dee49d08c0967a917765177,full__exp3__dev_clean_006__gaussian_noise__severe__median_3,b3c8eab4d27ecd680dbb3e4529c372809fc6739140bdd2766f8a285959bef1e1,new,5,66.679,4.6771,14.256483718543542,"sample >10x its own five-sample median; screening only, not exclusion"

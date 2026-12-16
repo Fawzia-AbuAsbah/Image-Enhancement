@@ -1,0 +1,58 @@
+figure,caption
+psnr_ssim_comparison,"Equal-document means, n=16 per severity/configuration. M=mean, Md=median, G=spatial Gaussian, IL=ideal low-pass, GL=Gaussian low-pass. LP labels show relative c, not absolute D0. All baselines retained; gains are processed minus paired baseline."
+edge_comparison,"Equal-document means, n=16 per severity/configuration. M=mean, Md=median, G=spatial Gaussian, IL=ideal low-pass, GL=Gaussian low-pass. LP labels show relative c, not absolute D0. All baselines retained; gains are processed minus paired baseline."
+paired_gains,"Equal-document means, n=16 per severity/configuration. M=mean, Md=median, G=spatial Gaussian, IL=ideal low-pass, GL=Gaussian low-pass. LP labels show relative c, not absolute D0. All baselines retained; gains are processed minus paired baseline."
+kernel_cutoff_effects,"Within-family parameter effects at fixed severity; n=16. D0=(c/700)*min(H,W) varies with native page shape. Equal c across LP types does not imply equal attenuation; kernels and FFT bins are different quantities."
+fresh_runtime_distributions,Only fresh matched Exp3 timing; each configuration has 96 cases and 480 measured samples. No CE2 historical latency is included. Fliers remain in all records and summaries.
+runtime_dimensions,"Each point is a case, not an independent source document. Runtime depends on shape, parameters and implementation; N alone does not determine FFT factorization or spatial dispatch."
+quality_runtime_tradeoffs,"Pooled equal-document quality means versus document-median fresh latency. Outlined points/dashed connections are descriptively nondominated on the plotted metric, not statistically proven optimal. Baselines are quality-only horizontal references, not zero-latency Pareto candidates."
+case_01_page,dev_clean_002 | gaussian_noise moderate | Gaussian k5. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_01_detail,"dev_clean_002 | gaussian_noise moderate | Gaussian k5. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_02_page,dev_clean_002 | gaussian_noise moderate | Gaussian LP c160. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_02_detail,"dev_clean_002 | gaussian_noise moderate | Gaussian LP c160. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_03_page,dev_clean_002 | gaussian_noise moderate | Gaussian LP c40. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_03_detail,"dev_clean_002 | gaussian_noise moderate | Gaussian LP c40. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_04_page,dev_clean_002 | gaussian_noise moderate | Ideal LP c160. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_04_detail,"dev_clean_002 | gaussian_noise moderate | Ideal LP c160. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_05_page,dev_clean_002 | gaussian_noise moderate | Ideal LP c40. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_05_detail,"dev_clean_002 | gaussian_noise moderate | Ideal LP c40. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_06_page,dev_clean_002 | gaussian_noise moderate | Median k3. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_06_detail,"dev_clean_002 | gaussian_noise moderate | Median k3. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_07_page,dev_clean_002 | gaussian_noise moderate | Median k7. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_07_detail,"dev_clean_002 | gaussian_noise moderate | Median k7. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_08_page,"dev_clean_002 | salt_and_pepper mild | Ideal LP c40. Reasons: failure_min_edge_f1_t0_gain, cutoff_extreme_ideal_lowpass_40. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution."
+case_08_detail,"dev_clean_002 | salt_and_pepper mild | Ideal LP c40. Reasons: failure_min_edge_f1_t0_gain, cutoff_extreme_ideal_lowpass_40. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_09_page,dev_clean_002 | salt_and_pepper moderate | Gaussian k5. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_09_detail,"dev_clean_002 | salt_and_pepper moderate | Gaussian k5. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_10_page,dev_clean_002 | salt_and_pepper moderate | Gaussian LP c160. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_10_detail,"dev_clean_002 | salt_and_pepper moderate | Gaussian LP c160. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_11_page,dev_clean_002 | salt_and_pepper moderate | Gaussian LP c40. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_11_detail,"dev_clean_002 | salt_and_pepper moderate | Gaussian LP c40. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_12_page,dev_clean_002 | salt_and_pepper moderate | Ideal LP c160. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_12_detail,"dev_clean_002 | salt_and_pepper moderate | Ideal LP c160. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_13_page,dev_clean_002 | salt_and_pepper moderate | Ideal LP c40. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_13_detail,"dev_clean_002 | salt_and_pepper moderate | Ideal LP c40. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_14_page,dev_clean_002 | salt_and_pepper moderate | Median k3. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_14_detail,"dev_clean_002 | salt_and_pepper moderate | Median k3. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_15_page,dev_clean_002 | salt_and_pepper moderate | Median k7. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_15_detail,"dev_clean_002 | salt_and_pepper moderate | Median k7. Reasons: fixed_002_moderate_method_parameter_comparison. Fixed 0–255 scale. Native crop x=850, y=1098, w=256, h=256."
+case_16_page,dev_clean_004 | gaussian_noise severe | Gaussian LP c40. Reasons: success_max_ssim_gain. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_16_detail,"dev_clean_004 | gaussian_noise severe | Gaussian LP c40. Reasons: success_max_ssim_gain. Fixed 0–255 scale. Native crop x=427, y=657, w=256, h=256."
+case_17_page,dev_clean_004 | salt_and_pepper severe | Median k3. Reasons: success_max_ssim_gain. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_17_detail,"dev_clean_004 | salt_and_pepper severe | Median k3. Reasons: success_max_ssim_gain. Fixed 0–255 scale. Native crop x=427, y=657, w=256, h=256."
+case_18_page,dev_clean_005 | salt_and_pepper mild | Median k7. Reasons: psnr_loss_despite_ssim_gain. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_18_detail,"dev_clean_005 | salt_and_pepper mild | Median k7. Reasons: psnr_loss_despite_ssim_gain. Fixed 0–255 scale. Native crop x=850, y=1100, w=256, h=256."
+case_19_page,"dev_clean_007 | gaussian_noise mild | Ideal LP c40. Reasons: failure_min_edge_f1_t0_gain, cutoff_extreme_ideal_lowpass_40. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution."
+case_19_detail,"dev_clean_007 | gaussian_noise mild | Ideal LP c40. Reasons: failure_min_edge_f1_t0_gain, cutoff_extreme_ideal_lowpass_40. Fixed 0–255 scale. Native crop x=850, y=1100, w=256, h=256."
+case_20_page,dev_clean_009 | gaussian_noise mild | Median k7. Reasons: psnr_loss_despite_ssim_gain. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_20_detail,"dev_clean_009 | gaussian_noise mild | Median k7. Reasons: psnr_loss_despite_ssim_gain. Fixed 0–255 scale. Native crop x=850, y=1100, w=256, h=256."
+case_21_page,dev_clean_009 | salt_and_pepper mild | Mean k5. Reasons: tolerance_warning. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_21_detail,"dev_clean_009 | salt_and_pepper mild | Mean k5. Reasons: tolerance_warning. Fixed 0–255 scale. Native crop x=850, y=1100, w=256, h=256."
+case_22_page,dev_clean_013 | gaussian_noise mild | Mean k5. Reasons: tolerance_warning. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution.
+case_22_detail,"dev_clean_013 | gaussian_noise mild | Mean k5. Reasons: tolerance_warning. Fixed 0–255 scale. Native crop x=630, y=1071, w=256, h=256."
+case_23_page,"dev_clean_014 | gaussian_noise mild | Ideal LP c40. Reasons: failure_min_ssim_gain, failure_min_psnr_db_gain. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution."
+case_23_detail,"dev_clean_014 | gaussian_noise mild | Ideal LP c40. Reasons: failure_min_ssim_gain, failure_min_psnr_db_gain. Fixed 0–255 scale. Native crop x=390, y=579, w=256, h=256."
+case_24_page,"dev_clean_014 | salt_and_pepper mild | Ideal LP c40. Reasons: failure_min_ssim_gain, failure_min_psnr_db_gain. Fixed 0–255 scale. Display downsampling only; scores remain native-resolution."
+case_24_detail,"dev_clean_014 | salt_and_pepper mild | Ideal LP c40. Reasons: failure_min_ssim_gain, failure_min_psnr_db_gain. Fixed 0–255 scale. Native crop x=390, y=579, w=256, h=256."
+spectra_masks_gaussian_noise,"Display-only centered FFTs. Input/output log1p magnitude share the input maximum; mask range 0–1. Output spectra are from saved uint8 results after clipping/rounding, not raw pre-quantization filtered spectra. No restored image or metric was recomputed."
+spectra_masks_salt_and_pepper,"Display-only centered FFTs. Input/output log1p magnitude share the input maximum; mask range 0–1. Output spectra are from saved uint8 results after clipping/rounding, not raw pre-quantization filtered spectra. No restored image or metric was recomputed."
