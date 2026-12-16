@@ -1,0 +1,2 @@
+attempt_id,case_id,environment_id,measurement_origin,repetition_index,runtime_ms,case_median_ms,ratio_to_case_median,rule
+e0e868dd8fb74140927eea2020d7a653,full__exp1__dev_clean_002__uneven_illumination__severe__gamma_2,b3c8eab4d27ecd680dbb3e4529c372809fc6739140bdd2766f8a285959bef1e1,new,2,556151.3217,283.8159,1959.5495590627586,"sample >10x its own five-sample median; screening only, not exclusion"
