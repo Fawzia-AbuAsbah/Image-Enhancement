@@ -1,4 +1,4 @@
-"""Public project overview, CE2 browser and teaching notes."""
+"""Public project overview, saved experiment dashboard and teaching notes."""
 from pathlib import Path
 import pandas as pd
 import streamlit as st
@@ -83,60 +83,8 @@ def figure(name):
 
 
 def dashboard():
-    heading("Historical data  /  Development only", "Experiment Dashboard",
-            "Controlled Experiment 2 · full-page measurements · descriptive comparisons")
-    try:
-        stats, cfg, ranks, changed, examples = data()
-    except Exception:
-        st.error("Missing or inconsistent Experiment 2 files. Restore the approved outputs to continue.")
-        return
-    st.badge("Balsam · Experiment 2 · shared development set", color="green")
-    st.caption("Fawzia’s preliminary Experiments 1 and 3 used synthetic data. Formal shared-corpus "
-               "Experiments 1 and 3 are pending. Edge correlation and Edge F1 are distinct measures.")
-    stats_row(stats)
-    with st.container(horizontal=True):
-        a, b, c, d = [st.container(width=w) for w in (205, 150, 150, 115)]
-    with a:
-        noise = choose("noise", "Noise", ["gaussian_noise", "salt_and_pepper"],
-                       format_func=lambda s: s.replace("_", " ").title())
-    with b:
-        level = choose("level", "Severity", ["mild", "moderate", "severe"], 1)
-    with c:
-        method = choose("filter", "Method", ["All", "mean", "median", "gaussian"])
-    with d:
-        size = choose("size", "Kernel", ["All", 3, 5, 7])
-    chosen = select(cfg, noise, level, method, size)
-    metric = choose("metric", "Measure", METRICS)
-    field = METRICS[metric]
-    plot = chosen.pivot(index=KEYS[3], columns=KEYS[2], values=field)
-    st.bar_chart(plot, x_label="Kernel side (px)", y_label=metric,
-                 color=[{"mean": "#155BA5", "median": "#007962", "gaussian": "#C34A1F"}[k]
-                        for k in plot.columns], stack=False, height=270)
-    st.caption("Mean per page · change = restored minus noisy · latency is the median of "
-               "five-call medians after one warmup. These observations apply to development pages only.")
-    st.dataframe(chosen[KEYS[2:]+list(METRICS.values())].rename(columns={v:k for k,v in METRICS.items()}),
-                 hide_index=True)
-    st.download_button("Download filtered table", chosen.to_csv(index=False).encode(), "selection.csv")
-    st.subheader("Development rankings")
-    st.caption("All nine configurations for the selected noise and severity. Rank 1 maximizes mean SSIM. "
-               "Check exact edges and latency before interpreting small differences.")
-    st.dataframe(select(ranks, noise, level).sort_values("rank_ssim"), hide_index=True)
-    with st.expander("Conditional reference sensitivity · 16 vs 15 pages"):
-        st.write("Excluding dev_clean_001 preserves all SSIM leaders. The moderate Gaussian "
-                 "tolerant F1 leader changes from Median 5 to Mean 3.")
-        st.dataframe(select(changed, noise, level), hide_index=True)
-    st.subheader("Study figures")
-    chart = choose("chart", "All conditions", ["tradeoff", "tolerance", "psnr", "ssim", "latency"])
-    figure(chart)
-    st.subheader("Success and failure examples")
-    example = choose("example", "Selection rule", examples.rule)
-    st.dataframe(examples.loc[examples.rule == example, ["case_id", "delta_psnr_db", "delta_ssim"]],
-                 hide_index=True)
-    if example in {"minimum_delta_ssim", "minimum_delta_psnr_db", "minimum_delta_edge_f1_t0",
-                   "tolerant_gap", "disagreement", "max_gain_salt_and_pepper", "max_gain_gaussian_noise"}:
-        figure(example)
-    for name in ("configuration_summary", "parameter_rankings", "raw_results", "runtime_samples"):
-        st.download_button("Download "+name+".csv", (ROOT/(name+".csv")).read_bytes(), name+".csv")
+    from .experiment_dashboard import dashboard as render_dashboard
+    render_dashboard()
 
 
 def methodology():
@@ -198,7 +146,7 @@ def methodology():
              "in FFT bins. Ideal truncation can cause ringing near text edges. Gaussian attenuation "
              "is smooth. Extreme cutoffs use representable limiting gains to avoid overflow and "
              "preserve DC. Low-pass reconstructs a document. High-pass displays signed detail only.")
-    st.caption("Without a reference inspect text and artifacts visually. Shared Experiments 1, 3, "
-               "4 and 5 remain pending.")
+    st.caption("Without a reference inspect text and artifacts visually. Formal Experiments 1–3 "
+               "are complete; see Experiment Dashboard for saved evidence. Experiments 4 and 5 remain pending.")
     st.caption("Codex assisted with implementation, explanatory text, tests and verification. "
                "Independent student review remains pending.")
