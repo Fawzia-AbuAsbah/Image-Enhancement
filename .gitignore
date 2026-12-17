@@ -27,3 +27,6 @@ Thumbs.db
 
 # Reproducible Experiment 4 mixed inputs
 /outputs/formal_experiments/experiment_4/inputs/phase5f_inputs/*.png
+
+# Reproducible Experiment 5 generated inputs
+/outputs/formal_experiments/experiment_5/inputs/phase8c_exp5/*.png
