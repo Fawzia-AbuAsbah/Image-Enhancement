@@ -1,0 +1,133 @@
+{
+  "adaptive": false,
+  "configuration_version": "1.0.0",
+  "environment": {
+    "enforced_packages": [
+      "numpy",
+      "opencv-python",
+      "pillow"
+    ],
+    "packages": {
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "opencv-python": "5.1.0.95",
+      "pillow": "13.0.0",
+      "pytest": "9.2.0",
+      "scikit-image": "0.26.0",
+      "scipy": "1.18.1"
+    },
+    "policy": "exact Python and enforced package versions; remaining versions recorded as provenance",
+    "python": "3.12.10"
+  },
+  "execution": {
+    "dispatcher": "app_services.pipeline.run",
+    "entrypoint": "app_services.frozen_pipeline.run_frozen",
+    "experiment_4_opencv_threads": 1,
+    "gamma_quantization": "float64 power law; np.rint; clip 0..255; uint8",
+    "order": "listed order; output of stage 1 is input of stage 2",
+    "parameter_overrides": false,
+    "preprocessing": "none; decoding/color conversion outside pipeline",
+    "registry": "app_services.pipeline.REGISTRY",
+    "timing_scope": "Experiment 4 algorithm-only timing excludes freeze validation, I/O and metrics"
+  },
+  "freeze_date": "2026-12-17",
+  "human_approval": {
+    "accepted": true,
+    "accepted_limitations": [
+      "text fading in severe Gaussian noise with low contrast",
+      "fine-stroke and illustration-detail loss after median filtering",
+      "residual uneven illumination",
+      "degradation-specific advantages of alternatives",
+      "no guarantee of universally improved readability"
+    ],
+    "experiment_5_authorized": false,
+    "interpretation": "Phase 6D visual trade-off explicitly accepted; not universal optimality or lossless restoration",
+    "scope": "best overall fixed pipeline among evaluated Experiment 4 configurations for academic evaluation",
+    "source": "Explicit user instruction: Phase 7 \u2014 Final Pipeline Approval and Freeze"
+  },
+  "image_contract": {
+    "accepts_noncontiguous": true,
+    "accepts_readonly": true,
+    "input": "nonempty 2D numpy.ndarray, dtype uint8, grayscale intensities 0..255",
+    "input_immutable": true,
+    "max_pixels": 10000000,
+    "max_side": 16384,
+    "output": "same shape, dtype uint8, grayscale; C-contiguous read-only independent array",
+    "size_policy": "existing production pipeline bounds; no resizing"
+  },
+  "implementation_sha256": {
+    "app_services/frequency.py": "cc929f6e84696b5703862c8f4b637dabcbee2b43465bb5d40fe4383a542bf54b",
+    "app_services/image_io.py": "8c8fdc965adc1de087f773b793aeab17e0a1fdf3d3ab39684403ce088d80b998",
+    "app_services/parameters.py": "1cf5e413fc1e297bfa508294fd4361e19f9f32bcb433c5ce89c74531be89491a",
+    "app_services/pipeline.py": "636edf0c6cd72024ce0ae8a4885fb74c8756a28acc9e1b8265fdb1f045830c69",
+    "spatial_filters.py": "e095834fca8080c137466bb61f4cf7ffde7f587a528a10960bafc9dffe226703",
+    "src/frequency_filters.py": "9e3191baf8202c63ef45083953981b064801dab4d13dff5cd10e2cd332e03dc9",
+    "src/histogram.py": "64c72ba1ed0c0eb53474ed023c43b3e53303e86aec7e9191d0e6583993ca0246",
+    "src/intensity.py": "6defae07e53033192fe34b27f284cba39d155ade498373dc1c18abeca0fd42e3",
+    "src/validation.py": "7b55dc060cbddbf7594cccfb7e320526e653616436f79be4ead01b1a55a10e33"
+  },
+  "pipeline_id": "docurestore.fixed.MG.v1",
+  "provenance": {
+    "baselines": 128,
+    "benchmark_calls": 8448,
+    "branch": "integration",
+    "configuration_sha256": "e5d1279fa77926c130bc95b743c6deacaecc88d9c9ec992d0e8febce59817e8c",
+    "development_documents": 16,
+    "evidence_sha256": {
+      "docs/experiment_4_protocol.md": "93bbb65aa4ecb61e723e39e067b695be55facc9a1ffe2f6cc34ed3bd320adbde",
+      "docs/experiment_4_results.md": "69d1eff867c5e29bfa5769d08afd358bc663b2740e5610137ac58fb052472c39",
+      "docs/experiment_4_visual_review.md": "06f382f957aa5248b2e303310b5b39fe2f93034ce3f8cba8b6631af0e3744395",
+      "docs/image_contract.md": "6794de2a42c3993de33fd022664894616a5ecac9445c574d2cbc713d8d2b2204",
+      "experiments/controlled4/analysis.py": "5429a712af0e344ecc465191ff08243e018957d0d9e535b906af52c488a8499e",
+      "experiments/controlled4/design.py": "2eeb04cff99369c6838830f3037f92040dfd73f018781b86c6bfda46b560c9f1",
+      "experiments/controlled4/runner.py": "88905d1c8bbf3a13cbbb43ef23cbc69c14899a302cb3d563c22a14ca505e3e53",
+      "outputs/formal_experiments/experiment_4/full/phase5f_exp4/artifact_manifest.csv": "2735a7b2bd5898d25f93c15f137f458e099020469ef59ef2704691a4f64271cb",
+      "outputs/formal_experiments/experiment_4/full/phase5f_exp4/configuration.json": "e5d1279fa77926c130bc95b743c6deacaecc88d9c9ec992d0e8febce59817e8c",
+      "outputs/formal_experiments/experiment_4/full/phase5f_exp4/environment.json": "31b6c99d09c7671f6c2aa80208ea6feb9959e161aeb408798509a49b53f367ad",
+      "outputs/formal_experiments/experiment_4/full/phase5f_exp4/input_manifest.json": "997456bda8fa4ca2b8bdbe828facfd6018b91aa5e58f81112b9b3df1286ce116",
+      "outputs/formal_experiments/experiment_4/full/phase5f_exp4/plan.json": "3005d70fe18a26bfd2fb43b38b35eb4c26295e78082e4ddda3aa9cd3b97999d7",
+      "outputs/formal_experiments/experiment_4/full/phase5f_exp4/raw_results.csv": "ebe3e02438bd771daef92cfafa78c696cb45927ce715ea27173e93b527bc9ceb",
+      "outputs/formal_experiments/experiment_4/full/phase5f_exp4/run_manifest.json": "fc023cf33cc3d7961a59d96d23315d5ad7bfe3b0570976d96b3a16ca81cb9b87",
+      "outputs/formal_experiments/experiment_4/full/phase5f_exp4/runtime_samples.csv": "8e9e50030773a0b47a2106bb9b5a64abd52c7ebd64f023ee3b7d9af812851713",
+      "outputs/formal_experiments/experiment_4/full/phase5f_exp4/stage_hash_inventory.csv": "3319286b8c84c6b18477fa189173d65a847207e7284b59e0be1ed390a9eac083",
+      "outputs/formal_experiments/experiment_4_analysis/phase6c_exp4/ablation_cells.csv": "0ceb601cf7dcc03e089611b86ccc2f73329697cfc7594c124c2bcea5c6f6c3d5",
+      "outputs/formal_experiments/experiment_4_analysis/phase6c_exp4/analysis_manifest.json": "a22657e786bf904da62ca4ff053c8e311a6aefce0bfd45552b1f3fababd002b7",
+      "outputs/formal_experiments/experiment_4_analysis/phase6c_exp4/development_review.json": "69fef22c1cacb19db6402ec6db683600f96ec3fb63b9a30f8b5b8365e017505c",
+      "outputs/formal_experiments/experiment_4_analysis/phase6c_exp4/eligibility_candidates.csv": "378a02d516c9fe2c37bedf949d2c7ac1e67ca9ddfe55416afc0d42178e618aa7",
+      "outputs/formal_experiments/experiment_4_analysis/phase6c_exp4/integrity_verification.json": "69ed139ead36a0656394309d2ea99536def36633c9707410436791fab60403ed",
+      "outputs/formal_experiments/experiment_4_analysis/phase6c_exp4/pooled_summary.csv": "883406daf3fb1a2ea34b716ca5a530bcda31c402d4bcf9fc64483c069bdaab5d",
+      "outputs/formal_experiments/experiment_4_analysis/phase6c_exp4/simplicity_audit.csv": "1b6ad959cee8665078792196db03940bf37920cd83c3707e4d42818eae5439ce",
+      "outputs/formal_experiments/experiment_4_analysis/phase6c_exp4/without_001_pooled_summary.csv": "7a9f006164ff0202883c6fecec65dbca0e2fdb2cefe2b2279bac0999f20fe6c7",
+      "requirements.txt": "297361202b83cfbe87c45d4eace215cf41baa1c80981b13242e69ffa2b6065b2"
+    },
+    "experiment": "Controlled Experiment 4",
+    "parent_head": "23c139c9ecc379786fea2ce40206925154c27e7e",
+    "processed": 1408,
+    "records": 1536,
+    "sensitivity": "n=15 excluding dev_clean_001: MG unchanged",
+    "timing_samples": 7040
+  },
+  "schema_version": 1,
+  "selection": "MG",
+  "stages": [
+    {
+      "boundary": "Replicate",
+      "implementation": "spatial_filters.median_filter",
+      "method": "median",
+      "parameters": {
+        "kernel_size": 3
+      },
+      "uid": "1"
+    },
+    {
+      "boundary": "Not applicable",
+      "implementation": "src.intensity.gamma_correction",
+      "method": "gamma",
+      "parameters": {
+        "gamma": 0.5
+      },
+      "uid": "2"
+    }
+  ],
+  "status": "frozen"
+}
