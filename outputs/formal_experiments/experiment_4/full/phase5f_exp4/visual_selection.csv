@@ -1,0 +1,67 @@
+case_id,reasons,detail_x,detail_y,crop_width,crop_height,boundary_x,boundary_y
+full__exp4__dev_clean_001__gaussian_noise__low_contrast__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_001__gaussian_noise__low_contrast__severe__MGS""]",677,1000,256,256,0,0
+full__exp4__dev_clean_001__gaussian_noise__low_contrast__severe__MGS,"[""worst_exact:('gaussian_noise', 'low_contrast')""]",677,1000,256,256,0,0
+full__exp4__dev_clean_001__gaussian_noise__uneven_illumination__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_001__gaussian_noise__uneven_illumination__severe__MGS""]",677,1000,256,256,0,0
+full__exp4__dev_clean_001__gaussian_noise__uneven_illumination__severe__MGS,"[""worst_exact:('gaussian_noise', 'uneven_illumination')""]",677,1000,256,256,0,0
+full__exp4__dev_clean_001__salt_and_pepper__low_contrast__moderate__MGS,"[""tolerance_warning:('salt_and_pepper', 'low_contrast')""]",677,1000,256,256,0,0
+full__exp4__dev_clean_001__salt_and_pepper__low_contrast__moderate__MS,"[""best_proper_ablation:full__exp4__dev_clean_001__salt_and_pepper__low_contrast__moderate__MGS""]",677,1000,256,256,0,0
+full__exp4__dev_clean_001__salt_and_pepper__low_contrast__severe__MGS,"[""worst_exact:('salt_and_pepper', 'low_contrast')""]",677,1000,256,256,0,0
+full__exp4__dev_clean_001__salt_and_pepper__low_contrast__severe__MS,"[""best_proper_ablation:full__exp4__dev_clean_001__salt_and_pepper__low_contrast__severe__MGS""]",677,1000,256,256,0,0
+full__exp4__dev_clean_001__salt_and_pepper__uneven_illumination__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_001__salt_and_pepper__uneven_illumination__severe__MGS""]",677,1000,256,256,0,0
+full__exp4__dev_clean_001__salt_and_pepper__uneven_illumination__severe__MGS,"[""tolerance_warning:('salt_and_pepper', 'uneven_illumination')""]",677,1000,256,256,0,0
+full__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__G,"[""anchor_single""]",850,1098,256,256,0,0
+full__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__M,"[""anchor_single""]",850,1098,256,256,0,0
+full__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__MG,"[""best_proper_ablation:full__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__MGS"",""best_proper_ablation:full__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__MSG"",""best_proper_ablation:full__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__SMG""]",850,1098,256,256,0,0
+full__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__MGS,"[""anchor""]",850,1098,256,256,0,0
+full__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__MSG,"[""anchor""]",850,1098,256,256,0,0
+full__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__S,"[""anchor_single""]",850,1098,256,256,0,0
+full__exp4__dev_clean_002__gaussian_noise__low_contrast__moderate__SMG,"[""anchor""]",850,1098,256,256,0,0
+full__exp4__dev_clean_004__gaussian_noise__low_contrast__moderate__MG,"[""best_proper_ablation:full__exp4__dev_clean_004__gaussian_noise__low_contrast__moderate__SMG""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__gaussian_noise__low_contrast__moderate__SMG,"[""cell_success:('gaussian_noise', 'low_contrast', 'moderate')""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__gaussian_noise__low_contrast__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_004__gaussian_noise__low_contrast__severe__SMG""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__gaussian_noise__low_contrast__severe__SMG,"[""cell_success:('gaussian_noise', 'low_contrast', 'severe')""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__gaussian_noise__uneven_illumination__moderate__MG,"[""best_proper_ablation:full__exp4__dev_clean_004__gaussian_noise__uneven_illumination__moderate__MGS""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__gaussian_noise__uneven_illumination__moderate__MGS,"[""cell_success:('gaussian_noise', 'uneven_illumination', 'moderate')"",""tolerance_warning:('gaussian_noise', 'uneven_illumination')""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__gaussian_noise__uneven_illumination__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_004__gaussian_noise__uneven_illumination__severe__MGS""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__gaussian_noise__uneven_illumination__severe__MGS,"[""cell_success:('gaussian_noise', 'uneven_illumination', 'severe')""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__salt_and_pepper__low_contrast__moderate__MG,"[""best_proper_ablation:full__exp4__dev_clean_004__salt_and_pepper__low_contrast__moderate__MGS""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__salt_and_pepper__low_contrast__moderate__MGS,"[""cell_success:('salt_and_pepper', 'low_contrast', 'moderate')""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__salt_and_pepper__low_contrast__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_004__salt_and_pepper__low_contrast__severe__MGS""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__salt_and_pepper__low_contrast__severe__MGS,"[""cell_success:('salt_and_pepper', 'low_contrast', 'severe')""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__salt_and_pepper__uneven_illumination__moderate__MG,"[""best_proper_ablation:full__exp4__dev_clean_004__salt_and_pepper__uneven_illumination__moderate__MGS""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__salt_and_pepper__uneven_illumination__moderate__MGS,"[""cell_success:('salt_and_pepper', 'uneven_illumination', 'moderate')""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__salt_and_pepper__uneven_illumination__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_004__salt_and_pepper__uneven_illumination__severe__MGS""]",427,657,256,256,0,0
+full__exp4__dev_clean_004__salt_and_pepper__uneven_illumination__severe__MGS,"[""cell_success:('salt_and_pepper', 'uneven_illumination', 'severe')""]",427,657,256,256,0,0
+full__exp4__dev_clean_008__salt_and_pepper__uneven_illumination__severe__G,"[""anchor_single""]",800,1050,256,256,0,0
+full__exp4__dev_clean_008__salt_and_pepper__uneven_illumination__severe__M,"[""anchor_single""]",800,1050,256,256,0,0
+full__exp4__dev_clean_008__salt_and_pepper__uneven_illumination__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_008__salt_and_pepper__uneven_illumination__severe__MGS"",""best_proper_ablation:full__exp4__dev_clean_008__salt_and_pepper__uneven_illumination__severe__MSG"",""best_proper_ablation:full__exp4__dev_clean_008__salt_and_pepper__uneven_illumination__severe__SMG""]",800,1050,256,256,0,0
+full__exp4__dev_clean_008__salt_and_pepper__uneven_illumination__severe__MGS,"[""anchor""]",800,1050,256,256,0,0
+full__exp4__dev_clean_008__salt_and_pepper__uneven_illumination__severe__MSG,"[""anchor""]",800,1050,256,256,0,0
+full__exp4__dev_clean_008__salt_and_pepper__uneven_illumination__severe__S,"[""anchor_single""]",800,1050,256,256,0,0
+full__exp4__dev_clean_008__salt_and_pepper__uneven_illumination__severe__SMG,"[""anchor""]",800,1050,256,256,0,0
+full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__G,"[""anchor_single""]",850,1100,256,256,0,0
+full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__M,"[""anchor_single""]",850,1100,256,256,0,0
+full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__MGS,"[""anchor""]",850,1100,256,256,0,0
+full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__MS,"[""best_proper_ablation:full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__MGS"",""best_proper_ablation:full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__MSG""]",850,1100,256,256,0,0
+full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__MSG,"[""anchor""]",850,1100,256,256,0,0
+full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__S,"[""anchor_single""]",850,1100,256,256,0,0
+full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__SM,"[""best_proper_ablation:full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__SMG""]",850,1100,256,256,0,0
+full__exp4__dev_clean_012__salt_and_pepper__low_contrast__moderate__SMG,"[""anchor""]",850,1100,256,256,0,0
+full__exp4__dev_clean_014__gaussian_noise__low_contrast__moderate__MG,"[""best_proper_ablation:full__exp4__dev_clean_014__gaussian_noise__low_contrast__moderate__SMG""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__gaussian_noise__low_contrast__moderate__SMG,"[""cell_failure:('gaussian_noise', 'low_contrast', 'moderate')"",""worst_psnr:('gaussian_noise', 'low_contrast')""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__gaussian_noise__low_contrast__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_014__gaussian_noise__low_contrast__severe__MGS""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__gaussian_noise__low_contrast__severe__MGS,"[""cell_failure:('gaussian_noise', 'low_contrast', 'severe')""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__gaussian_noise__uneven_illumination__moderate__MG,"[""best_proper_ablation:full__exp4__dev_clean_014__gaussian_noise__uneven_illumination__moderate__MGS""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__gaussian_noise__uneven_illumination__moderate__MGS,"[""cell_failure:('gaussian_noise', 'uneven_illumination', 'moderate')"",""worst_psnr:('gaussian_noise', 'uneven_illumination')""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__gaussian_noise__uneven_illumination__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_014__gaussian_noise__uneven_illumination__severe__MGS""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__gaussian_noise__uneven_illumination__severe__MGS,"[""cell_failure:('gaussian_noise', 'uneven_illumination', 'severe')""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__salt_and_pepper__low_contrast__moderate__MGS,"[""cell_failure:('salt_and_pepper', 'low_contrast', 'moderate')"",""worst_psnr:('salt_and_pepper', 'low_contrast')""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__salt_and_pepper__low_contrast__moderate__MS,"[""best_proper_ablation:full__exp4__dev_clean_014__salt_and_pepper__low_contrast__moderate__MGS""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__salt_and_pepper__low_contrast__severe__MGS,"[""cell_failure:('salt_and_pepper', 'low_contrast', 'severe')""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__salt_and_pepper__low_contrast__severe__MS,"[""best_proper_ablation:full__exp4__dev_clean_014__salt_and_pepper__low_contrast__severe__MGS""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__salt_and_pepper__uneven_illumination__moderate__MGS,"[""cell_failure:('salt_and_pepper', 'uneven_illumination', 'moderate')"",""worst_exact:('salt_and_pepper', 'uneven_illumination')"",""worst_psnr:('salt_and_pepper', 'uneven_illumination')""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__salt_and_pepper__uneven_illumination__moderate__MS,"[""best_proper_ablation:full__exp4__dev_clean_014__salt_and_pepper__uneven_illumination__moderate__MGS""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__salt_and_pepper__uneven_illumination__severe__MG,"[""best_proper_ablation:full__exp4__dev_clean_014__salt_and_pepper__uneven_illumination__severe__MGS""]",390,579,256,256,0,0
+full__exp4__dev_clean_014__salt_and_pepper__uneven_illumination__severe__MGS,"[""cell_failure:('salt_and_pepper', 'uneven_illumination', 'severe')""]",390,579,256,256,0,0
+full__exp4__dev_clean_016__gaussian_noise__low_contrast__moderate__MG,"[""best_proper_ablation:full__exp4__dev_clean_016__gaussian_noise__low_contrast__moderate__SMG""]",569,998,256,256,0,0
+full__exp4__dev_clean_016__gaussian_noise__low_contrast__moderate__SMG,"[""tolerance_warning:('gaussian_noise', 'low_contrast')""]",569,998,256,256,0,0
