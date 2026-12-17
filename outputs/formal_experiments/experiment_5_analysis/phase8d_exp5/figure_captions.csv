@@ -1,0 +1,20 @@
+figure,caption
+single_before_after,"Equal-document means, n=8; error bars are population SD of document means, not confidence intervals. Severity cells averaged within document. No stratum pooling."
+single_severity_changes,"Signed changes at exact method/severity cells, equally weighted across eight documents; positive helps these three metrics. Mixed levels are joint profiles."
+mixed_before_after,"Equal-document means, n=8; error bars are population SD of document means, not confidence intervals. Severity cells averaged within document. No stratum pooling."
+mixed_severity_changes,"Signed changes at exact method/severity cells, equally weighted across eight documents; positive helps these three metrics. Mixed levels are joint profiles."
+paired_change_distributions,Boxes show correlated input-case distributions; diamonds show eight source-document mean changes. Cases are not independent documents. Negative MSE change helps.
+development_heldout_mixed,"Frozen MG on the same eight mixed profiles; equal document weights within distinct cohorts. No paired-document test, significance claim or reselection."
+development_heldout_cells,"Cell-specific descriptive cohort comparison; acquisition order and presets match, source content and source-derived noise fields differ."
+clean_control_damage,"Eight originally clean controls; baseline PSNR infinity is stated explicitly, never replaced with a finite height. Native numerical records only."
+runtime_analysis,Every original sample retained; one warmup and five measured complete sequences. Case/document summaries are descriptive; image-size and scheduling effects are not isolated causes.
+visual_V06,"Existing verified export sheet; existing_severe_blur_text_example. Input/reference/Median/Gamma panels originate in the original run, not new processing."
+visual_V09,"Existing verified export sheet; clean_exact_edge_failure. Input/reference/Median/Gamma panels originate in the original run, not new processing."
+visual_V17,"Existing verified export sheet; mixed_impulse_success. Input/reference/Median/Gamma panels originate in the original run, not new processing."
+visual_V23,"Existing verified export sheet; single_impulse_success. Input/reference/Median/Gamma panels originate in the original run, not new processing."
+visual_V26,"Existing verified export sheet; severe_gaussian_contrast. Input/reference/Median/Gamma panels originate in the original run, not new processing."
+visual_V33,"Existing verified export sheet; single_gaussian_tradeoff. Input/reference/Median/Gamma panels originate in the original run, not new processing."
+visual_V46,"Existing verified export sheet; clean_control_damage. Input/reference/Median/Gamma panels originate in the original run, not new processing."
+visual_V49,"Existing verified export sheet; blur_limitation. Input/reference/Median/Gamma panels originate in the original run, not new processing."
+visual_V60,"Existing verified export sheet; unpaired_real_document. Input/reference/Median/Gamma panels originate in the original run, not new processing."
+visual_V61,"Existing verified export sheet; unpaired_real_document. Input/reference/Median/Gamma panels originate in the original run, not new processing."

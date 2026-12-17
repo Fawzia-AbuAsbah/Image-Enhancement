@@ -1,0 +1,2 @@
+attempt_id,case_id,environment_id,measurement_origin,repetition_index,runtime_ms,ratio_to_case_median,rule
+3341c1910d084418b68823843352d143,full__exp5__test_real_001__real__unpaired__none__MG,b3c8eab4d27ecd680dbb3e4529c372809fc6739140bdd2766f8a285959bef1e1,new,3,103.936,12.485854666458444,descriptive >10x own case median; retained
