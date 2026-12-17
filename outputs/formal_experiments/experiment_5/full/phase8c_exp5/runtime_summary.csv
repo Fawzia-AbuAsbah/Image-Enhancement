@@ -1,0 +1,5 @@
+stratum,inputs,measured_samples,protocol_latency_ms,mean_case_latency_ms,minimum_call_ms,maximum_call_ms,documents
+single,120,600,122.6602,118.05049066666668,26.0585,412.31,8
+mixed,64,320,121.96897499999999,113.178959375,25.5461,316.2369,8
+clean,8,40,118.47455,108.388305,25.7497,193.0679,8
+real,2,10,34.2783,45.91964,7.95,103.936,2
