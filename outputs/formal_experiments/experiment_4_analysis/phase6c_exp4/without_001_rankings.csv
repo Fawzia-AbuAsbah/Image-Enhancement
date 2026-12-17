@@ -1,0 +1,793 @@
+degradation_type,severity,objective,config_id,rank,documents,excluded_documents,objective_value,psnr_tiebreak_documents,note
+gaussian_noise+low_contrast,moderate,ssim,MG,1,15,[],0.7575412348079195,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,ssim,SMG,2,15,[],0.7553606711620944,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,ssim,MSG,3,15,[],0.724371656447642,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,ssim,MGS,4,15,[],0.6345864455705121,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,ssim,M,5,15,[],0.6260253538210689,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,ssim,SM,6,15,[],0.6219624004353891,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,ssim,MS,7,15,[],0.5451033014922985,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,ssim,G,8,15,[],0.466821227210028,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,ssim,SG,9,15,[],0.4642392475394457,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,ssim,GS,10,15,[],0.4519758654680088,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,ssim,S,11,15,[],0.31196878483730983,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,MSG,1,15,[],17.389149753443192,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,MGS,2,15,[],16.780878199276554,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,G,3,15,[],15.21186278685157,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,SG,4,15,[],15.195887205804523,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,MG,5,15,[],15.050195333192061,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,GS,6,15,[],15.035070654129013,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,SMG,7,15,[],15.034377696909397,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,MS,8,15,[],14.906746850449379,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,M,9,15,[],12.125487191376747,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,SM,10,15,[],12.06394633781581,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,psnr_db,S,11,15,[],12.032446588146373,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,MG,1,15,[],0.8958715429651034,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,SMG,2,15,[],0.8940010677303054,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,MSG,3,15,[],0.7714700528933363,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,M,4,15,[],0.5953940348688632,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,SM,5,15,[],0.586923806893522,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,MGS,6,15,[],0.5420363496238981,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,G,7,15,[],0.45237369348176143,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,SG,8,15,[],0.447348802028085,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,GS,9,15,[],0.43062922014145855,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,MS,10,15,[],0.4152644190526105,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t0,S,11,15,[],0.28267537248843855,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,MG,1,15,[],0.9670654408691105,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,SMG,2,15,[],0.9646897184155814,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,MSG,3,15,[],0.8428386873745904,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,M,4,15,[],0.6603289591020051,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,SM,5,15,[],0.6520526625272919,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,MGS,6,15,[],0.6151670200169792,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,G,7,15,[],0.512171979541882,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,SG,8,15,[],0.5073750482672307,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,GS,9,15,[],0.4912370894290304,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,MS,10,15,[],0.48664322452943637,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,edge_f1_t1,S,11,15,[],0.3481030811047756,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,M,1,15,[],4.0031,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,S,2,15,[],131.2286,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,G,3,15,[],131.3614,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,SM,4,15,[],131.4905,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,MG,5,15,[],134.0481,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,MS,6,15,[],136.0971,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,GS,7,15,[],265.1056,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,SMG,8,15,[],270.6113,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,SG,9,15,[],273.5847,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,MGS,10,15,[],275.8596,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,runtime_median_ms,MSG,11,15,[],278.7743,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,MG,1,15,[],0.4639747050175776,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,SMG,2,15,[],0.4639747050175776,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,MSG,3,15,[],0.3578040155713128,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,M,4,15,[],0.29831533423972956,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,SM,5,15,[],0.29831533423972956,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,MGS,6,15,[],0.2703204689754305,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,MS,7,15,[],0.22775810080330677,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,G,8,15,[],0.17139369396104945,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,GS,9,15,[],0.17139369396104945,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,SG,10,15,[],0.17139369396104945,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,ssim,S,11,15,[],0.12323239484884535,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,MSG,1,15,[],12.525064522793265,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,MG,2,15,[],12.121830557992183,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,SMG,3,15,[],12.121830557992183,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,G,4,15,[],11.871947504922002,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,GS,5,15,[],11.871947504922002,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,SG,6,15,[],11.871947504922002,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,MGS,7,15,[],10.60845798095338,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,MS,8,15,[],8.90284233902518,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,M,9,15,[],8.613489934030595,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,SM,10,15,[],8.613489934030595,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,psnr_db,S,11,15,[],8.350444093926287,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,MG,1,15,[],0.3909596335279821,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,SMG,2,15,[],0.3909596335279821,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,MSG,3,15,[],0.3105189337833674,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,M,4,15,[],0.28551310577991473,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,SM,5,15,[],0.28551310577991473,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,MGS,6,15,[],0.2668143358159099,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,MS,7,15,[],0.2511467902192934,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,G,8,15,[],0.23900310719576037,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,GS,9,15,[],0.23900310719576037,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,SG,10,15,[],0.23900310719576037,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t0,S,11,15,[],0.22221148635888005,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,MG,1,15,[],0.47925654871535334,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,SMG,2,15,[],0.47925654871535334,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,MSG,3,15,[],0.38848741138194604,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,M,4,15,[],0.3612002923200871,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,SM,5,15,[],0.3612002923200871,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,MGS,6,15,[],0.342118796975362,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,MS,7,15,[],0.3255089837154034,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,G,8,15,[],0.31368108712581605,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,GS,9,15,[],0.31368108712581605,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,SG,10,15,[],0.31368108712581605,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,edge_f1_t1,S,11,15,[],0.29628962883250637,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,M,1,15,[],3.3219,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,S,2,15,[],127.9304,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,SM,3,15,[],132.0694,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,G,4,15,[],132.4389,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,MS,5,15,[],135.0046,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,MG,6,15,[],139.3084,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,GS,7,15,[],257.5405,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,SMG,8,15,[],265.7345,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,MSG,9,15,[],268.2936,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,MGS,10,15,[],269.9114,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,severe,runtime_median_ms,SG,11,15,[],270.3288,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,MG,1,15,[],0.8273261981558921,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,MGS,2,15,[],0.8273261981558921,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,MSG,3,15,[],0.8273261981558921,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,SMG,4,15,[],0.8273261981558921,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,M,5,15,[],0.6753757165860588,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,MS,6,15,[],0.6753757165860588,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,SM,7,15,[],0.6753757165860588,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,G,8,15,[],0.560765896110236,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,SG,9,15,[],0.560765896110236,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,GS,10,15,[],0.560765896110236,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,ssim,S,11,15,[],0.3667049321824766,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,G,1,15,[],17.516441649090787,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,SG,2,15,[],17.516441649090787,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,GS,3,15,[],17.516441649090787,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,MG,4,15,[],17.197546422333595,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,MGS,5,15,[],17.197546422333595,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,MSG,6,15,[],17.197546422333595,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,SMG,7,15,[],17.197546422333595,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,M,8,15,[],12.873278578333304,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,MS,9,15,[],12.873278578333304,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,SM,10,15,[],12.873278578333304,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,psnr_db,S,11,15,[],12.81947213760369,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,MG,1,15,[],0.8952806267364739,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,MGS,2,15,[],0.8952806267364739,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,MSG,3,15,[],0.8952806267364739,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,SMG,4,15,[],0.8952806267364739,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,M,5,15,[],0.618095209098319,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,MS,6,15,[],0.618095209098319,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,SM,7,15,[],0.618095209098319,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,G,8,15,[],0.50039452560596,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,SG,9,15,[],0.50039452560596,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,GS,10,15,[],0.50039452560596,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t0,S,11,15,[],0.30126906643424217,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,MG,1,15,[],0.9608785303444211,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,MGS,2,15,[],0.9608785303444211,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,MSG,3,15,[],0.9608785303444211,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,SMG,4,15,[],0.9608785303444211,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,M,5,15,[],0.6787833528170548,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,MS,6,15,[],0.6787833528170548,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,SM,7,15,[],0.6787833528170548,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,G,8,15,[],0.5597615207872556,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,SG,9,15,[],0.5597615207872556,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,GS,10,15,[],0.5597615207872556,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,edge_f1_t1,S,11,15,[],0.36097660201513354,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,M,1,15,[],3.6957,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,S,2,15,[],128.8116,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,MS,3,15,[],132.5061,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,SM,4,15,[],132.5617,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,G,5,15,[],134.9495,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,MG,6,15,[],138.3513,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,SG,7,15,[],262.458,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,MGS,8,15,[],269.9885,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,GS,9,15,[],272.0113,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,MSG,10,15,[],273.4803,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,moderate,runtime_median_ms,SMG,11,15,[],277.262,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,MG,1,15,[],0.583403109475197,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,MSG,2,15,[],0.583403109475197,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,MGS,3,15,[],0.583403109475197,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,SMG,4,15,[],0.583403109475197,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,M,5,15,[],0.3936202000745009,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,MS,6,15,[],0.3936202000745009,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,SM,7,15,[],0.3936202000745009,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,G,8,15,[],0.30180413068652734,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,SG,9,15,[],0.30180413068652734,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,GS,10,15,[],0.30180413068652734,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,ssim,S,11,15,[],0.20856793088960454,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,MG,1,15,[],13.678247157939376,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,MSG,2,15,[],13.678247157939376,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,MGS,3,15,[],13.678247157939376,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,SMG,4,15,[],13.678247157939376,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,G,5,15,[],13.369538130286834,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,SG,6,15,[],13.369538130286834,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,GS,7,15,[],13.369538130286834,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,M,8,15,[],9.375342754025889,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,MS,9,15,[],9.375342754025889,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,SM,10,15,[],9.375342754025889,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,psnr_db,S,11,15,[],9.100963430604422,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,MG,1,15,[],0.4746473466580421,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,MSG,2,15,[],0.4746473466580421,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,MGS,3,15,[],0.4746473466580421,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,SMG,4,15,[],0.4746473466580421,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,M,5,15,[],0.3167571331031638,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,MS,6,15,[],0.3167571331031638,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,SM,7,15,[],0.3167571331031638,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,G,8,15,[],0.26942869324943725,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,SG,9,15,[],0.26942869324943725,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,GS,10,15,[],0.26942869324943725,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t0,S,11,15,[],0.23231074362229723,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,MG,1,15,[],0.5528841248681478,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,MSG,2,15,[],0.5528841248681478,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,MGS,3,15,[],0.5528841248681478,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,SMG,4,15,[],0.5528841248681478,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,M,5,15,[],0.38863854211002685,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,MS,6,15,[],0.38863854211002685,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,SM,7,15,[],0.38863854211002685,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,G,8,15,[],0.34085530606906644,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,SG,9,15,[],0.34085530606906644,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,GS,10,15,[],0.34085530606906644,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,edge_f1_t1,S,11,15,[],0.3027048189200892,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,M,1,15,[],3.7082,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,MS,2,15,[],129.9907,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,SM,3,15,[],130.679,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,S,4,15,[],130.7515,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,G,5,15,[],131.5018,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,MG,6,15,[],135.4304,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,SG,7,15,[],248.6566,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,MSG,8,15,[],252.9993,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,GS,9,15,[],255.358,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,MGS,10,15,[],256.3646,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,severe,runtime_median_ms,SMG,11,15,[],260.0592,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,M,1,15,[],0.9004190882880893,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,MS,2,15,[],0.9004190882880893,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,SM,3,15,[],0.9004190882880893,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,MG,4,15,[],0.8875517165383981,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,MSG,5,15,[],0.8875517165383981,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,MGS,6,15,[],0.8875517165383981,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,SMG,7,15,[],0.8875517165383981,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,G,8,15,[],0.28615436017144,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,SG,9,15,[],0.28615436017144,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,GS,10,15,[],0.28615436017144,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,ssim,S,11,15,[],0.27374402566011374,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,MG,1,15,[],15.169824322460927,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,MSG,2,15,[],15.169824322460927,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,MGS,3,15,[],15.169824322460927,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,SMG,4,15,[],15.169824322460927,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,G,5,15,[],12.801151437861012,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,SG,6,15,[],12.801151437861012,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,GS,7,15,[],12.801151437861012,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,M,8,15,[],12.239464123793637,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,MS,9,15,[],12.239464123793637,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,SM,10,15,[],12.239464123793637,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,psnr_db,S,11,15,[],10.982121712908448,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,M,1,15,[],0.9477600936542294,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,MS,2,15,[],0.9477600936542294,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,SM,3,15,[],0.9477600936542294,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,MG,4,15,[],0.9203153503834706,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,MSG,5,15,[],0.9203153503834706,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,MGS,6,15,[],0.9203153503834706,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,SMG,7,15,[],0.9203153503834706,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,G,8,15,[],0.4495221358396278,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,SG,9,15,[],0.4495221358396278,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,GS,10,15,[],0.4495221358396278,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t0,S,11,15,[],0.4117531989017128,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,M,1,15,[],0.9961360519184922,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,MS,2,15,[],0.9961360519184922,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,SM,3,15,[],0.9961360519184922,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,MG,4,15,[],0.9939952614334238,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,MSG,5,15,[],0.9939952614334238,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,MGS,6,15,[],0.9939952614334238,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,SMG,7,15,[],0.9939952614334238,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,G,8,15,[],0.5025991244521173,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,SG,9,15,[],0.5025991244521173,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,GS,10,15,[],0.5025991244521173,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,edge_f1_t1,S,11,15,[],0.46199013720750753,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,M,1,15,[],3.6407,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,MS,2,15,[],133.1503,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,SM,3,15,[],134.0582,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,S,4,15,[],134.5845,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,G,5,15,[],134.7657,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,MG,6,15,[],136.0436,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,SG,7,15,[],263.5227,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,MSG,8,15,[],267.7479,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,MGS,9,15,[],269.3178,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,SMG,10,15,[],272.8055,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,moderate,runtime_median_ms,GS,11,15,[],273.217,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,MG,1,15,[],0.8243242685849758,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,MSG,2,15,[],0.8243242685849758,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,MGS,3,15,[],0.8243242685849758,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,SMG,4,15,[],0.8243242685849758,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,M,5,15,[],0.7887212213750937,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,MS,6,15,[],0.7887212213750937,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,SM,7,15,[],0.7887212213750937,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,S,8,15,[],0.10031650892606628,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,G,9,15,[],0.0911012108445559,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,SG,10,15,[],0.0911012108445559,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,ssim,GS,11,15,[],0.0911012108445559,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,MG,1,15,[],12.304544270939937,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,MSG,2,15,[],12.304544270939937,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,MGS,3,15,[],12.304544270939937,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,SMG,4,15,[],12.304544270939937,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,G,5,15,[],9.938001140295802,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,SG,6,15,[],9.938001140295802,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,GS,7,15,[],9.938001140295802,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,M,8,15,[],8.750008769455917,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,MS,9,15,[],8.750008769455917,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,SM,10,15,[],8.750008769455917,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,psnr_db,S,11,15,[],7.748444291136819,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,M,1,15,[],0.8837485898293319,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,MS,2,15,[],0.8837485898293319,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,SM,3,15,[],0.8837485898293319,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,MG,4,15,[],0.8290330430085185,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,MSG,5,15,[],0.8290330430085185,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,MGS,6,15,[],0.8290330430085185,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,SMG,7,15,[],0.8290330430085185,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,S,8,15,[],0.29764428662834913,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,G,9,15,[],0.2860169882516956,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,SG,10,15,[],0.2860169882516956,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t0,GS,11,15,[],0.2860169882516956,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,M,1,15,[],0.987504393410861,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,MS,2,15,[],0.987504393410861,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,SM,3,15,[],0.987504393410861,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,MG,4,15,[],0.9798984484023098,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,MSG,5,15,[],0.9798984484023098,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,MGS,6,15,[],0.9798984484023098,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,SMG,7,15,[],0.9798984484023098,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,S,8,15,[],0.362803955545684,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,G,9,15,[],0.35488862060825804,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,SG,10,15,[],0.35488862060825804,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,edge_f1_t1,GS,11,15,[],0.35488862060825804,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,M,1,15,[],3.8655,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,G,2,15,[],123.941,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,S,3,15,[],127.377,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,MS,4,15,[],132.4066,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,SM,5,15,[],134.0414,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,MG,6,15,[],134.4311,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,MSG,7,15,[],260.0077,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,MGS,8,15,[],260.2385,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,SG,9,15,[],264.2513,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,GS,10,15,[],265.8431,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,severe,runtime_median_ms,SMG,11,15,[],272.0132,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,MG,1,15,[],0.9523394168971093,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,MSG,2,15,[],0.9523394168971093,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,MGS,3,15,[],0.9523394168971093,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,SMG,4,15,[],0.9523394168971093,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,M,5,15,[],0.9380810583218011,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,SM,6,15,[],0.9380810583218011,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,MS,7,15,[],0.9380810583218011,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,G,8,15,[],0.3637323242518561,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,SG,9,15,[],0.3637323242518561,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,GS,10,15,[],0.3637323242518561,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,ssim,S,11,15,[],0.3333305442519679,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,MG,1,15,[],17.44128694132371,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,MSG,2,15,[],17.44128694132371,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,MGS,3,15,[],17.44128694132371,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,SMG,4,15,[],17.44128694132371,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,G,5,15,[],14.067351397356425,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,SG,6,15,[],14.067351397356425,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,GS,7,15,[],14.067351397356425,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,M,8,15,[],12.943597442339573,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,SM,9,15,[],12.943597442339573,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,MS,10,15,[],12.943597442339573,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,psnr_db,S,11,15,[],11.489518163793438,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,M,1,15,[],0.9672835989671064,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,SM,2,15,[],0.9672835989671064,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,MS,3,15,[],0.9672835989671064,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,MG,4,15,[],0.9507624040665968,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,MSG,5,15,[],0.9507624040665968,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,MGS,6,15,[],0.9507624040665968,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,SMG,7,15,[],0.9507624040665968,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,G,8,15,[],0.4744171819439844,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,SG,9,15,[],0.4744171819439844,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,GS,10,15,[],0.4744171819439844,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t0,S,11,15,[],0.4526449007890924,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,M,1,15,[],0.9986841002685597,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,SM,2,15,[],0.9986841002685597,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,MS,3,15,[],0.9986841002685597,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,MG,4,15,[],0.9968436715744381,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,MSG,5,15,[],0.9968436715744381,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,MGS,6,15,[],0.9968436715744381,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,SMG,7,15,[],0.9968436715744381,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,G,8,15,[],0.5197469951486681,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,SG,9,15,[],0.5197469951486681,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,GS,10,15,[],0.5197469951486681,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,edge_f1_t1,S,11,15,[],0.49451044535730887,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,M,1,15,[],3.87,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,G,2,15,[],128.4579,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,S,3,15,[],129.8259,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,SM,4,15,[],132.9462,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,MG,5,15,[],133.6876,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,MS,6,15,[],135.4061,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,SG,7,15,[],260.1963,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,MSG,8,15,[],269.6201,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,MGS,9,15,[],269.7624,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,GS,10,15,[],271.3814,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,moderate,runtime_median_ms,SMG,11,15,[],275.2825,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,MG,1,15,[],0.9284779698347889,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,MGS,2,15,[],0.9284779698347889,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,MSG,3,15,[],0.9284779698347889,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,SMG,4,15,[],0.9284779698347889,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,M,5,15,[],0.8696163895579041,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,MS,6,15,[],0.8696163895579041,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,SM,7,15,[],0.8696163895579041,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,G,8,15,[],0.1928725328247808,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,GS,9,15,[],0.1928725328247808,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,SG,10,15,[],0.1928725328247808,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,ssim,S,11,15,[],0.17577498565940305,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,MG,1,15,[],13.973901169532441,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,MGS,2,15,[],13.973901169532441,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,MSG,3,15,[],13.973901169532441,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,SMG,4,15,[],13.973901169532441,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,G,5,15,[],10.84723094048838,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,GS,6,15,[],10.84723094048838,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,SG,7,15,[],10.84723094048838,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,M,8,15,[],9.49619278048353,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,MS,9,15,[],9.49619278048353,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,SM,10,15,[],9.49619278048353,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,psnr_db,S,11,15,[],8.295911377078994,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,M,1,15,[],0.9508113458298108,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,MS,2,15,[],0.9508113458298108,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,SM,3,15,[],0.9508113458298108,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,MG,4,15,[],0.9393816590156125,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,MGS,5,15,[],0.9393816590156125,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,MSG,6,15,[],0.9393816590156125,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,SMG,7,15,[],0.9393816590156125,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,G,8,15,[],0.3401941089018409,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,GS,9,15,[],0.3401941089018409,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,SG,10,15,[],0.3401941089018409,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t0,S,11,15,[],0.32861976875217574,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,M,1,15,[],0.9959770323252397,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,MS,2,15,[],0.9959770323252397,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,SM,3,15,[],0.9959770323252397,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,MG,4,15,[],0.9945195245109159,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,MGS,5,15,[],0.9945195245109159,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,MSG,6,15,[],0.9945195245109159,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,SMG,7,15,[],0.9945195245109159,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,G,8,15,[],0.3983329101384529,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,GS,9,15,[],0.3983329101384529,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,SG,10,15,[],0.3983329101384529,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,edge_f1_t1,S,11,15,[],0.38536213676640013,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,M,1,15,[],3.7991,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,S,2,15,[],126.904,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,G,3,15,[],129.7589,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,MS,4,15,[],132.3341,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,SM,5,15,[],132.6903,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,MG,6,15,[],135.0908,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,MGS,7,15,[],265.9594,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,MSG,8,15,[],270.4907,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,SMG,9,15,[],270.645,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,GS,10,15,[],271.158,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,severe,runtime_median_ms,SG,11,15,[],273.1657,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,moderate,mse,MSG,1,15,[],1267.1096847691274,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,moderate,mse,MGS,2,15,[],1379.1391965797957,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,moderate,mse,G,3,15,[],2022.7250477638634,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,moderate,mse,SG,4,15,[],2029.054232640742,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,moderate,mse,GS,5,15,[],2098.4467027496366,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,moderate,mse,MS,6,15,[],2106.493209817077,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,moderate,mse,MG,7,15,[],2116.7722643676016,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,moderate,mse,SMG,8,15,[],2123.2121798499325,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,moderate,mse,M,9,15,[],3988.1260828115496,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,moderate,mse,SM,10,15,[],4045.474223421067,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,moderate,mse,S,11,15,[],4075.1821600018325,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,MSG,1,15,[],3690.27342644505,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,MG,2,15,[],4064.077488725843,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,SMG,3,15,[],4064.077488725843,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,G,4,15,[],4283.721024200207,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,GS,5,15,[],4283.721024200207,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,SG,6,15,[],4283.721024200207,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,MGS,7,15,[],5657.267261132319,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,MS,8,15,[],8382.314045184361,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,M,9,15,[],8951.95933993054,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,SM,10,15,[],8951.95933993054,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,severe,mse,S,11,15,[],9511.324920962348,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,G,1,15,[],1152.3826297800886,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,SG,2,15,[],1152.3826297800886,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,GS,3,15,[],1152.3826297800886,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,MG,4,15,[],1251.7284696355196,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,MGS,5,15,[],1251.7284696355196,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,MSG,6,15,[],1251.7284696355196,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,SMG,7,15,[],1251.7284696355196,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,M,8,15,[],3359.1920805075524,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,MS,9,15,[],3359.1920805075524,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,SM,10,15,[],3359.1920805075524,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,moderate,mse,S,11,15,[],3404.3950305040357,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,MG,1,15,[],2791.767873534,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,MSG,2,15,[],2791.767873534,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,MGS,3,15,[],2791.767873534,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,SMG,4,15,[],2791.767873534,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,G,5,15,[],2993.9234861153814,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,SG,6,15,[],2993.9234861153814,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,GS,7,15,[],2993.9234861153814,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,M,8,15,[],7518.566081502982,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,MS,9,15,[],7518.566081502982,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,SM,10,15,[],7518.566081502982,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,severe,mse,S,11,15,[],8013.780480190458,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,MG,1,15,[],2057.0524208165643,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,MSG,2,15,[],2057.0524208165643,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,MGS,3,15,[],2057.0524208165643,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,SMG,4,15,[],2057.0524208165643,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,G,5,15,[],3447.606455026922,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,SG,6,15,[],3447.606455026922,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,GS,7,15,[],3447.606455026922,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,M,8,15,[],3884.6131940780897,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,MS,9,15,[],3884.6131940780897,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,SM,10,15,[],3884.6131940780897,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,moderate,mse,S,11,15,[],5188.5019406864385,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,MG,1,15,[],3896.272016777986,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,MSG,2,15,[],3896.272016777986,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,MGS,3,15,[],3896.272016777986,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,SMG,4,15,[],3896.272016777986,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,G,5,15,[],6627.6478571216985,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,SG,6,15,[],6627.6478571216985,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,GS,7,15,[],6627.6478571216985,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,M,8,15,[],8675.363872122813,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,MS,9,15,[],8675.363872122813,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,SM,10,15,[],8675.363872122813,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,severe,mse,S,11,15,[],10924.898086527728,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,MG,1,15,[],1182.817514807334,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,MSG,2,15,[],1182.817514807334,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,MGS,3,15,[],1182.817514807334,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,SMG,4,15,[],1182.817514807334,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,G,5,15,[],2549.3560403298484,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,SG,6,15,[],2549.3560403298484,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,GS,7,15,[],2549.3560403298484,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,M,8,15,[],3305.6622822077616,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,SM,9,15,[],3305.6622822077616,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,MS,10,15,[],3305.6622822077616,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,moderate,mse,S,11,15,[],4619.968935475279,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,MG,1,15,[],2608.1451808145616,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,MGS,2,15,[],2608.1451808145616,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,MSG,3,15,[],2608.1451808145616,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,SMG,4,15,[],2608.1451808145616,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,G,5,15,[],5352.796819545678,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,GS,6,15,[],5352.796819545678,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,SG,7,15,[],5352.796819545678,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,M,8,15,[],7313.802408064431,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,MS,9,15,[],7313.802408064431,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,SM,10,15,[],7313.802408064431,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,severe,mse,S,11,15,[],9638.611067028161,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,ssim,MG,1,15,[],0.6107579699127486,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,ssim,SMG,2,15,[],0.609667688089836,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,ssim,MSG,3,15,[],0.5410878360094774,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,ssim,M,4,15,[],0.4621703440303992,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,ssim,SM,5,15,[],0.4601388673375593,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,ssim,MGS,6,15,[],0.4524534572729713,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,ssim,MS,7,15,[],0.3864307011478026,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,ssim,G,8,15,[],0.3191074605855387,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,ssim,SG,9,15,[],0.31781647075024755,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,ssim,GS,10,15,[],0.3116847797145291,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,ssim,S,11,15,[],0.21760058984307756,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,MSG,1,15,[],14.957107138118229,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,MGS,2,15,[],13.694668090114968,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,MG,3,15,[],13.586012945592124,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,SMG,4,15,[],13.57810412745079,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,G,5,15,[],13.541905145886785,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,SG,6,15,[],13.533917355363263,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,GS,7,15,[],13.453509079525508,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,MS,8,15,[],11.904794594737279,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,M,9,15,[],10.369488562703673,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,SM,10,15,[],10.338718135923203,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,psnr_db,S,11,15,[],10.19144534103633,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,MG,1,15,[],0.6434155882465428,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,SMG,2,15,[],0.6424803506291438,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,MSG,3,15,[],0.5409944933383518,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,M,4,15,[],0.440453570324389,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,SM,5,15,[],0.43621845633671835,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,MGS,6,15,[],0.40442534271990405,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,G,7,15,[],0.3456884003387609,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,SG,8,15,[],0.3431759546119227,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,GS,9,15,[],0.33481616366860945,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,MS,10,15,[],0.333205604635952,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t0,S,11,15,[],0.2524434294236593,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,MG,1,15,[],0.723160994792232,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,SMG,2,15,[],0.7219731335654674,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,MSG,3,15,[],0.6156630493782683,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,M,4,15,[],0.5107646257110461,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,SM,5,15,[],0.5066264774236895,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,MGS,6,15,[],0.47864290849617064,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,G,7,15,[],0.41292653333384904,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,SG,8,15,[],0.4105280676965234,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,MS,9,15,[],0.40607610412241985,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,GS,10,15,[],0.4024590882774232,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,edge_f1_t1,S,11,15,[],0.32219635496864096,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,M,1,15,[],3.8143000000000002,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,S,2,15,[],132.7199,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,G,3,15,[],134.98235,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,SM,4,15,[],135.42285,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,MS,5,15,[],137.25335,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,MG,6,15,[],141.10945,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,GS,7,15,[],266.65225,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,MGS,8,15,[],270.326,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,SMG,9,15,[],270.42785000000003,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,SG,10,15,[],273.13855,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,runtime_median_ms,MSG,11,15,[],273.53395,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,MG,1,15,[],0.7053646538155446,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,MSG,2,15,[],0.7053646538155446,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,MGS,3,15,[],0.7053646538155446,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,SMG,4,15,[],0.7053646538155446,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,M,5,15,[],0.5344979583302798,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,MS,6,15,[],0.5344979583302798,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,SM,7,15,[],0.5344979583302798,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,G,8,15,[],0.43128501339838166,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,SG,9,15,[],0.43128501339838166,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,GS,10,15,[],0.43128501339838166,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,ssim,S,11,15,[],0.28763643153604057,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,G,1,15,[],15.44298988968881,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,SG,2,15,[],15.44298988968881,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,GS,3,15,[],15.44298988968881,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,MG,4,15,[],15.437896790136485,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,MSG,5,15,[],15.437896790136485,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,MGS,6,15,[],15.437896790136485,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,SMG,7,15,[],15.437896790136485,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,M,8,15,[],11.124310666179598,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,MS,9,15,[],11.124310666179598,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,SM,10,15,[],11.124310666179598,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,psnr_db,S,11,15,[],10.960217784104055,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,MG,1,15,[],0.6849639866972581,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,MSG,2,15,[],0.6849639866972581,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,MGS,3,15,[],0.6849639866972581,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,SMG,4,15,[],0.6849639866972581,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,M,5,15,[],0.46742617110074136,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,MS,6,15,[],0.46742617110074136,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,SM,7,15,[],0.46742617110074136,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,G,8,15,[],0.3849116094276986,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,SG,9,15,[],0.3849116094276986,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,GS,10,15,[],0.3849116094276986,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t0,S,11,15,[],0.26678990502826966,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,MG,1,15,[],0.7568813276062845,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,MSG,2,15,[],0.7568813276062845,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,MGS,3,15,[],0.7568813276062845,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,SMG,4,15,[],0.7568813276062845,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,M,5,15,[],0.5337109474635409,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,MS,6,15,[],0.5337109474635409,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,SM,7,15,[],0.5337109474635409,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,G,8,15,[],0.450308413428161,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,SG,9,15,[],0.450308413428161,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,GS,10,15,[],0.450308413428161,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,edge_f1_t1,S,11,15,[],0.3318407104676114,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,M,1,15,[],3.5896,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,S,2,15,[],129.9545,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,MS,3,15,[],130.3167,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,G,4,15,[],133.90605,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,SM,5,15,[],134.18185,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,MG,6,15,[],137.43540000000002,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,SG,7,15,[],262.0822,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,MSG,8,15,[],264.48755,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,GS,9,15,[],269.41305,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,MGS,10,15,[],270.88705,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+uneven_illumination,all,runtime_median_ms,SMG,11,15,[],277.96344999999997,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,MG,1,15,[],0.855937992561687,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,MSG,2,15,[],0.855937992561687,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,MGS,3,15,[],0.855937992561687,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,SMG,4,15,[],0.855937992561687,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,M,5,15,[],0.8445701548315916,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,MS,6,15,[],0.8445701548315916,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,SM,7,15,[],0.8445701548315916,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,G,8,15,[],0.18862778550799797,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,GS,9,15,[],0.18862778550799797,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,SG,10,15,[],0.18862778550799797,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,ssim,S,11,15,[],0.18703026729309,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,MG,1,15,[],13.737184296700432,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,MSG,2,15,[],13.737184296700432,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,MGS,3,15,[],13.737184296700432,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,SMG,4,15,[],13.737184296700432,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,G,5,15,[],11.369576289078406,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,GS,6,15,[],11.369576289078406,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,SG,7,15,[],11.369576289078406,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,M,8,15,[],10.494736446624778,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,MS,9,15,[],10.494736446624778,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,SM,10,15,[],10.494736446624778,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,psnr_db,S,11,15,[],9.365283002022634,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,M,1,15,[],0.9157543417417807,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,MS,2,15,[],0.9157543417417807,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,SM,3,15,[],0.9157543417417807,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,MG,4,15,[],0.8746741966959947,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,MSG,5,15,[],0.8746741966959947,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,MGS,6,15,[],0.8746741966959947,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,SMG,7,15,[],0.8746741966959947,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,G,8,15,[],0.3677695620456617,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,GS,9,15,[],0.3677695620456617,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,SG,10,15,[],0.3677695620456617,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t0,S,11,15,[],0.35469874276503094,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,M,1,15,[],0.9918202226646766,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,MS,2,15,[],0.9918202226646766,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,SM,3,15,[],0.9918202226646766,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,MG,4,15,[],0.9869468549178667,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,MSG,5,15,[],0.9869468549178667,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,MGS,6,15,[],0.9869468549178667,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,SMG,7,15,[],0.9869468549178667,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,G,8,15,[],0.42874387253018764,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,GS,9,15,[],0.42874387253018764,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,SG,10,15,[],0.42874387253018764,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,edge_f1_t1,S,11,15,[],0.41239704637659574,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,M,1,15,[],3.78695,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,S,2,15,[],131.4826,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,MG,3,15,[],132.2982,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,G,4,15,[],132.8732,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,MS,5,15,[],136.4841,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,SM,6,15,[],136.54025000000001,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,MSG,7,15,[],263.66955,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,MGS,8,15,[],265.12375,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,GS,9,15,[],269.53004999999996,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,SG,10,15,[],270.23285,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+low_contrast,all,runtime_median_ms,SMG,11,15,[],274.75829999999996,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,MG,1,15,[],0.9404086933659491,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,MGS,2,15,[],0.9404086933659491,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,MSG,3,15,[],0.9404086933659491,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,SMG,4,15,[],0.9404086933659491,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,M,5,15,[],0.9038487239398526,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,SM,6,15,[],0.9038487239398526,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,MS,7,15,[],0.9038487239398526,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,G,8,15,[],0.27830242853831844,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,GS,9,15,[],0.27830242853831844,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,SG,10,15,[],0.27830242853831844,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,ssim,S,11,15,[],0.25455276495568546,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,MG,1,15,[],15.707594055428075,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,MGS,2,15,[],15.707594055428075,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,MSG,3,15,[],15.707594055428075,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,SMG,4,15,[],15.707594055428075,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,G,5,15,[],12.457291168922403,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,GS,6,15,[],12.457291168922403,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,SG,7,15,[],12.457291168922403,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,M,8,15,[],11.219895111411551,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,SM,9,15,[],11.219895111411551,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,MS,10,15,[],11.219895111411551,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,psnr_db,S,11,15,[],9.892714770436218,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,M,1,15,[],0.9590474723984584,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,SM,2,15,[],0.9590474723984584,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,MS,3,15,[],0.9590474723984584,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,MG,4,15,[],0.9450720315411048,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,MGS,5,15,[],0.9450720315411048,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,MSG,6,15,[],0.9450720315411048,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,SMG,7,15,[],0.9450720315411048,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,G,8,15,[],0.40730564542291264,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,GS,9,15,[],0.40730564542291264,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,SG,10,15,[],0.40730564542291264,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t0,S,11,15,[],0.3906323347706341,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,M,1,15,[],0.9973305662968996,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,SM,2,15,[],0.9973305662968996,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,MS,3,15,[],0.9973305662968996,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,MG,4,15,[],0.9956815980426769,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,MGS,5,15,[],0.9956815980426769,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,MSG,6,15,[],0.9956815980426769,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,SMG,7,15,[],0.9956815980426769,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,G,8,15,[],0.45903995264356046,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,GS,9,15,[],0.45903995264356046,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,SG,10,15,[],0.45903995264356046,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,edge_f1_t1,S,11,15,[],0.43993629106185456,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,M,1,15,[],3.7587,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,S,2,15,[],128.4185,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,G,3,15,[],131.55675,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,SM,4,15,[],133.42374999999998,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,MG,5,15,[],135.12650000000002,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,MS,6,15,[],136.8399,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,GS,7,15,[],267.1844,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,SG,8,15,[],268.40555,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,MGS,9,15,[],268.51030000000003,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,MSG,10,15,[],270.65815,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+salt_and_pepper+uneven_illumination,all,runtime_median_ms,SMG,11,15,[],278.76165000000003,15,Shared finite complete-document cohort; perfect/missing cases remain in raw and summary counts
+gaussian_noise+low_contrast,all,mse,MSG,1,15,[],2478.691555607089,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,mse,MG,2,15,[],3090.424876546722,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,mse,SMG,3,15,[],3093.6448342878875,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,mse,G,4,15,[],3153.2230359820346,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,mse,SG,5,15,[],3156.3876284204744,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,mse,GS,6,15,[],3191.0838634749216,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,mse,MGS,7,15,[],3518.2032288560567,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,mse,MS,8,15,[],5244.40362750072,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,mse,M,9,15,[],6470.042711371046,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,mse,SM,10,15,[],6498.716781675804,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+low_contrast,all,mse,S,11,15,[],6793.253540482091,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,MG,1,15,[],2021.7481715847598,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,MSG,2,15,[],2021.7481715847598,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,MGS,3,15,[],2021.7481715847598,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,SMG,4,15,[],2021.7481715847598,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,G,5,15,[],2073.153057947735,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,SG,6,15,[],2073.153057947735,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,GS,7,15,[],2073.153057947735,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,M,8,15,[],5438.879081005268,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,MS,9,15,[],5438.879081005268,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,SM,10,15,[],5438.879081005268,15,Lower MSE; shared finite complete-document cohort
+gaussian_noise+uneven_illumination,all,mse,S,11,15,[],5709.087755347247,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,MG,1,15,[],2976.6622187972757,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,MSG,2,15,[],2976.6622187972757,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,MGS,3,15,[],2976.6622187972757,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,SMG,4,15,[],2976.6622187972757,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,G,5,15,[],5037.62715607431,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,GS,6,15,[],5037.62715607431,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,SG,7,15,[],5037.62715607431,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,M,8,15,[],6279.988533100451,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,MS,9,15,[],6279.988533100451,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,SM,10,15,[],6279.988533100451,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+low_contrast,all,mse,S,11,15,[],8056.700013607083,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,MG,1,15,[],1895.4813478109477,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,MGS,2,15,[],1895.4813478109477,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,MSG,3,15,[],1895.4813478109477,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,SMG,4,15,[],1895.4813478109477,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,G,5,15,[],3951.076429937763,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,GS,6,15,[],3951.076429937763,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,SG,7,15,[],3951.076429937763,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,M,8,15,[],5309.732345136097,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,SM,9,15,[],5309.732345136097,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,MS,10,15,[],5309.732345136097,15,Lower MSE; shared finite complete-document cohort
+salt_and_pepper+uneven_illumination,all,mse,S,11,15,[],7129.29000125172,15,Lower MSE; shared finite complete-document cohort
