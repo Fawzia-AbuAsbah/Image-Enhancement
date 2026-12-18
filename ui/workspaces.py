@@ -8,6 +8,8 @@ from app_services.diagnostics import LOW, ResourceError, admission
 from .inspection import cutoff_control, distributions
 from app_services.image_io import Document, frozen, png
 from app_services.pipeline import MAX_STAGES, REGISTRY, Stage, run
+from app_services.frozen_pipeline import (CONFIG_PATH, CONFIG_SHA256, FrozenPipelineError,
+                                          frozen_stages, run_frozen)
 from app_services.report import evaluate, bundle
 from .components import (PAGES, S, choose, compare, go, heading, info, number,
                          preview, source, toggle, upload)
@@ -166,6 +168,9 @@ def studio():
         S.initialized = True
     controls, canvas = st.columns([1, 2.15], gap="large")
     with controls:
+        mode = choose('pipeline_mode', 'Pipeline mode',
+                      ['Exploratory pipeline', 'Frozen Final Pipeline'])
+        locked = mode == 'Frozen Final Pipeline'
         doc, known = source("studio")
         candidate = None
         confirmed = False
@@ -184,10 +189,31 @@ def studio():
             st.error("Reference dimensions differ. Replace the reference. Restoration remains available.")
             ref = None
         S.studio_input = doc
-        stages = editor(doc)
+        if locked:
+            st.subheader('Frozen MG · v1')
+            st.markdown('**Input → Median 3×3 → Gamma 0.5 → Output**')
+            st.caption('Fixed stage order and parameters. Median uses replicate boundaries. '
+                       'This is the evaluated final pipeline; no overrides or adaptive selection.')
+            try:
+                stages = frozen_stages()
+            except FrozenPipelineError as exc:
+                stages = ()
+                st.error('Frozen integrity validation failed: '+str(exc))
+            st.caption('Configuration SHA-256: '+CONFIG_SHA256)
+            if stages:
+                st.download_button('Frozen configuration',CONFIG_PATH.read_bytes(),
+                                   'final_pipeline_v1.json',on_click='ignore')
+            st.warning('Known limitations: Gaussian blur is not repaired. Severe Gaussian noise '
+                       'with low contrast can fade. Median can remove fine text, Arabic dots '
+                       'and illustration detail; Gamma can further reduce text contrast. '
+                       'Residual illumination may remain. Clean documents can deteriorate. '
+                       'Improved fidelity scores do not guarantee readability.')
+        else:
+            st.caption('Custom exploratory settings are not the evaluated frozen final pipeline.')
+            stages = editor(doc)
         execute = st.button("Run pipeline", type="primary", width="stretch",
                             disabled=not stages or doc is None, icon=":material/play_arrow:")
-    token = (doc, ref, stages, S.prefs.get("studiomode"), candidate, confirmed,
+    token = (doc, ref, stages, mode, S.prefs.get("studiomode"), candidate, confirmed,
              S.prefs.get("provide") if known is None else S.prefs.get("known"))
     if S.get("studio_run", (None,))[0] != token or execute:
         S.pop("studio_run", None)
@@ -203,7 +229,7 @@ def studio():
                 try:
                     guard = admission(doc.image) if any(s.method in LOW for s in stages) else nullcontext()
                     with guard:
-                        result = run(doc.image, stages)
+                        result = run_frozen(doc.image) if locked else run(doc.image, stages)
                     metrics = None if result.error else evaluate(result, ref.image if ref else None)
                     S.studio_run = (token, result, metrics)
                     if not result.error:
@@ -228,6 +254,16 @@ def studio():
             return
         count = len(stages)
         st.success(f"Complete · {count} {'stage' if count == 1 else 'stages'} · {result.total_ms:.4f} ms filter time")
+        if locked:
+            st.subheader('Frozen pipeline stages')
+            for col, title, pixels in zip(st.columns(3),
+                    ('Input', 'Median 3×3 intermediate', 'Final MG · Gamma 0.5'),
+                    (result.original, result.images[0], result.final)):
+                with col:
+                    st.markdown('**'+title+'**')
+                    preview(pixels, 360)
+            st.caption('Display previews only; downloads preserve full resolution. '
+                       'Use the matched detail below to inspect punctuation and weak strokes.')
         options = ["Final output"]+[f"Stage {i+1} · {REGISTRY[s.method].name}"
                                     for i, s in enumerate(stages[:-1])]
         target = st.selectbox("Compare input with", options)
@@ -241,6 +277,9 @@ def studio():
                    "ms": f"{ms:.5f}"} for i, (s, ms) in enumerate(zip(stages, result.timings), 1)])
         scores(metrics)
         origin = S.transfer[2] if S.prefs.get("studiomode") == "Lab result" else None
+        if locked:
+            origin = {'mode':'Frozen Final Pipeline', 'configuration_version':'1.0.0',
+                      'configuration_sha256':CONFIG_SHA256, 'source':origin}
         downloads(result, metrics, ref.image if ref else None, origin)
 
 

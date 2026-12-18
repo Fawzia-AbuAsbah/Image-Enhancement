@@ -21,7 +21,7 @@ def test_committed_tables_and_figures(study,count):
 
 
 def test_provenance_is_explicit():
-    assert [s.records for s in e.STUDIES.values()]==[768,960,1536]
+    assert [s.records for s in e.STUDIES.values()]==[768,960,1536,1536,388]
     assert 'Historical' in e.STUDIES['exp2'].timing
     assert 'Fresh matched' in e.STUDIES['exp3'].timing
     assert '960 inherited' in e.STUDIES['exp3'].quality
@@ -84,7 +84,7 @@ def test_study_switch_filters_and_saved_only(monkeypatch):
     ui.table.clear(); ui.image.clear()
     at=launch()
     assert not at.exception and not at.warning
-    for study in e.STUDIES:
+    for study in ('exp1','exp2','exp3'):
         at.selectbox(key='formal_study').set_value(study).run()
         assert not at.exception and not at.warning
         assert at.metric[0].value==f'{e.STUDIES[study].records:,}'

@@ -31,9 +31,9 @@ def overview():
         a, b = st.columns([1.05, 1], gap="large")
         with a:
             st.subheader("Restore a document")
-            st.write("Build up to four stages with nine restoration methods across spatial, "
-                     "intensity, histogram and frequency processing. Compare with a confirmed "
-                     "clean reference and export full-resolution images and replay settings.")
+            st.write("Use the frozen final pipeline, Median 3×3 followed by Gamma 0.5, "
+                     "or explore up to four custom stages across nine methods. Compare with a "
+                     "confirmed clean reference and export full-resolution stages and settings.")
             st.button("Open Restoration Studio", type="primary", on_click=go, args=(PAGES[1],),
                       icon=":material/arrow_forward:")
         with b:
@@ -47,6 +47,18 @@ def overview():
             except ValueError:
                 st.info("Demo unavailable. You can still upload a document.")
     st.markdown("**Input image → Analysis → Restoration pipeline → Evaluation → Export**")
+    st.subheader('Frozen final pipeline · five completed experiments')
+    st.markdown('**Grayscale uint8 input → Median 3×3 (replicate boundary) → Gamma 0.5 → Same-size uint8 output**')
+    st.write('Development: 20 sources (16 clean, 4 real degraded). Testing: 10 sources '
+             '(8 clean, 2 real degraded). Experiments 1–4 informed development-only selection; '
+             'Experiment 5 evaluated the frozen pipeline without tuning or reselection.')
+    st.caption('Experiment 1: 768 intensity records · Experiment 2: 960 historical spatial records · '
+               'Experiment 3: 1,536 spatial/frequency records · Experiment 4: 1,536 ordering records · '
+               'Experiment 5: 388 held-out records. Inherited records are not new independent observations.')
+    st.info('Strong mixed impulse-noise restoration, with limits: blur is not reversed, severe '
+            'Gaussian/low-contrast text can fade, fine details can be lost, and clean images '
+            'can deteriorate. Paired fidelity metrics do not guarantee readability. '
+            'The two unpaired real test documents support visual assessment, not full-reference scores.')
     a, b = st.columns(2)
     a.button("Image Analysis", key="inspect", on_click=go, args=("Image Analysis",), width="stretch")
     b.button("Frequency Lab", key="spectra", on_click=go, args=("Frequency Lab",), width="stretch")
@@ -71,7 +83,8 @@ def overview():
         col.write(desc)
     st.caption("Development demos use documented sources 002, 008 and 012. "
                "Five controlled defects are generated from clean development references. "
-               "Held-out documents remain excluded. No final pipeline has been selected.")
+               "Original held-out sources are never loaded by application demos or the saved-results dashboard. "
+               "The final MG pipeline is frozen; custom Studio settings remain exploratory.")
 
 
 def figure(name):
@@ -89,7 +102,14 @@ def dashboard():
 
 def methodology():
     heading("Study notes  /  Digital Image Processing", "Methodology",
-            "An-Najah National University · Balsam and Fawzia · Integration in progress")
+            "An-Najah National University · Balsam and Fawzia · Completed experimental workflow")
+    st.subheader('Development selection → freeze → held-out evaluation')
+    st.markdown('**Input → Median 3×3 → Gamma 0.5 → Evaluation and export**')
+    st.write('Five completed experiments cover intensity enhancement, historical spatial filtering, '
+             'matched spatial versus frequency filtering, controlled pipeline ordering and frozen '
+             'held-out evaluation. The split is 20 development sources (16 clean, 4 real) and '
+             '10 testing sources (8 clean, 2 real). MG was selected only on development evidence '
+             'and frozen before testing; no held-out tuning or candidate reselection is allowed.')
     st.subheader("From scan to grayscale")
     st.write("Every operation consumes a nonempty 2D uint8 image in [0, 255] and preserves dimensions. "
              "Apply EXIF orientation, composite alpha on white, then use Pillow luminance "
@@ -125,7 +145,10 @@ def methodology():
              "accepts the surrounding 3×3 neighborhood, allowing multiple matches. Neither measures OCR.")
     st.write("Studio sums single filter calls. Experiment 2 timed five calls after a warmup and "
              "excluded scoring and file operations. Its 16 development pages share noise draws "
-             "across three severities for each noise family. Testing pages remain held out.")
+             "across three severities for each noise family. Later formal experiments also use "
+             "one warmup and five measured repetitions, sequential processing and OpenCV threads=1. "
+             "Testing is complete; original held-out images remain excluded from application demos. "
+             "Only saved verified test evidence is displayed in the dashboard.")
     st.subheader("Observed on development pages")
     st.write("Median 3 led salt-and-pepper SSIM. Gaussian noise favored Median 3, Gaussian 5 "
              "and Gaussian 7 with rising severity. Mean from scratch was checked against OpenCV "
@@ -146,7 +169,17 @@ def methodology():
              "in FFT bins. Ideal truncation can cause ringing near text edges. Gaussian attenuation "
              "is smooth. Extreme cutoffs use representable limiting gains to avoid overflow and "
              "preserve DC. Low-pass reconstructs a document. High-pass displays signed detail only.")
-    st.caption("Without a reference inspect text and artifacts visually. Formal Experiments 1–3 "
-               "are complete; see Experiment Dashboard for saved evidence. Experiments 4 and 5 remain pending.")
+    st.subheader('Final findings and limits')
+    st.write('MG remained the Experiment 4 recommendation in the n=15 sensitivity analysis. '
+             'Three-stage alternatives failed the approved added-stage justification. Human approval '
+             'accepted fading, detail loss and residual illumination for a fixed academic evaluation. '
+             'Held-out mixed SSIM rose from 0.273470 to 0.749416, yet all eight clean controls '
+             'deteriorated and Gaussian blur was not restored. The Arabic manuscript lost weak '
+             'stroke contrast; newspaper small text became less readable. Real documents are unpaired '
+             'and receive no full-reference quality metrics. These results establish neither OCR '
+             'accuracy, statistical equivalence nor universally improved readability.')
+    st.caption('All five experiments are complete. Numerical records and original failure history '
+               'are preserved; Experiment 5 required separately audited metadata-only finalization. '
+               'See the dashboard for original timing scopes and the recovery receipt.')
     st.caption("Codex assisted with implementation, explanatory text, tests and verification. "
                "Independent student review remains pending.")

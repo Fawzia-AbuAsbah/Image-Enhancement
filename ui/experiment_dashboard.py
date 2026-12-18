@@ -1,4 +1,4 @@
-"""Experiment Dashboard: saved development evidence only."""
+"""Experiment Dashboard: saved development and held-out evidence only."""
 import pandas as pd
 import streamlit as st
 from app_services import experiments as evidence
@@ -11,6 +11,10 @@ def tokens(study, relative):
     stamp=None
     if study=='exp2' and receipt.is_file():
         s=receipt.stat(); stamp=(s.st_mtime_ns,s.st_size)
+    if study=='exp5':
+        root=evidence.ROOT/'outputs'/evidence.EXP5_RUN
+        stamp=tuple((p.stat().st_mtime_ns,p.stat().st_size) if p.exists() else None
+                    for p in (root/'run_manifest.json',root/'recovery/integrity_receipt.json'))
     return evidence.version(study,relative),evidence.version(study,name),stamp
 
 
@@ -40,11 +44,15 @@ def show_image(study,name):
 
 
 def dashboard():
-    heading('Formal evidence / Development only','Experiment Dashboard',
-            'Committed scientific results · 16 independent source documents · descriptive comparisons')
+    heading('Formal evidence / Five completed experiments','Experiment Dashboard',
+            'Saved scientific results · development selection and frozen held-out evaluation')
     study=st.selectbox('Study',list(evidence.STUDIES),format_func=lambda k:evidence.STUDIES[k].title,
                        key='formal_study')
     spec=evidence.STUDIES[study]
+    if study in evidence.FINAL_TABLES:
+        from .final_experiment_dashboard import render
+        render(study)
+        return
     st.subheader(spec.title)
     st.badge('Historical formal evidence' if study=='exp2' else 'Formal experimental evidence',color='green')
     a,b=st.columns(2); a.metric('Approved evaluation records',f'{spec.records:,}'); b.metric('Independent development documents','16')
@@ -104,5 +112,5 @@ def dashboard():
         st.caption('Objectively selected successes, failures and metric disagreements are illustrative, not an estimate of artifact prevalence. Page previews and matched native crops were generated during analysis.')
     st.subheader('Scientific limitations')
     st.write(spec.limitations)
-    st.write('These 16 development documents, fixed parameter grids and single noise realizations do not establish held-out generalization, OCR accuracy or statistical significance. No final pipeline has been selected. Experiments 4 and 5 have not started.')
+    st.write('These 16 development documents, fixed grids and single noise realizations do not establish OCR accuracy or statistical significance. Experiment 4 selected MG using development evidence; the frozen pipeline was evaluated separately in Experiment 5. Preliminary results remain separate from formal evidence.')
     st.caption('All data and figures are loaded from existing evidence. Missing or inconsistent artifacts are reported locally; the dashboard never reruns an experiment, filter or metric.')
