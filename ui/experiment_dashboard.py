@@ -3,6 +3,11 @@ import pandas as pd
 import streamlit as st
 from app_services import experiments as evidence
 from .components import heading
+from .evidence_tables import display_table
+
+
+def remember_study():
+    st.session_state.prefs['formal_study'] = st.session_state.formal_study
 
 
 def tokens(study, relative):
@@ -46,8 +51,13 @@ def show_image(study,name):
 def dashboard():
     heading('Formal evidence / Five completed experiments','Experiment Dashboard',
             'Saved scientific results · development selection and frozen held-out evaluation')
-    study=st.selectbox('Study',list(evidence.STUDIES),format_func=lambda k:evidence.STUDIES[k].title,
-                       key='formal_study')
+    studies=list(evidence.STUDIES)
+    prefs=st.session_state.setdefault('prefs',{})
+    remembered=prefs.get('formal_study',studies[0])
+    study=st.selectbox('Study',studies,index=studies.index(remembered) if remembered in studies else 0,
+                       format_func=lambda k:evidence.STUDIES[k].title,
+                       key='formal_study',on_change=remember_study)
+    prefs['formal_study']=study
     spec=evidence.STUDIES[study]
     if study in evidence.FINAL_TABLES:
         from .final_experiment_dashboard import render
@@ -76,20 +86,20 @@ def dashboard():
     st.caption('Lower MSE and latency are better; higher PSNR, SSIM and F1 are better. Nonfinite values are omitted only from the chart and remain in the saved tables. Baselines are untimed.')
     columns=['config_id',*evidence.METRICS.values()]
     columns += [x for x in selected if x.startswith('delta_') and x.endswith('_mean')]
-    st.dataframe(selected[columns],hide_index=True)
+    display_table(selected[columns],hide_index=True)
     st.download_button('Download selected configurations',selected.to_csv(index=False).encode(),study+'_selection.csv')
     with st.expander('Coverage, variability and full saved summary'):
         st.caption('Equal document weighting. Counts of missing/infinite values and variability remain as saved; finite-only means do not imply complete coverage. Tolerant F1 can conceal displacement and fine-detail loss.')
-        st.dataframe(selected,hide_index=True)
+        display_table(selected,hide_index=True)
     st.caption('Parameters: gamma 0.5/0.8/1/1.5/2, stretching and NumPy equalization (Experiment 1); spatial kernels 3/5/7 (Experiments 2–3); ideal/Gaussian low-pass c40/80/160 (Experiment 3). D0=(c/700)×min(H,W), in centered FFT bins. No filter is recomputed here.')
     with st.expander('Saved rankings and conditional-reference sensitivity'):
         name='parameter_rankings' if study=='exp2' else 'rankings'
         ranks=read(study,name)
-        if ranks is not None: st.dataframe(evidence.filtered(ranks,noise,severity),hide_index=True)
+        if ranks is not None: display_table(evidence.filtered(ranks,noise,severity),hide_index=True)
         name='conditional_reference_sensitivity' if study=='exp2' else 'without_001_configuration_summary'
         sensitivity=read(study,name)
         st.caption('Prespecified sensitivity excludes dev_clean_001: 15 equally weighted source documents. Rankings are descriptive, not significance tests.')
-        if sensitivity is not None: st.dataframe(evidence.filtered(sensitivity,noise,severity),hide_index=True)
+        if sensitivity is not None: display_table(evidence.filtered(sensitivity,noise,severity),hide_index=True)
     st.subheader('Scientific figures and runtime')
     chart=st.selectbox('Saved scientific figure',spec.figures,key=study+'_figure')
     show_image(study,chart+'.png')
@@ -97,14 +107,14 @@ def dashboard():
     if study!='exp2':
         with st.expander('Fresh timing sample statistics'):
             runtime=read(study,'runtime_sample_summary')
-            if runtime is not None: st.dataframe(runtime,hide_index=True)
+            if runtime is not None: display_table(runtime,hide_index=True)
     st.subheader('Representative before/after and failure cases')
     examples=read(study,'failure_cases' if study=='exp2' else 'visual_case_index')
     if examples is not None and not examples.empty:
         i=st.selectbox('Saved representative',list(range(len(examples))),
             format_func=lambda n:str(examples.iloc[n]['case_id']),key=study+'_case')
         case=examples.iloc[i]
-        st.dataframe(examples.iloc[[i]],hide_index=True)
+        display_table(examples.iloc[[i]],hide_index=True)
         if study=='exp2': show_image(study,str(case['rule'])+'.png')
         else:
             tag=str(case['visual_id'])

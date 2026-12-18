@@ -2,12 +2,13 @@
 import streamlit as st
 from app_services import experiments as evidence
 from .experiment_dashboard import read, show_image
+from .evidence_tables import display_table
 
 
 def saved_table(study, name, columns=None, frame=None, suffix=''):
     frame=read(study,name) if frame is None else frame
     if frame is not None:
-        st.dataframe(frame if columns is None else frame[[c for c in columns if c in frame]],
+        display_table(frame if columns is None else frame[[c for c in columns if c in frame]],
                      hide_index=True)
         st.download_button('Download '+name.replace('_',' '),frame.to_csv(index=False).encode(),
                            study+'_'+name+'.csv',key=study+'_download_'+name+suffix)
