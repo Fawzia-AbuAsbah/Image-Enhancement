@@ -1,1 +1,73 @@
 dataset/metadata.csv -text whitespace=cr-at-eol
+
+# Preserve archived evidence byte for byte.
+outputs/formal_experiments/** -text
+
+# Frozen implementation and provenance.
+app_services/frequency.py text eol=lf
+app_services/frozen_pipeline.py text eol=lf
+app_services/parameters.py text eol=lf
+docs/experiment_4_protocol.md text eol=lf
+docs/experiment_4_results.md text eol=lf
+docs/experiment_4_visual_review.md text eol=lf
+docs/experiment_5_protocol.md text eol=lf
+docs/image_contract.md text eol=lf
+experiments/analyze_experiment_4.py text eol=lf
+experiments/analyze_experiment_5.py text eol=lf
+experiments/analyze_formal_experiment_1.py text eol=lf
+experiments/analyze_formal_experiment_3.py text eol=lf
+experiments/controlled4/*.py text eol=lf
+experiments/experiment_4_figures.py text eol=lf
+experiments/experiment_5_figures.py text eol=lf
+experiments/formal/*.py text eol=lf
+experiments/formal_exp1_figures.py text eol=lf
+experiments/formal_exp3_figures.py text eol=lf
+experiments/heldout5/*.py text eol=lf
+src/validation.py text eol=lf
+app_services/image_io.py text eol=crlf
+app_services/pipeline.py text eol=crlf
+degradation.py text eol=crlf
+evaluation.py text eol=crlf
+experiments/analyze_experiment_2.py text eol=crlf
+experiments/experiment_2.py text eol=crlf
+experiments/experiment_2_config.json text eol=crlf
+generate_degradations.py text eol=crlf
+outputs/degradations/degradation_metadata.csv text eol=crlf
+requirements.txt text eol=crlf
+spatial_filters.py text eol=crlf
+src/frequency_filters.py text eol=crlf
+src/histogram.py text eol=crlf
+src/intensity.py text eol=crlf
+
+# Historical Experiment 2 inventory.
+outputs/experiment_2/baseline_summary.csv text eol=crlf
+outputs/experiment_2/conditional_reference_sensitivity.csv text eol=crlf
+outputs/experiment_2/configuration_summary.csv text eol=crlf
+outputs/experiment_2/document_summary.csv text eol=crlf
+outputs/experiment_2/edge_sensitivity.csv text eol=crlf
+outputs/experiment_2/environment.json text eol=crlf
+outputs/experiment_2/experiment_findings.md text eol=crlf
+outputs/experiment_2/failure_cases.csv text eol=crlf
+outputs/experiment_2/kernel_summary.csv text eol=crlf
+outputs/experiment_2/method_kernel_summary.csv text eol=crlf
+outputs/experiment_2/method_summary.csv text eol=crlf
+outputs/experiment_2/noise_kernel_summary.csv text eol=crlf
+outputs/experiment_2/noise_method_kernel_summary.csv text eol=crlf
+outputs/experiment_2/noise_severity_summary.csv text eol=crlf
+outputs/experiment_2/noise_type_summary.csv text eol=crlf
+outputs/experiment_2/parameter_rankings.csv text eol=crlf
+outputs/experiment_2/raw_results.csv text eol=crlf
+outputs/experiment_2/run_manifest.json text eol=crlf
+outputs/experiment_2/runtime_samples.csv text eol=crlf
+outputs/experiment_2/without_001_baseline_summary.csv text eol=crlf
+outputs/experiment_2/without_001_configuration_summary.csv text eol=crlf
+outputs/experiment_2/without_001_document_summary.csv text eol=crlf
+outputs/experiment_2/without_001_edge_sensitivity.csv text eol=crlf
+outputs/experiment_2/without_001_kernel_summary.csv text eol=crlf
+outputs/experiment_2/without_001_method_kernel_summary.csv text eol=crlf
+outputs/experiment_2/without_001_method_summary.csv text eol=crlf
+outputs/experiment_2/without_001_noise_kernel_summary.csv text eol=crlf
+outputs/experiment_2/without_001_noise_method_kernel_summary.csv text eol=crlf
+outputs/experiment_2/without_001_noise_severity_summary.csv text eol=crlf
+outputs/experiment_2/without_001_noise_type_summary.csv text eol=crlf
+outputs/experiment_2/without_001_parameter_rankings.csv text eol=crlf
